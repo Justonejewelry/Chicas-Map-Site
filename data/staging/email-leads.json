@@ -1,0 +1,34 @@
+{
+  "target_date": "2026-12-05",
+  "source": "Email:EstateSales.org + GarageSaleFinder",
+  "net_new_staged": 2,
+  "incomplete_held": 0,
+  "rejected": 4,
+  "leads": [
+    {
+      "title": "Snap-on Man Downsizes 50-Year Home!",
+      "street_address": "14323 Clear Creek, San Antonio, TX 78232",
+      "dates": ["2026-12-05", "2026-12-06"],
+      "hours": "Sale starts Sat. Dec 5, 2026 at 9:00 AM CST",
+      "source": "Email:EstateSales.org",
+      "notes": "Full street resolved from ESO daily. Previously incomplete (zip only). Greater SA 78232. 158 photos. Held for master populate merge to avoid race with running chica-daily.yml.",
+      "lat": null,
+      "lon": null,
+      "accuracy": "confirmed_address",
+      "confidence": 0.75
+    },
+    {
+      "title": "Multi-Family Garage/Yard Sale",
+      "street_address": "2204 Calate Ridge, San Antonio, TX 78253",
+      "dates": ["2026-12-04", "2026-12-05"],
+      "hours": "Rain or Shine. Multi Family garage sale this Friday & Saturday.",
+      "source": "Email:GarageSaleFinder",
+      "notes": "Featured in GSF daily. 160 photos. Greater SA 78253. Not found in current public feed search.",
+      "lat": null,
+      "lon": null,
+      "accuracy": "confirmed_address",
+      "confidence": 0.75
+    }
+  ],
+  "notes": "Triggered by weekend master. ESO/GSF daily Dec 5. Rejected: Floresville estate, New Braunfels collector, online auctions (CTBids etc.), PMBs. No Formspree. Master workflow 47513698543 in_progress after 3 polls. City file not written to avoid double-write."
+}
