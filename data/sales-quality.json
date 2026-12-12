@@ -1,0 +1,4042 @@
+{
+  "as_of": "2026-12-12",
+  "raw_records": 545,
+  "eligible_before_dedupe": 69,
+  "canonical_sales": 51,
+  "today_sales": 50,
+  "duplicates_merged": 18,
+  "excluded_by_reason": {
+    "auction_not_in_person_sale": 9,
+    "past_sale": 380,
+    "too_far_ahead": 1,
+    "inactive_status": 23,
+    "appointment_or_retail": 2,
+    "business_liquidation": 2,
+    "implausible_sale_window": 1,
+    "unconfirmed_permit": 58
+  },
+  "excluded": [
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Aladdin Lamps, Clocks, Radios, and More Auction!",
+      "title": "Aladdin Lamps, Clocks, Radios, and More Auction!",
+      "address": "Off of Rebecca Creek Rd Spring Branch, TX 78070, Spring Branch, TX 78070",
+      "url": "https://garagesalefinder.com/s/N9VGu/off-of-rebecca-creek-rd-spring-branch-tx-78070-spring-branch-tx-78070"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Oak Run Furniture And Collectibles Auction",
+      "title": "Oak Run Furniture And Collectibles Auction",
+      "address": "New Braunfels, TX 78130",
+      "url": "https://garagesalefinder.com/s/N929K/new-braunfels-tx-78130"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-newbraunfelstx-2026-11-09",
+      "title": "Oak Run Furniture And Collectibles Auction",
+      "address": "New Braunfels, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196458911"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-villeestatesaleqarnncpznyhmwf5bsuu8hq",
+      "title": "Kerrville Estate Sale – Gunsmithing Shop, Equipment & Gun Safes – Nov 19–2",
+      "address": "Kerrville TX near Kerville Tx, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/kerrville-kerrville-estate-sale/qarNncpZNyHMwf5BSUu8Hq"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00229431",
+      "title": "Estate Sale in Sonoma Ranch",
+      "address": "346 Pueblo Pintado, Helotes, TX 78023",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/estate-sale-in-sonoma-ranch-general_1012"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00231261",
+      "title": "GARAGE SALE!",
+      "address": "6727 Glen Fair, San Antonio, TX 78239",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/garage-sale-general_1046"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00231141",
+      "title": "GARAGE SALE",
+      "address": "5858 Laurel Valley, San Antonio, TX 78242",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/garage-sale-general_1044"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00230060",
+      "title": "FANTASTIC GARAGE SALE",
+      "address": "1102 Dwyerbrook, San Antonio, TX 78253",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/fantastic-garage-sale-general_1026"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00228491",
+      "title": "CITY OF LEON VALLEY – CITYWIDE GARAGE SALE",
+      "address": "Leon Valley citywide, Leon Valley, TX 78238",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/city-of-leon-valley-citywide-garage-sale-general_1003"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00229611",
+      "title": "COMMUNITY YARD SALE-SHAVANO RIDGE",
+      "address": "Shavano Ridge community, San Antonio, TX 78230",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/community-yard-sale-shavano-ridge-general_1019"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "wcn-385601",
+      "title": "Stockdale Multi-family yard sale",
+      "address": "12588 FM 537, Stockdale, TX",
+      "url": "https://www.wilsoncountynews.com/classifieds/garage-sale/385601/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "wcn-385589",
+      "title": "Adkins Garage sale",
+      "address": "6690 Cooksey Rd, Adkins, TX",
+      "url": "https://www.wilsoncountynews.com/classifieds/garage-sale/385589/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "wcn-385573",
+      "title": "Floresville Huge garage sale",
+      "address": "293 Saddle Lane, Floresville, TX",
+      "url": "https://www.wilsoncountynews.com/classifieds/garage-sale/385573/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-2914rockyoakstsanantoniotx-2026-11-13",
+      "title": "Lots Of Great Stuff",
+      "address": "2914 Rocky Oak St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196460595"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-12503sandydunessanantoniotx-2026-11-20",
+      "title": "Alamo Ranch Estate Sale",
+      "address": "12503 Sandy Dunes, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196458881"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "abes-633",
+      "title": "#633: Texas Art, Christmas Wishes & Plentiful Dishes",
+      "address": "#633: Chase Estate Sale (address posts 9 a.m. CT the day before), San Antonio, TX 78249",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78249/5138061"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "abes-sonte-estate-sale",
+      "title": "Sonte Estate Sale",
+      "address": "Sonte Estate Sale (address posts 9 a.m. CT the day before), San Antonio, TX 78230",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78230/5138055"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "sgx-93554d78",
+      "title": "127 & 192 PLACID HEIGHTS, 19 & 23",
+      "address": "127 Placid Heights, Seguin, TX",
+      "url": "https://seguingazette.com/classifieds/garage_sales/garage_sales/127-192-placid-heights-19-23/ad_93554d78-57f0-582d-a8a7-c966514cef19.html"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "ae-200031010681238",
+      "title": "Red Hot Rummage Sale",
+      "address": "4114 SW Loop 410, San Antonio, TX 78227",
+      "url": "https://allevents.in/san-antonio/red-hot-rummage-sale/200031010681238"
+    },
+    {
+      "reason": "too_far_ahead",
+      "input_file": "san-antonio.json",
+      "id": "ae-100001993008949418",
+      "title": "SPRING Community Wide Rummage Sale",
+      "address": "Fairlawn Drive, San Antonio, TX",
+      "url": "https://allevents.in/san-antonio/spring-community-wide-rummage-sale/100001993008949418"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "ae-200031017025850",
+      "title": "LUXURY, LUXURY, LUXURY!  Estate Sale",
+      "address": "211 S Flores St, San Antonio, TX 78204",
+      "url": "https://allevents.in/san-antonio/luxury-luxury-luxury-estate-sale/200031017025850"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "ysn-7HDdF",
+      "title": "Braunridge Community Garage Sale",
+      "address": "Braunridge community, Helotes, TX",
+      "url": "https://yardsales.net/s/7HDdF"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "ysn-7HnrT",
+      "title": "Southern Hills Community Yard Sale",
+      "address": "Southern Hills community, San Antonio, TX",
+      "url": "https://yardsales.net/s/7HnrT"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.49000,-98.46000|Yard Sale",
+      "title": "Yard Sale",
+      "address": "623 Blakeley Dr, San Antonio, TX 78209",
+      "url": "https://garagesalefinder.com/s/N92Lu/623-blakeley-dr-san-antonio-tx-78209"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.54000,-98.42000|Community Garage Sale and Pop-Up market",
+      "title": "Community Garage Sale and Pop-Up market",
+      "address": "2903 Nacogdoches Rd, San Antonio, TX 78217",
+      "url": "https://garagesalefinder.com/s/N92VL/2903-nacogdoches-rd-san-antonio-tx-78217"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.54000,-98.42000|Neighborhood-Wide Garage Sale",
+      "title": "Neighborhood-Wide Garage Sale",
+      "address": "2806 Mayfair Dr, San Antonio, TX 78217",
+      "url": "https://garagesalefinder.com/s/N9TBv/2806-mayfair-dr-san-antonio-tx-78217"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.39000,-98.39000|Southern Hills Community Yard Sale",
+      "title": "Southern Hills Community Yard Sale",
+      "address": "Southern Blf, San Antonio, TX 78222",
+      "url": "https://garagesalefinder.com/s/N92Rr/southern-blf-san-antonio-tx-78222"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.36000|Garage Sale",
+      "title": "Garage Sale",
+      "address": "5802 Grandwood Dr, San Antonio, TX 78239",
+      "url": "https://garagesalefinder.com/s/N92qF/5802-grandwood-dr-san-antonio-tx-78239"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.36000,-98.42000|🚨 MULTI-SELLER GARAGE SALE AT STORAGE FACILITY! 🚨",
+      "title": "🚨 MULTI-SELLER GARAGE SALE AT STORAGE FACILITY! 🚨",
+      "address": "12241 US-181, San Antonio, TX 78223",
+      "url": "https://garagesalefinder.com/s/N92VN/12241-us181-san-antonio-tx-78223"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.59000,-98.47000|Lots of Great Stuff",
+      "title": "Lots of Great Stuff",
+      "address": "2914 Rocky Oak St, San Antonio, TX 78232",
+      "url": "https://garagesalefinder.com/s/N92ek/2914-rocky-oak-st-san-antonio-tx-78232"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.56000,-98.39000|Raise a glass for Mr. Mike - Estate Sale!",
+      "title": "Raise a glass for Mr. Mike - Estate Sale!",
+      "address": "Universal City, TX 78233",
+      "url": "https://garagesalefinder.com/s/N9TbY/universal-city-tx-78233"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Braunridge Community Garage Sale",
+      "title": "Braunridge Community Garage Sale",
+      "address": "Alsfeld Rnch, Helotes, TX 78023",
+      "url": "https://garagesalefinder.com/s/N92jv/alsfeld-rnch-helotes-tx-78023"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Trophy Oaks Community Fall Sale",
+      "title": "Trophy Oaks Community Fall Sale",
+      "address": "20544 Wahl Ln, Garden Ridge, TX 78266",
+      "url": "https://garagesalefinder.com/s/N9Vim/20544-wahl-ln-garden-ridge-tx-78266"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Trophy Oaks Community Fall Sale",
+      "title": "Trophy Oaks Community Fall Sale",
+      "address": "9814 Trophy Oaks Dr, Garden Ridge, TX 78266",
+      "url": "https://garagesalefinder.com/s/N9ViJ/9814-trophy-oaks-dr-garden-ridge-tx-78266"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Trophy Oaks Community Fall Sale",
+      "title": "Trophy Oaks Community Fall Sale",
+      "address": "10041 Trophy Oaks Dr, Garden Ridge, TX 78266",
+      "url": "https://garagesalefinder.com/s/N9Vit/10041-trophy-oaks-dr-garden-ridge-tx-78266"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|HUGE TROPHY OAKS GARAGE SALE!",
+      "title": "HUGE TROPHY OAKS GARAGE SALE!",
+      "address": "20418 Wahl Lane, Garden Ridge, TX 78266",
+      "url": "https://garagesalefinder.com/s/N9bok/20418-wahl-lane-garden-ridge-tx-78266"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.79000,-98.73000|Moving Out Sale!",
+      "title": "Moving Out Sale!",
+      "address": "26765 Orchid Trl, Boerne, TX 78006",
+      "url": "https://garagesalefinder.com/s/N9bow/26765-orchid-trl-boerne-tx-78006"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2471690",
+      "title": "Raise a glass for Mr. Mike - Estate Sale!",
+      "address": "hidden, Universal City, TX 78233",
+      "url": "https://estatesales.org/estate-sales/tx/universal-city/78233/raise-a-glass-for-mr-2471690"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2472746",
+      "title": "Walking in a Vintage Wonderland Flash Sale",
+      "address": "hidden, San Antonio, TX 78240",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78240/walking-in-a-vintage-wonderland-2472746"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2472776",
+      "title": "Alamo Ranch Estate Sale",
+      "address": "12503 Sandy Dunes, San Antonio, TX 78253",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78253/alamo-ranch-estate-sale-2472776"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-5802grandwooddrsanantoniotx-2026-11-13",
+      "title": "Garage Sale",
+      "address": "5802 Grandwood Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196458725"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-universalcitytx-2026-11-14",
+      "title": "Raise A Glass For Mr. Mike - Estate Sale!",
+      "address": "Universal City, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196451633"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-26765orchidtrlboernetx-2026-11-14",
+      "title": "Moving Out Sale! (14Th & 15Th)",
+      "address": "26765 Orchid Trl, Boerne, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196450703"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-2806mayfairdrsanantoniotx-2026-11-14",
+      "title": "Neighborhood-Wide Garage Sale",
+      "address": "2806 Mayfair Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196452281"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-623blakeleydrsanantoniotx-2026-11-13",
+      "title": "Yard Sale",
+      "address": "623 Blakeley Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196460879"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-2903nacogdochesrdsanantoniotx-2026-11-14",
+      "title": "Community Garage Sale And Pop-Up Market",
+      "address": "2903 Nacogdoches Rd, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196459103"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-alsfeldrnchhelotestx-2026-11-14",
+      "title": "Braunridge Community Garage Sale",
+      "address": "Alsfeld Rnch, Helotes, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196460723"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-southernblfsanantoniotx-2026-11-14",
+      "title": "Southern Hills Community Yard Sale",
+      "address": "Southern Blf, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196460077"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-12241us181sanantoniotx-2026-11-14",
+      "title": "🚨 Multi-Seller Garage Sale At Storage Facility! 🚨",
+      "address": "12241 US-181, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196459043"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ranchestatesalegatgp3gke9urx3wwzit9la",
+      "title": "Alamo Ranch Estate Sale – Furniture, Danish China, Clocks & Artwork –",
+      "address": "Alamo ranch, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-alamo-ranch-estate-sale/gAtgP3gke9URX3WwZit9LA"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-emovingoutsalepbusvjgovi5yvrx9mb9vdh",
+      "title": "Moving Out Sale!",
+      "address": "26765 Orchid Trail, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/boerne-moving-out-sale/pbUsVJGovi5yVRx9MB9vDh"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-communitygaragerfyhaf65ukptkmkzzfba8z",
+      "title": "Braunridge Community Garage Sale",
+      "address": "alsfeld near tollow way, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-braunridge-community-garage/rFYHaf65UKPTkmkZZFba8z"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-unitygaragesalei6zwyccdgpfezyewycxgdn",
+      "title": "Community Garage Sale",
+      "address": "18023 Crystal Knoll, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-community-garage-sale/i6zwyccdGPfeZyEWycxGdN"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-toniogaragesale1sxnpjs6jrw3chwgpzh7wk",
+      "title": "Garage Sale",
+      "address": "5858 Laurel Valley Dr near Five Palms, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale/1sxnPjS6jrW3chwgpZh7wK"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-amilygaragesale97xryys2zgym1ymsq3rmnl",
+      "title": "Multi-Family Garage Sale",
+      "address": "5802 Grandwood Drive near Weidner Rd, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-multi-family-garage-sale/97xrYys2ZGym1YmSq3RMnL"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-nhillscommunity6np9nvg39lznd4cpuzc8n6",
+      "title": "Southern Hills Community Yard Sale",
+      "address": "Southern Bluff near Sinclair Rd, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-southern-hills-community/6NP9nvG39LzNd4cpUzC8N6"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ergaragesaleatm2g6r4a3cchmvj9aaqkw7x",
+      "title": "🚨 MULTI-SELLER GARAGE SALE AT STORAGE FACILITY! 🚨",
+      "address": "12241 Hwy 181, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-multi-seller-garage-sale-at/m2g6r4a3CcHmvJ9aaqkw7X"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|A Little of Everything",
+      "title": "A Little of Everything",
+      "address": "2401 Ayers Dr, Seguin, TX 78155",
+      "url": "https://garagesalefinder.com/s/N9E6C/2401-ayers-dr-seguin-tx-78155"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|HALF OFF DAY! HUGE THREE FAMILY YARD SALE BIGGEST SALE EVER!",
+      "title": "HALF OFF DAY! HUGE THREE FAMILY YARD SALE BIGGEST SALE EVER!",
+      "address": "217 Long Cove Dr, Cibolo, TX 78108",
+      "url": "https://garagesalefinder.com/s/N9bwM/217-long-cove-dr-cibolo-tx-78108"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Garage Sale",
+      "title": "Garage Sale",
+      "address": "52 Peach Tree Ave, Poteet, TX 78065",
+      "url": "https://garagesalefinder.com/s/N9bvw/52-peach-tree-ave-poteet-tx-78065"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-217longcovedrcibolotx-2026-12-06",
+      "title": "Half Off Day! Huge Three Family Yard Sale Biggest  Sale Ever!",
+      "address": "217 Long Cove Dr, Cibolo, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196461255"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-saleallmustgovdwgnv8fyy9ndw2dnsljma",
+      "title": "LAST DAYs SALE, all must go! Indoors, free items",
+      "address": "E Mulberry Ave near Tendick St, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-last-days-sale-all-must-go/vDwgNV8fYy9nDw2DNSLjma"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00231491",
+      "title": "ONE-DAY ESTATE SALE!",
+      "address": "104 Ridge Trail, San Antonio, TX 78232",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/one-day-estate-sale-general_1048"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.79000,-98.73000|Garage Sale",
+      "title": "Garage Sale",
+      "address": "8741 Buckskin Dr, Boerne, TX 78006",
+      "url": "https://garagesalefinder.com/s/N9bvK/8741-buckskin-dr-boerne-tx-78006"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-saleandbittersfhv1hba9akjn3bisj2p8n5",
+      "title": "Garage Sale - 281 and Bitters",
+      "address": "Indian Paint Brush Rd. near Susancrest, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale-and-bitters/fhV1Hba9Akjn3BisJ2P8N5"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-esaleshadetreeqaexdiwvrdi5fz4b7rzenr",
+      "title": "Huge Garage Sale - 8919 Shade Tree - Friday & Saturday, Nov 13 & 14",
+      "address": "8919 SHADE TREE near TEZEL, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-huge-garage-sale-shade-tree/qAexdiWvRDi5fz4b7rzEnr"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51000,-98.58000|November Semi-Annual Yard Sale-CASH PLEASE",
+      "title": "November Semi-Annual Yard Sale-CASH PLEASE",
+      "address": "4802 E Beverly Mae Dr, San Antonio, TX 78229",
+      "url": "https://garagesalefinder.com/s/N9bmk/4802-e-beverly-mae-dr-san-antonio-tx-78229"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.39000,-98.39000|Community Garage Sale",
+      "title": "Community Garage Sale",
+      "address": "5926 Cinnabar Cor, San Antonio, TX 78222",
+      "url": "https://garagesalefinder.com/s/N9blK/5926-cinnabar-cor-san-antonio-tx-78222"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53000,-98.59000|GARAGE SALE LEON VALLEY!",
+      "title": "GARAGE SALE LEON VALLEY!",
+      "address": "7603 Linkmeadow St, San Antonio, TX 78240",
+      "url": "https://garagesalefinder.com/s/N9bGa/7603-linkmeadow-st-san-antonio-tx-78240"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53000,-98.59000|Neighbor garage sale",
+      "title": "Neighbor garage sale",
+      "address": "7710 Linkview Dr, San Antonio, TX 78240",
+      "url": "https://garagesalefinder.com/s/N9bXx/7710-linkview-dr-san-antonio-tx-78240"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.59000,-98.47000|GARAGE SALE TOMORROW AND SATURDAY",
+      "title": "GARAGE SALE TOMORROW AND SATURDAY",
+      "address": "14306 Stoddard Dr, San Antonio, TX 78232",
+      "url": "https://garagesalefinder.com/s/N9bJm/14306-stoddard-dr-san-antonio-tx-78232"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.54000,-98.71000|Christmas decor, printer, 3D printer, China, pokemon",
+      "title": "Christmas decor, printer, 3D printer, China, pokemon",
+      "address": "13217 Sumara Dr, San Antonio, TX 78254",
+      "url": "https://garagesalefinder.com/s/N9icN/13217-sumara-dr-san-antonio-tx-78254"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Yard Sale",
+      "title": "Yard Sale",
+      "address": "1037 E Live Oak Rd, Schertz, TX 78154",
+      "url": "https://garagesalefinder.com/s/N9bXF/1037-e-live-oak-rd-schertz-tx-78154"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-14306stoddarddrsanantoniotx-2026-11-13",
+      "title": "Garage Sale Tomorrow And Saturday",
+      "address": "14306 Stoddard Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196461853"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-4802ebeverlymaedrsanantoniotx-2026-11-13",
+      "title": "November Semi-Annual Yard Sale-Cash Please",
+      "address": "4802 E Beverly Mae Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196462087"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-7603linkmeadowstsanantoniotx-2026-11-13",
+      "title": "Leon Valley Garage Sale",
+      "address": "7603 Linkmeadow St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196462039"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-5926cinnabarcorsanantoniotx-2026-11-14",
+      "title": "Community Garage Sale",
+      "address": "5926 Cinnabar Cor, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196461827"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.59000,-98.47000|Garage sale",
+      "title": "Garage sale",
+      "address": "1711 Searcy Dr, San Antonio, TX 78232",
+      "url": "https://garagesalefinder.com/s/N9bsx/1711-searcy-dr-san-antonio-tx-78232"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.46000,-98.58000|Garage sale",
+      "title": "Garage sale",
+      "address": "315 Oak Knoll Dr, San Antonio, TX 78228",
+      "url": "https://garagesalefinder.com/s/N9bZm/315-oak-knoll-dr-san-antonio-tx-78228"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-13217sumaradrsanantoniotx-2026-11-21",
+      "title": "Christmas Decor, Printer, 3D Printer, China, Pokemon",
+      "address": "13217 Sumara Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196469295"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-315oakknolldrsanantoniotx-2026-11-13",
+      "title": "Garage Sale",
+      "address": "315 Oak Knoll Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196462597"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-salethisweekendrk2o1vhmkztd5i26tpmmdk",
+      "title": "Garage Sale This weekend",
+      "address": "5903 Forest Crest St, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale-this-weekend/rk2o1vhmKZTD5i26TpMMdK"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2473642",
+      "title": "Household Treasures & Delightful Decor in Hills & Dales!",
+      "address": "7726 Green Glen Dr, San Antonio, TX 78255",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78255/household-treasures-delightful-decor-in-2473642"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-7726greenglendrsanantoniotx-2026-11-14",
+      "title": "Household Treasures & Delightful Decor In Hills & Dales!",
+      "address": "7726 Green Glen Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196463067"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.52000|Clothes Garage Sale",
+      "title": "Clothes Garage Sale",
+      "address": "1027 Morey Peak Dr, San Antonio, TX 78213",
+      "url": "https://garagesalefinder.com/s/N9but/1027-morey-peak-dr-san-antonio-tx-78213"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2474847",
+      "title": "THE FINAL TWO DAYS!! 30%-50% OFF!!!",
+      "address": "14000 Wenrich , Universal City, TX 78233",
+      "url": "https://estatesales.org/estate-sales/tx/live-oak/78233/the-final-two-days-3050-2474847"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Huge yard sale! Home decor & collectibles",
+      "title": "Huge yard sale! Home decor & collectibles",
+      "address": "6222 Fallow Cv, San Antonio, TX 78252",
+      "url": "https://garagesalefinder.com/s/N9bbm/6222-fallow-cv-san-antonio-tx-78252"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Yard sale!! Everything must go!! Tools, household, clothes",
+      "title": "Yard sale!! Everything must go!! Tools, household, clothes",
+      "address": "121 Wind Willow, Cibolo, TX 78108",
+      "url": "https://garagesalefinder.com/s/N9bbT/121-wind-willow-cibolo-tx-78108"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-14000wenrichuniversalcitytx-2026-11-21",
+      "title": "The Final Two Days!! 30%-50% Off!!!",
+      "address": "14000 Wenrich, Universal City, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196468769"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53000,-98.59000|Yard sale!",
+      "title": "Yard sale!",
+      "address": "6511 Trotter Ln, San Antonio, TX 78240",
+      "url": "https://garagesalefinder.com/s/N9CK9/6511-trotter-ln-san-antonio-tx-78240"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Yard sale rain or shine !",
+      "title": "Yard sale rain or shine !",
+      "address": "13347 Tusayan, Universal City, TX 78148",
+      "url": "https://garagesalefinder.com/s/N9bYk/13347-tusayan-universal-city-tx-78148"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-21914hardyoakblvdsanantoniotx-2026-11-19",
+      "title": "Moving Sale Stone Oak",
+      "address": "21914 Hardy Oak Blvd, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196462949"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Huge sale",
+      "title": "Huge sale",
+      "address": "113 Richardson Dr, Schertz, TX 78154",
+      "url": "https://garagesalefinder.com/s/N9bYw/113-richardson-dr-schertz-tx-78154"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-6511trotterlnsanantoniotx-2026-12-04",
+      "title": "Yard Sale!",
+      "address": "6511 Trotter Ln, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196475915"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51000,-98.67000|Garage Sale",
+      "title": "Garage Sale",
+      "address": "9322 Bowen Dr, San Antonio, TX 78250",
+      "url": "https://garagesalefinder.com/s/N9b32/9322-bowen-dr-san-antonio-tx-78250"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.70000,-98.48000|Community Wide Garage Sale!",
+      "title": "Community Wide Garage Sale!",
+      "address": "1419 Peacock Hvn, San Antonio, TX 78260",
+      "url": "https://garagesalefinder.com/s/N9brw/1419-peacock-hvn-san-antonio-tx-78260"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Fundraiser",
+      "title": "Fundraiser",
+      "address": "618 Main St, Schertz, TX 78154",
+      "url": "https://garagesalefinder.com/s/N9bAj/618-main-st-schertz-tx-78154"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-eonsaturdaynov9hhjnnsng9cgmyp7k6ax2q",
+      "title": "Garage sale  on Saturday Nov 14",
+      "address": "3406 Butterleigh near Shire Oak, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale-on-saturday-nov/9HHJnNSng9Cgmyp7k6ax2q"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "yss-sanantoniotx-2026-12-11",
+      "title": "Pipe Creek cottage",
+      "address": "San Antonio, TX",
+      "url": "https://www.estatesales.net/TX/Pipe Creek/78063/5140503"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42000,-98.57000|Yard Sale",
+      "title": "Yard Sale",
+      "address": "1714 Romero, San Antonio, TX 78237",
+      "url": "https://garagesalefinder.com/s/N9byc/1714-romero-san-antonio-tx-78237"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.39000,-98.39000|Yard sale",
+      "title": "Yard sale",
+      "address": "2715 Spokane Rd, San Antonio, TX 78222",
+      "url": "https://garagesalefinder.com/s/N9b7k/2715-spokane-rd-san-antonio-tx-78222"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53000,-98.59000|Community Garage sale",
+      "title": "Community Garage sale",
+      "address": "6518 Pecan Acres, San Antonio, TX 78240",
+      "url": "https://garagesalefinder.com/s/N9byu/6518-pecan-acres-san-antonio-tx-78240"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.70000,-98.48000|Garage Sale",
+      "title": "Garage Sale",
+      "address": "1414 Cardinal Hl, San Antonio, TX 78260",
+      "url": "https://garagesalefinder.com/s/N9bd9/1414-cardinal-hl-san-antonio-tx-78260"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Interesting Garage Sale",
+      "title": "Interesting Garage Sale",
+      "address": "1304 Belmont Dr, San Marcos, TX 78666",
+      "url": "https://garagesalefinder.com/s/N9byC/1304-belmont-dr-san-marcos-tx-78666"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-2715spokanerdsanantoniotx-2026-11-14",
+      "title": "Yard Sale",
+      "address": "2715 Spokane Rd, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196464255"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-evintageclothesqbjmfeywbnkudu7gwsduxc",
+      "title": "GARAGE SALE + VINTAGE CLOTHES DECOR EVERYTHING MUST GO 11/14",
+      "address": "5914 Lake Nacoma St near Lake Meadow, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale-vintage-clothes/qBJmfeYwBNkUDu7GwSDUxC"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-einbrookhollowmmihhraahxfgjtjnentvjm",
+      "title": "Garage Sale in Brook Hollow",
+      "address": "13755 Brook Hollow BLVD, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale-in-brook-hollow/mmiHHRaahXfGjtJNenTvjM"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "form-mustang-meadow-2026-11-14",
+      "title": "Community garage sale",
+      "address": "7647 Mustang Meadow, San Antonio, TX 78244",
+      "url": null
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "fb-green-arbor-2026-11-14",
+      "title": "Last minute garage sale",
+      "address": "10623 Green Arbor St, San Antonio, TX 78223",
+      "url": "https://www.facebook.com/groups/1978450629018282/permalink/3248620165334649/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "fb-lynwood-branch-2026-11-14",
+      "title": "Everything must go - final sale",
+      "address": "10346 Lynwood Branch #102, San Antonio, TX 78245",
+      "url": "https://www.facebook.com/groups/388018294324151/permalink/1022975467495094/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "fb-hilltop-crossing-2026-11-14",
+      "title": "Huge moving yard sale",
+      "address": "9206 Hilltop Crossing Dr, San Antonio, TX 78251",
+      "url": "https://www.facebook.com/groups/388018294324151/permalink/1023028497489791/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "fb-wilby-lane-2026-11-14",
+      "title": "Stockpile garage sale",
+      "address": "2006 Wilby Lane, San Antonio, TX 78253",
+      "url": "https://www.facebook.com/groups/489187361218586/permalink/4140346619435957/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "fb-pyrite-cyn-2026-11-14",
+      "title": "Community garage sale",
+      "address": "5003 Pyrite Cyn, San Antonio, TX 78253",
+      "url": "https://www.facebook.com/groups/489187361218586/permalink/4140176219452997/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "nextdoor-mirecourt-2026-11-15",
+      "title": "Guilbeau Park Community Yard Sale",
+      "address": "9115 Mirecourt, San Antonio, TX 78250",
+      "url": "https://nextdoor.com/p/wHyKky96qydt?view=detail"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "eso-2477495",
+      "title": "Friends, Family & Fun Finds: Bidding ENDS 12/16/26 @ 7PM!",
+      "address": "San Antonio, TX 78240",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78240/friends-family-fun-finds-bidding-2477495"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "eso-2472501",
+      "title": "History Meets Holiday: Vintage Gems, Christmas Memories, Coins & Silver in Fair Oaks, TX.",
+      "address": "Boerne, TX 78015",
+      "url": "https://estatesales.org/estate-sales/tx/boerne/78015/history-meets-holiday-vintage-gems-2472501"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Christmas Décor, Guitars, Tools & Vintage Finds – Ends Dec 13 (Pickup Dec 16)",
+      "title": "Christmas Décor, Guitars, Tools & Vintage Finds – Ends Dec 13 (Pickup Dec 16)",
+      "address": "New Braunfels, TX 78132",
+      "url": "https://garagesalefinder.com/s/N9E6m/new-braunfels-tx-78132"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Little Bit of Everything in San Marcos",
+      "title": "Little Bit of Everything in San Marcos",
+      "address": "San Marcos, TX 78666",
+      "url": "https://garagesalefinder.com/s/N9bzK/san-marcos-tx-78666"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-6222fallowcvsanantoniotx-2026-11-14",
+      "title": "Huge Yard Sale! Home Decor & Collectibles",
+      "address": "6222 Fallow Cv, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196463155"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-tonioestatesaledagtu15b2ww91r5g74z4nu",
+      "title": "Estate Sale",
+      "address": "14000 Wenrich, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-estate-sale/daGtu15b2ww91R5G74z4nU"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00231161",
+      "title": "GARAGE SALE!",
+      "address": "1204 Colony Dr. Schertz, Schertz, TX 78154",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/garage-sale-general_1045"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.64000,-98.50000|Moving sale Stone Oak",
+      "title": "Moving sale Stone Oak",
+      "address": "21914 Hardy Oak Blvd, San Antonio, TX 78258",
+      "url": "https://garagesalefinder.com/s/N9bVj/21914-hardy-oak-blvd-san-antonio-tx-78258"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Good Goods an INSIDE SALE!!",
+      "title": "Good Goods an INSIDE SALE!!",
+      "address": "113 Black Walnut, Schertz, TX 78154",
+      "url": "https://garagesalefinder.com/s/N92ZY/113-black-walnut-schertz-tx-78154"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-113blackwalnutschertztx-2026-11-19",
+      "title": "Good Goods An Inside Sale!!",
+      "address": "113 Black Walnut, Schertz, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196458773"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.59000,-98.47000|Garage Sale! Vintage Tools! 21 & 22 Nov 8am-4pm 2459 Rim Oak",
+      "title": "Garage Sale! Vintage Tools! 21 & 22 Nov 8am-4pm 2459 Rim Oak",
+      "address": "2459 Rim Oak, San Antonio, TX 78232",
+      "url": "https://garagesalefinder.com/s/N9ugu/2459-rim-oak-san-antonio-tx-78232"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Christmas on Pecan Gable",
+      "title": "Christmas on Pecan Gable",
+      "address": "2081 Pecan Gable, New Braunfels, TX 78130",
+      "url": "https://garagesalefinder.com/s/N9uvu/2081-pecan-gable-new-braunfels-tx-78130"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-2081pecangablenewbraunfelstx-2026-11-21",
+      "title": "Christmas On Pecan Gable",
+      "address": "2081 Pecan Gable, New Braunfels, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196465207"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-omemovinggaragevouw6hpqpafmm57azt7tpe",
+      "title": "Awesome moving garage Sale Today and all week NICE designer purses clothes shoes",
+      "address": "8657 pitner rd Apt B104 gate code 8657# near Huffmiester, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/spring-branch-awesome-moving-garage/voUW6HpQPafmM57AZT7tPe"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Golden Girls Estate Sales Great 2-Day Sale",
+      "title": "Golden Girls Estate Sales Great 2-Day Sale",
+      "address": "1410 Cherry St, Bandera, TX 78003",
+      "url": "https://garagesalefinder.com/s/N9uxk/1410-cherry-st-bandera-tx-78003"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-2459rimoaksanantoniotx-2026-11-21",
+      "title": "Garage Sale! Vintage Tools! 21 & 22 Nov 8Am-4Pm 2459 Rim Oak",
+      "address": "2459 Rim Oak, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196465281"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.64000,-98.50000|MULTIFAMILY GARAGE SALE",
+      "title": "MULTIFAMILY GARAGE SALE",
+      "address": "25606 Mesa Rnch, San Antonio, TX 78258",
+      "url": "https://garagesalefinder.com/s/N9utC/25606-mesa-rnch-san-antonio-tx-78258"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.62000,-98.67000|YARD SALE",
+      "title": "YARD SALE",
+      "address": "23020 Crafty Rdg, San Antonio, TX 78255",
+      "url": "https://garagesalefinder.com/s/N9upj/23020-crafty-rdg-san-antonio-tx-78255"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-25606mesarnchsanantoniotx-2026-11-21",
+      "title": "Multifamily Garage Sale",
+      "address": "25606 Mesa Rnch, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196465595"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-23020craftyrdgsanantoniotx-2026-11-21",
+      "title": "Yard Sale",
+      "address": "23020 Crafty Rdg, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196465555"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "abes-634",
+      "title": "#634: Sale of the Season!",
+      "address": "#634: Sale of the Season! (address posts 9 a.m. CT the day before), San Antonio, TX 78232",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78232/5163381"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "abes-635",
+      "title": "#635: Sonte Estate Sale",
+      "address": "#635: Sonte Estate Sale (address posts 9 a.m. CT the day before), San Antonio, TX 78230",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78230/5138055"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-oysstoreclosing2vbwg4e2hatbrlzaiiqstb",
+      "title": "AUCTION - Leroy's Store Closing - Wednesday Night 11/18/26 @ 7pm",
+      "address": "1927 W Kingsbury Rd, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/seguin-auction-leroys-store-closing/2vBWg4e2haTBRLzaiiQSTb"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.35000,-98.48000|Multiple Family Sale",
+      "title": "Multiple Family Sale",
+      "address": "1407 Cantrell Dr, San Antonio, TX 78221",
+      "url": "https://garagesalefinder.com/s/N9uSu/1407-cantrell-dr-san-antonio-tx-78221"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "eso-2474294",
+      "title": "Cross Mtn Ranch Estate Auction",
+      "address": "S PASS RD , San Antonio, TX 78255",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78255/cross-mtn-ranch-estate-auction-2474294"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-1407cantrelldrsanantoniotx-2026-11-19",
+      "title": "Multiple Family Sale",
+      "address": "1407 Cantrell Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196465903"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-hugeestatesaletwwo2v4wuvujed9p1nxc4t",
+      "title": "Huge Estate Sale",
+      "address": "13811 Belgrave Way near Laramie Hill, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-huge-estate-sale/twWo2V4WuVuJEd9p1nXc4T"
+    },
+    {
+      "reason": "appointment_or_retail",
+      "input_file": "san-antonio.json",
+      "id": "cl-cashblackfridayvlu1ho2zo9m6lhsw1jjczg",
+      "title": "Deals for cash Black Friday",
+      "address": "Austin Hwy, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-deals-for-cash-black-friday/vLu1Ho2Zo9M6LHSw1JJczG"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ugeyardsale8am2ni6evx37hvbx6gdrezqyv",
+      "title": "Huge Yard Sale 8am-?",
+      "address": "Emporia Blvd near Brees Blvd, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-huge-yard-sale-8am/2Ni6EvX37hVBx6GdrezqYV"
+    },
+    {
+      "reason": "appointment_or_retail",
+      "input_file": "san-antonio.json",
+      "id": "cl-lingblackfridaysexb2dydvsvnze7wmmarqp",
+      "title": "OPEN & selling Black Friday",
+      "address": "1254 Austin Hwy, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-open-selling-black-friday/sExB2DYDVsvNZe7wmMARQP"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Garage Sale",
+      "title": "Garage Sale",
+      "address": "10223 Southcreek, Converse, TX 78109",
+      "url": "https://garagesalefinder.com/s/N9uzc/10223-southcreek-converse-tx-78109"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Garage sale",
+      "title": "Garage sale",
+      "address": "9514 Creek Cv, Helotes, TX 78023",
+      "url": "https://garagesalefinder.com/s/N9umC/9514-creek-cv-helotes-tx-78023"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-10223southcreekconversetx-2026-11-20",
+      "title": "Garage Sale",
+      "address": "10223 Southcreek, Converse, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196466313"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-9514creekcvhelotestx-2026-11-21",
+      "title": "Garage Sale",
+      "address": "9514 Creek Cv, Helotes, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196465967"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-statemovingsalerqkabru7jpxsvz2gkiugaz",
+      "title": "HUGE ESTATE / MOVING SALE (Canyon Lake / New Braunfels) - Chainsaw",
+      "address": "1805 Rush Crk near Comal Springs, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/spring-branch-huge-estate-moving-sale/rqKabru7JPxSVz2GkiUgaz"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.39000,-98.39000|Fall Garage Sale",
+      "title": "Fall Garage Sale",
+      "address": "4306 Valleyfield Dr, San Antonio, TX 78222",
+      "url": "https://garagesalefinder.com/s/N9ubn/4306-valleyfield-dr-san-antonio-tx-78222"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51000,-98.67000|The Great Northwest Fall Community Yard Sale",
+      "title": "The Great Northwest Fall Community Yard Sale",
+      "address": "9014 Timber Path, San Antonio, TX 78250",
+      "url": "https://garagesalefinder.com/s/N9ubJ/9014-timber-path-san-antonio-tx-78250"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.64000,-98.50000|Big Pre-Move Garage Sale Blowout - Many $1 Items",
+      "title": "Big Pre-Move Garage Sale Blowout - Many $1 Items",
+      "address": "22234 Pelican Edge, San Antonio, TX 78258",
+      "url": "https://garagesalefinder.com/s/N9u2r/22234-pelican-edge-san-antonio-tx-78258"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2474531",
+      "title": "Remaining Estate Sale Items",
+      "address": "319 Hyacinth Ln, San Antonio, TX 78260",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78260/remaining-estate-sale-items-2474531"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Yard sale",
+      "title": "Yard sale",
+      "address": "2105 Meadow View Dr, San Marcos, TX 78666",
+      "url": "https://garagesalefinder.com/s/N9u2x/2105-meadow-view-dr-san-marcos-tx-78666"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-319hyacinthlnsanantoniotx-2026-11-19",
+      "title": "Remaining Estate Sale Items",
+      "address": "319 Hyacinth Ln, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196466757"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-9014timberpathsanantoniotx-2026-11-21",
+      "title": "The Great Northwest Fall Community Yard Sale",
+      "address": "9014 Timber Path, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196466999"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-4306valleyfielddrsanantoniotx-2026-11-20",
+      "title": "Fall Garage Sale",
+      "address": "4306 Valleyfield Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196467033"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-22234pelicanedgesanantoniotx-2026-11-20",
+      "title": "Big Pre-Move Garage Sale Blowout - Many $1 Items",
+      "address": "22234 Pelican Edge, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196466967"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.59000,-98.47000|HOLIDAYS GARAGE SALE",
+      "title": "HOLIDAYS GARAGE SALE",
+      "address": "14934 Oak Smt, San Antonio, TX 78232",
+      "url": "https://garagesalefinder.com/s/N9uCe/14934-oak-smt-san-antonio-tx-78232"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.56000,-98.39000|Bills Don't Take Holidays Yard Sale",
+      "title": "Bills Don't Take Holidays Yard Sale",
+      "address": "13458 El Mirador St, San Antonio, TX 78233",
+      "url": "https://garagesalefinder.com/s/N9uQ9/13458-el-mirador-st-san-antonio-tx-78233"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|50% off SUNDAY - Little Bit of Everything in San Marcos",
+      "title": "50% off SUNDAY - Little Bit of Everything in San Marcos",
+      "address": "427 Parker Dr, San Marcos, TX 78666",
+      "url": "https://garagesalefinder.com/s/N9bzK/427-parker-dr-san-marcos-tx-78666"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-13458elmiradorstsanantoniotx-2026-11-21",
+      "title": "Bills Don't Take Holidays Yard Sale",
+      "address": "13458 El Mirador St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196467393"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-14934oaksmtsanantoniotx-2026-11-21",
+      "title": "Holidays Garage Sale",
+      "address": "14934 Oak Smt, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196467243"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-sleepnumberbedbhkfmtm7bvh5utcw7cw4w2",
+      "title": "King Sleep Number Bed - Estate Sale",
+      "address": "21527 Tenore, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-king-sleep-number-bed/bHKfMtM7BVh5UTcW7CW4w2"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-lestockpilesalejzlq8qucshbeboyd2s5brb",
+      "title": "Garage Sale & Stockpile Sale",
+      "address": "2006 Wilby Lane near Cottonwood/ Wiseman, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale-stockpile-sale/jZLq8QucShBEBoYd2s5BrB"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "ae-200031080204638",
+      "title": "Holiday Garage Sale",
+      "address": "314 Cave Ln, San Antonio, TX 78209",
+      "url": "https://allevents.in/san-antonio/holiday-garage-sale/200031080204638"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.52000|Yard Sale",
+      "title": "Yard Sale",
+      "address": "330 Wayside Dr, San Antonio, TX 78213",
+      "url": "https://garagesalefinder.com/s/N9u3v/330-wayside-dr-san-antonio-tx-78213"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.49000,-98.46000|Moving sale",
+      "title": "Moving sale",
+      "address": "210 Royal Oaks Dr, San Antonio, TX 78209",
+      "url": "https://garagesalefinder.com/s/N9uan/210-royal-oaks-dr-san-antonio-tx-78209"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.58000,-98.42000|Moving Sale",
+      "title": "Moving Sale",
+      "address": "3227 Morning Trl, San Antonio, TX 78247",
+      "url": "https://garagesalefinder.com/s/N9urk/3227-morning-trl-san-antonio-tx-78247"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.57000,-98.62000|FABULOUS FALL YARD SALE/CASH/CASHAPP",
+      "title": "FABULOUS FALL YARD SALE/CASH/CASHAPP",
+      "address": "6707 Spring Rose Dr, San Antonio, TX 78249",
+      "url": "https://garagesalefinder.com/s/N9unC/6707-spring-rose-dr-san-antonio-tx-78249"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2474765",
+      "title": "Estate sale",
+      "address": "310 Eugene Sasser, San Antonio, TX 78260",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78260/estate-sale-2474765"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-6707springrosedrsanantoniotx-2026-11-20",
+      "title": "Fabulous Fall Yard Sale/Cash/Cashapp",
+      "address": "6707 Spring Rose Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196467837"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-210royaloaksdrsanantoniotx-2026-11-20",
+      "title": "Moving Sale",
+      "address": "210 Royal Oaks Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196467973"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-330waysidedrsanantoniotx-2026-11-20",
+      "title": "Yard Sale",
+      "address": "330 Wayside Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196467495"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-rgesalenc78209dnq8lskevkhkjlhsr3uqpx",
+      "title": "2 family garge sale NC 78209",
+      "address": "106 Timberlane Drive, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-family-garge-sale-nc-78209/dnq8LsKeVKHKjLhSR3UQPx"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-tonioestatesaleskmw9as9of7cxcnezgafwj",
+      "title": "Estate Sale",
+      "address": "310 Eugene Sasser, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-estate-sale/skMW9AS9oF7cXcneZGAFwj"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-yardsalefrisatc9k3r7aysnhkcpwgj37zim",
+      "title": "Garage / Yard Sale | Fri 11/20 & Sat 11/21 | 9 AM–3 PM",
+      "address": "8111 Willow Country, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-yard-sale-fri-sat/c9K3R7aySNHkcPWgJ37zim"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "ae-200031086170842",
+      "title": "Rummage Sale for the Holidays and Winter!",
+      "address": "1108 Brunswick Blvd, San Antonio, TX 78211",
+      "url": "https://allevents.in/san-antonio/rummage-sale-for-the-holidays-and-winter/200031086170842"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53000,-98.59000|Walking in a Vintage Wonderland Flash Sale",
+      "title": "Walking in a Vintage Wonderland Flash Sale",
+      "address": "6381 Mondean St, San Antonio, TX 78240",
+      "url": "https://garagesalefinder.com/s/N92ZL/6381-mondean-st-san-antonio-tx-78240"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53000,-98.59000|Huge Multi-Family Garage Sale",
+      "title": "Huge Multi-Family Garage Sale",
+      "address": "6634 Connie Mack St, San Antonio, TX 78240",
+      "url": "https://garagesalefinder.com/s/N9uWr/6634-connie-mack-st-san-antonio-tx-78240"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.35000,-98.32000|Car/truck parts/tools/household/coach bags",
+      "title": "Car/truck parts/tools/household/coach bags",
+      "address": "7320 New Sulphur Springs Rd #113, San Antonio, TX 78263",
+      "url": "https://garagesalefinder.com/s/N9uKM/7320-new-sulphur-springs-rd-113-san-antonio-tx-78263"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.47000,-98.34000|HUGE garage sale - TONS of very nice decor",
+      "title": "HUGE garage sale - TONS of very nice decor",
+      "address": "7445 Myrtle Trl, San Antonio, TX 78244",
+      "url": "https://garagesalefinder.com/s/N9uKj/7445-myrtle-trl-san-antonio-tx-78244"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.58000,-98.42000|Northeast San Antonio Yard Sale – Furniture, Household Items & Clothing",
+      "title": "Northeast San Antonio Yard Sale – Furniture, Household Items & Clothing",
+      "address": "5914 Kissing Oak St, San Antonio, TX 78247",
+      "url": "https://garagesalefinder.com/s/N9ueG/5914-kissing-oak-st-san-antonio-tx-78247"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-6381mondeanstsanantoniotx-2026-11-20",
+      "title": "Walking In A Vintage Wonderland Flash Sale",
+      "address": "6381 Mondean St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196458795"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-6634conniemackstsanantoniotx-2026-11-21",
+      "title": "Huge Multi-Family Garage Sale",
+      "address": "6634 Connie Mack St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196468283"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|A little bit but f everything g",
+      "title": "A little bit but f everything g",
+      "address": "5472 Smith Rd, Von Ormy, TX 78073",
+      "url": "https://garagesalefinder.com/s/N9u8w/5472-smith-rd-von-ormy-tx-78073"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.36000|CHRISTMAS VILLAGE ENTHUSIASTS IN TIME FOR CHRISTMAS. !!!!!",
+      "title": "CHRISTMAS VILLAGE ENTHUSIASTS IN TIME FOR CHRISTMAS. !!!!!",
+      "address": "5840 Royal Rdg, San Antonio, TX 78239",
+      "url": "https://garagesalefinder.com/s/N9u8K/5840-royal-rdg-san-antonio-tx-78239"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-5840royalrdgsanantoniotx-2026-11-20",
+      "title": "Christmas Village Enthusiasts    In Time For Christmas. !!!!!",
+      "address": "5840 Royal Rdg, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196468543"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.56000,-98.39000|Beautiful Things Garage Sale",
+      "title": "Beautiful Things Garage Sale",
+      "address": "7714 Avery Rd, Live Oak, TX 78233",
+      "url": "https://garagesalefinder.com/s/N9ifK/7714-avery-rd-live-oak-tx-78233"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-7714averyrdliveoaktx-2026-11-21",
+      "title": "Beautiful Things Garage Sale",
+      "address": "7714 Avery Rd, Live Oak, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196468665"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.46000,-98.50000|Yard Sales!",
+      "title": "Yard Sales!",
+      "address": "730 W Russell Pl, San Antonio, TX 78212",
+      "url": "https://garagesalefinder.com/s/N9iwC/730-w-russell-pl-san-antonio-tx-78212"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.52000|Garage sale",
+      "title": "Garage sale",
+      "address": "226 Croesus Ave, San Antonio, TX 78213",
+      "url": "https://garagesalefinder.com/s/N9iHc/226-croesus-ave-san-antonio-tx-78213"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.46000,-98.58000|Yard Sale / Estate Sale Items",
+      "title": "Yard Sale / Estate Sale Items",
+      "address": "115 Rolling Green Dr, San Antonio, TX 78228",
+      "url": "https://garagesalefinder.com/s/N9Co2/115-rolling-green-dr-san-antonio-tx-78228"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.56000,-98.39000|Multi-Family Garage Sale",
+      "title": "Multi-Family Garage Sale",
+      "address": "12623 La Noche St, San Antonio, TX 78233",
+      "url": "https://garagesalefinder.com/s/N9igu/12623-la-noche-st-san-antonio-tx-78233"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Garage sale",
+      "title": "Garage sale",
+      "address": "9234 Tay Dr, Helotes, TX 78023",
+      "url": "https://garagesalefinder.com/s/N9ihj/9234-tay-dr-helotes-tx-78023"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Garage Sale Sat, 11/21, 8am-2pm",
+      "title": "Garage Sale Sat, 11/21, 8am-2pm",
+      "address": "529 E Byrd Blvd, Universal City, TX 78148",
+      "url": "https://garagesalefinder.com/s/N9iHn/529-e-byrd-blvd-universal-city-tx-78148"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Neighborhood Yard Sale",
+      "title": "Neighborhood Yard Sale",
+      "address": "926 Blue Violet, New Braunfels, TX 78130",
+      "url": "https://garagesalefinder.com/s/N9icw/926-blue-violet-new-braunfels-tx-78130"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-115rollinggreendrsanantoniotx-2026-11-28",
+      "title": "Yard Sale / Estate Sale Items",
+      "address": "115 Rolling Green Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196472627"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-agesalesaturday5pcqzc37aytumopmdhrt3k",
+      "title": "Big Garage Sale (Saturday Only) 11/21/2026",
+      "address": "2502 Worldland Dr, near Flourisant, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-big-garage-sale-saturday/5PCqzC37AYTuMopMdHRt3k"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51000,-98.58000|Large Yard Sale",
+      "title": "Large Yard Sale",
+      "address": "227 E Woodlake Dr, San Antonio, TX 78229",
+      "url": "https://garagesalefinder.com/s/N9iXr/227-e-woodlake-dr-san-antonio-tx-78229"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.56000,-98.39000|Garage sale",
+      "title": "Garage sale",
+      "address": "8004 Forest Cabin, Live Oak, TX 78233",
+      "url": "https://garagesalefinder.com/s/N9itT/8004-forest-cabin-live-oak-tx-78233"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.62000,-98.67000|Cantera Hills Neighborhood Garage Sale",
+      "title": "Cantera Hills Neighborhood Garage Sale",
+      "address": "9714 Midsomer Pl, San Antonio, TX 78255",
+      "url": "https://garagesalefinder.com/s/N9ipJ/9714-midsomer-pl-san-antonio-tx-78255"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-agoncreeknov21mhxmxryzpmzxf878x3fmnv",
+      "title": "6702 dragon creek Nov 21",
+      "address": "6702 dragon creek, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/jbsa-lackland-6702-dragon-creek-nov-21/mHxMXrYzpMzXf878x3FMnv"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ridaygaragesale97xryys2zgym1ymsq3rmnl",
+      "title": "BLACK FRIDAY GARAGE SALE! 🌟",
+      "address": "203 Rilla Vista near McCullough, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-black-friday-garage-sale/97xrYys2ZGym1YmSq3RMnL"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.59000,-98.47000|Snap-on Man Downsizes 50-Year Home!",
+      "title": "Snap-on Man Downsizes 50-Year Home!",
+      "address": "San Antonio, TX 78232",
+      "url": "https://garagesalefinder.com/s/N9Cvn/san-antonio-tx-78232"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.46000,-98.58000|Yard $ale All Day $aturday! 306 HOPE DR. 78228",
+      "title": "Yard $ale All Day $aturday! 306 HOPE DR. 78228",
+      "address": "306 Hope Dr, San Antonio, TX 78228",
+      "url": "https://garagesalefinder.com/s/N9iGL/306-hope-dr-san-antonio-tx-78228"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2474951",
+      "title": "Snap-on Man Downsizes 50-Year Home!",
+      "address": "14323 Clear Creek, San Antonio, TX 78232",
+      "url": "https://garagesalefinder.com/s/N9Cvn/14323-clear-creek-san-antonio-tx-78232"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-9234taydrhelotestx-2026-11-22",
+      "title": "Garage Sale",
+      "address": "9234 Tay Dr, Helotes, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196469913"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-730wrussellplsanantoniotx-2026-11-21",
+      "title": "Yard Sales!",
+      "address": "730 W Russell Pl, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196468963"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-5914kissingoakstsanantoniotx-2026-11-22",
+      "title": "Northeast San Antonio Yard Sale – Furniture, Household Items & Clothing",
+      "address": "5914 Kissing Oak St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196468317"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-226croesusavesanantoniotx-2026-11-21",
+      "title": "Garage Sale",
+      "address": "226 Croesus Ave, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196468993"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-227ewoodlakedrsanantoniotx-2026-11-21",
+      "title": "Large Yard Sale",
+      "address": "227 E Woodlake Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196469647"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-antonioyardsalenvtpcs8ekh9zggpqxdtrdo",
+      "title": "NE San Antonio Yard Sale Sunday 11/22",
+      "address": "5914 Kissing Oak, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-ne-san-antonio-yard-sale/nvtPCs8ekh9ZGgPQxdTrDo"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ngsilverjewelrytctmtotj1m7hg4xfjaardy",
+      "title": "SANTAS, STERLING SILVER JEWELRY",
+      "address": "OAKBLOOM, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/schertz-santas-sterling-silver-jewelry/tCTmtotj1M7hG4xFJaardY"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-hugemultifamilyugcycvh9vruzhprlosabvb",
+      "title": "huge multi family",
+      "address": "16411 SPRUCE COVE ST near judson rd, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-huge-multi-family/uGcYcvH9VRUZhPrLosaBvB"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.59000,-98.47000|Garage Sale-Lots of brand new items",
+      "title": "Garage Sale-Lots of brand new items",
+      "address": "Diamond Hill Dr, San Antonio, TX 78232",
+      "url": "https://garagesalefinder.com/s/N9uyN/diamond-hill-dr-san-antonio-tx-78232"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-diamondhilldrsanantoniotx-2026-11-27",
+      "title": "Garage Sale-Lots Of Brand New Items",
+      "address": "Diamond Hill Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196467987"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-andtrashsalest9afxqy5fktfytrpgph2uwb",
+      "title": "Treasures and Trash Sale - St. Mark Women's Guild",
+      "address": "1602 Thousand Oaks Dr, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-treasures-and-trash-sale-st/9AfXqY5fKTFYtRPgpH2UWB"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "wcn-390661",
+      "title": "La Vernia Multi-family yard sale",
+      "address": "307 Seguin Rd, La Vernia, TX",
+      "url": "https://www.wilsoncountynews.com/classifieds/garage-sale/390661/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-andwooddrestate7xaztnsgj1p3s5pgojh1l6",
+      "title": "5830 Grandwood dr estate sale",
+      "address": "5830 Grandwood dr, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-5830-grandwood-dr-estate/7XAzTnsgj1P3s5pgoJH1L6"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ewusedhouseholdadydmqhvbnmrccyfhqy2x5",
+      "title": "YARD SALENew & Used Household Items, Home Décor & Clothes!",
+      "address": "1110 Sugar Pine, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-yard-salenew-used-household/adyDmQhVbNmRCcyfhQY2X5"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-gesaleinventoryo5pvmhhandeokd2juop4wu",
+      "title": "🚨 MASSIVE GARAGE SALE & INVENTORY CLEAR-OUT — SELMA, TX 🚨",
+      "address": "Rhodius, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/schertz-massive-garage-sale-inventory/o5pvMHhaNdeoKD2jUop4WU"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.55000,-98.58000|Multi Families Garage Sale",
+      "title": "Multi Families Garage Sale",
+      "address": "3523 Fallen Leaf, San Antonio, TX 78230",
+      "url": "https://garagesalefinder.com/s/N9i3L/3523-fallen-leaf-san-antonio-tx-78230"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-3523fallenleafsanantoniotx-2026-11-27",
+      "title": "Multi Families Garage Sale",
+      "address": "3523 Fallen Leaf, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196471411"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-alenovember28th5goduveyz2wwsy2jnnyuwc",
+      "title": "Moving sale November 28th and 29th",
+      "address": "5838 tree view street near Houston and Regal view drive, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-moving-sale-november-28th/5goduVEYZ2WwSY2JnnyUWC"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.55000,-98.58000|MultiFamily Sale",
+      "title": "MultiFamily Sale",
+      "address": "3630 Richwood Dr, San Antonio, TX 78230",
+      "url": "https://garagesalefinder.com/s/N9iBF/3630-richwood-dr-san-antonio-tx-78230"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-3630richwooddrsanantoniotx-2026-11-27",
+      "title": "Multifamily Sale",
+      "address": "3630 Richwood Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196471589"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ymodernroomandmvoagpjoqszwbe8r9evyhp",
+      "title": "Mid Century modern, Room and Board, Design Within Reach",
+      "address": "Ellana Claire near Linares, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-mid-century-modern-room-and/mVoAgPjoQszWBE8r9evyHP"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Two families sale",
+      "title": "Two families sale",
+      "address": "3413 Santa Fe Trl, Seguin, TX 78155",
+      "url": "https://garagesalefinder.com/s/N9iaw/3413-santa-fe-trl-seguin-tx-78155"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-amilygaragesale97wyggchdskyc8wupxmmpw",
+      "title": "3 family Garage Sale",
+      "address": "Dragway Farms San Antonio Tx 78239, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-family-garage-sale/97wygGChDsKYC8wupxMmPw"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53000,-98.50000|Black Friday Garage Sale",
+      "title": "Black Friday Garage Sale",
+      "address": "203 Rilla Vista Dr, San Antonio, TX 78216",
+      "url": "https://garagesalefinder.com/s/N9iKx/203-rilla-vista-dr-san-antonio-tx-78216"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.36000|Everything is negotiable!!",
+      "title": "Everything is negotiable!!",
+      "address": "9902 Dull Knife Way, San Antonio, TX 78239",
+      "url": "https://garagesalefinder.com/s/N9iFM/9902-dull-knife-way-san-antonio-tx-78239"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-203rillavistadrsanantoniotx-2026-11-27",
+      "title": "Black Friday Garage Sale",
+      "address": "203 Rilla Vista Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196472039"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-9902dullknifewaysanantoniotx-2026-11-28",
+      "title": "Everything Is Negotiable!!",
+      "address": "9902 Dull Knife Way, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196471949"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.58000,-98.42000|Last minute Garage Sale",
+      "title": "Last minute Garage Sale",
+      "address": "3354 Cadbury Dr, San Antonio, TX 78247",
+      "url": "https://garagesalefinder.com/s/N9iKL/3354-cadbury-dr-san-antonio-tx-78247"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-3354cadburydrsanantoniotx-2026-11-28",
+      "title": "Last Minute Garage Sale",
+      "address": "3354 Cadbury Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196472091"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "wcn-390793",
+      "title": "Floresville Multi-family garage sale",
+      "address": "82 Oak Fields Dr, Floresville, TX",
+      "url": "https://www.wilsoncountynews.com/classifieds/garage-sale/390793/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Huge yard sale",
+      "title": "Huge yard sale",
+      "address": "177 Global Dr, New Braunfels, TX 78130",
+      "url": "https://garagesalefinder.com/s/N9i4K/177-global-dr-new-braunfels-tx-78130"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Thanksgiving Weekend Yard Sale",
+      "title": "Thanksgiving Weekend Yard Sale",
+      "address": "1405 River Bluff Cir, Pipe Creek, TX 78063",
+      "url": "https://garagesalefinder.com/s/N9ijc/1405-river-bluff-cir-pipe-creek-tx-78063"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-177globaldrnewbraunfelstx-2026-11-28",
+      "title": "Huge Yard Sale",
+      "address": "177 Global Dr, New Braunfels, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196472271"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ehomedcorlarge9uk17vpwrtcpdpfszxjpsd",
+      "title": "GARAGE SALE – HOME DÉCOR, LARGE ARTWORK, CHRISTMAS DECORATIONS, A",
+      "address": "14034 Fairway Oaks, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale-home-dcor-large/9UK17vpwrtcpdPfszxjpsd"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "wcn-390865",
+      "title": "Floresville 132 Grandview in Riverbend Golf Community",
+      "address": "132 Grandview In Riverbend Golf Community, Floresville, TX",
+      "url": "https://www.wilsoncountynews.com/classifieds/garage-sale/390865/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.52000|Garage Sale",
+      "title": "Garage Sale",
+      "address": "212 Glentower Dr, San Antonio, TX 78213",
+      "url": "https://garagesalefinder.com/s/N9i8U/212-glentower-dr-san-antonio-tx-78213"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-212glentowerdrsanantoniotx-2026-11-28",
+      "title": "Garage Sale",
+      "address": "212 Glentower Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196472363"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.36000|Garage Sale",
+      "title": "Garage Sale",
+      "address": "9906 Dull Knife Way, San Antonio, TX 78239",
+      "url": "https://garagesalefinder.com/s/N9CNu/9906-dull-knife-way-san-antonio-tx-78239"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Better than Black Friday Sale",
+      "title": "Better than Black Friday Sale",
+      "address": "8020 Ashford Dr, Spring Branch, TX 78070",
+      "url": "https://garagesalefinder.com/s/N9CNt/8020-ashford-dr-spring-branch-tx-78070"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-9906dullknifewaysanantoniotx-2026-11-28",
+      "title": "Garage Sale",
+      "address": "9906 Dull Knife Way, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196472567"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-toniogaragesalew9fmxedbn5ynz4nxi2ren9",
+      "title": "Garage sale",
+      "address": "12710 clearwater cove near Oxbow lane, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale/w9fmxEdbn5Ynz4NXi2REn9"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-hugegaragesalexhevsf285h53kgy4relo6f",
+      "title": "Huge garage sale",
+      "address": "322 territory oak, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-huge-garage-sale/xhevSf285H53KGy4rELo6F"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-storageauctionsksjdwvowwp3hxr8udikrtx",
+      "title": "Self Storage Auctions",
+      "address": "11827 West Avenue near Rhapsody, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-self-storage-auctions/kSjdwVowwP3hxR8udikrtX"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-15522rhodiuslnselmatx-2026-12-05",
+      "title": "🚨 **Massive Garage Sale & Antique Inventory Clear-Out — Selma, Tx** 🚨",
+      "address": "15522 Rhodius Ln, Selma, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196470763"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-9360abelincolnrdsanantoniotx-2026-12-06",
+      "title": "Yard Sale",
+      "address": "9360 Abe Lincoln Rd, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196462937"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-obiggaragesaleu534yfvd5upyu6rh34hukh",
+      "title": "Big garage sale",
+      "address": "9882 Menard Cir, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-big-garage-sale/u534yFVD5Upyu6rH34hukh"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-letodaysaturdayfzq4ulxyduxkgktndaudyo",
+      "title": "Garage Sale Today Saturday 9am at 322 Territory Oak SA TX 78253",
+      "address": "322 Territory Oak near Potranco rd and 1604, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale-today-saturday/fZq4uLXyduxkgKTndAUdyo"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53421,-98.37683|YARD SALE — 5727 Cardinal Falls, Windcrest",
+      "title": "YARD SALE — 5727 Cardinal Falls, Windcrest",
+      "address": "5727 Cardinal Falls, Windcrest, TX",
+      "url": "https://www.facebook.com/marketplace/item/1707270494457819"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.37237,-98.63159|GARAGE SALE — 6211 Heathers Run, Springvale",
+      "title": "GARAGE SALE — 6211 Heathers Run, Springvale",
+      "address": "6211 Heathers Run, Springvale, San Antonio, TX",
+      "url": "https://nextdoor.com/p/_TQWLKwsfMp6"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.38644,-98.64823|MOVING YARD SALE — 214 Whitecliff",
+      "title": "MOVING YARD SALE — 214 Whitecliff",
+      "address": "214 Whitecliff, San Antonio, TX 78227",
+      "url": "https://nextdoor.com/p/QRjjdZ2BRF4w"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.32306,-98.51470|YARD SALE — 711 W Buchanan Blvd",
+      "title": "YARD SALE — 711 W Buchanan Blvd",
+      "address": "711 W Buchanan Blvd, San Antonio, TX 78221",
+      "url": "https://www.facebook.com/marketplace/item/2353077568847194"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51988,-98.35300|ESTATE SALE — 8810 Tuxford Dr",
+      "title": "ESTATE SALE — 8810 Tuxford Dr",
+      "address": "8810 Tuxford Dr, San Antonio, TX 78239",
+      "url": "https://nextdoor.com/p/Mb7z5q49JQ2p"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.50931,-98.53970|ESTATE SALE — 162 Marlena",
+      "title": "ESTATE SALE — 162 Marlena",
+      "address": "162 Marlena, San Antonio, TX 78213",
+      "url": "https://facebook.com/groups/151186965724930/permalink/2369111030599168/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.46567,-98.52193|GARAGE SALE — 1542 W Lullwood Ave",
+      "title": "GARAGE SALE — 1542 W Lullwood Ave",
+      "address": "1542 W Lullwood Ave, San Antonio, TX 78201",
+      "url": "https://facebook.com/groups/151186965724930/permalink/2369103673933237/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.46577,-98.51772|YARD SALE — 1343 W Lullwood Ave",
+      "title": "YARD SALE — 1343 W Lullwood Ave",
+      "address": "1343 W Lullwood Ave, San Antonio, TX",
+      "url": "https://www.facebook.com/marketplace/item/1329570939294869"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.55235,-98.47041|YARD SALE — 12315 Ecksminster Dr",
+      "title": "YARD SALE — 12315 Ecksminster Dr",
+      "address": "12315 Ecksminster Dr, San Antonio, TX 78216",
+      "url": "https://facebook.com/groups/388018294324151/permalink/1036869046105736/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.43231,-98.69348|GARAGE SALE — 1023 Arrowhead Trail",
+      "title": "GARAGE SALE — 1023 Arrowhead Trail",
+      "address": "1023 Arrowhead Trail, San Antonio, TX",
+      "url": "https://nextdoor.com/p/-mKNr3P6CFLr"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.36068,-98.60665|Neighborhood-wide GARAGE SALE — Valley Forest",
+      "title": "Neighborhood-wide GARAGE SALE — Valley Forest",
+      "address": "5550 Cool Valley, San Antonio, TX",
+      "url": "https://nextdoor.com/for_sale_and_free/4d9ae6f9-10a4-4a1b-8213-e90a072d3c62/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2475862",
+      "title": "Snap-on Man Downsizes 50-Year Home!",
+      "address": "hidden, San Antonio, TX 78232",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78232/snapon-man-downsizes-50year-home-2475862"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.55000,-98.58000|Yard sale",
+      "title": "Yard sale",
+      "address": "3211 Sagehill, San Antonio, TX 78230",
+      "url": "https://garagesalefinder.com/s/N9EGB/3211-sagehill-san-antonio-tx-78230"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-3211sagehillsanantoniotx-2026-11-29",
+      "title": "Yard Sale",
+      "address": "3211 Sagehill, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196473157"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53000,-98.59000|The MONSTER of all Garage Sales",
+      "title": "The MONSTER of all Garage Sales",
+      "address": "6415 Balky St, San Antonio, TX 78240",
+      "url": "https://garagesalefinder.com/s/N9Ct2/6415-balky-st-san-antonio-tx-78240"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53000,-98.59000|YARD SALE",
+      "title": "YARD SALE",
+      "address": "9360 Abe Lincoln Rd, San Antonio, TX 78240",
+      "url": "https://garagesalefinder.com/s/N9bVn/9360-abe-lincoln-rd-san-antonio-tx-78240"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|🚨 **MASSIVE GARAGE SALE & ANTIQUE INVENTORY CLEAR-OUT — SELMA, TX** 🚨",
+      "title": "🚨 **MASSIVE GARAGE SALE & ANTIQUE INVENTORY CLEAR-OUT — SELMA, TX** 🚨",
+      "address": "15522 Rhodius Ln, Selma, TX 78154",
+      "url": "https://garagesalefinder.com/s/N9iDC/15522-rhodius-ln-selma-tx-78154"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Rural Floresville Estate Sale",
+      "title": "Rural Floresville Estate Sale",
+      "address": "Floresville, TX 78114",
+      "url": "https://garagesalefinder.com/s/N9uNt/floresville-tx-78114"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|New Braunfels River House Estate Sale-Tools, Furniture & Modern Housewares",
+      "title": "New Braunfels River House Estate Sale-Tools, Furniture & Modern Housewares",
+      "address": "2063 Chinaberry Ln, New Braunfels, TX 78130",
+      "url": "https://garagesalefinder.com/s/N9iDz/2063-chinaberry-ln-new-braunfels-tx-78130"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Rustic Roots and Worldly Elegance in Wimberley",
+      "title": "Rustic Roots and Worldly Elegance in Wimberley",
+      "address": "Wimberley, TX 78676",
+      "url": "https://garagesalefinder.com/s/N9irx/wimberley-tx-78676"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-2063chinaberrylnnewbraunfelstx-2026-12-02",
+      "title": "New Braunfels River House Estate Sale-Tools, Furniture & Modern Housewares",
+      "address": "2063 Chinaberry Ln, New Braunfels, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196470749"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-6415balkystsanantoniotx-2026-12-05",
+      "title": "The Monster Of All Garage Sales",
+      "address": "6415 Balky St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196473311"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00230461",
+      "title": "N. CENTRAL",
+      "address": "1602 Thousand Oaks Dr. Sat Event, San Antonio, TX",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/n-central-general_1034"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Warehoused Estates Auction",
+      "title": "Warehoused Estates Auction",
+      "address": "3546 Loop 337, Bldg 3A, New Braunfels, TX 78130",
+      "url": "https://garagesalefinder.com/s/N929P/3546-loop-337-bldg-3a-new-braunfels-tx-78130"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-3546loop337bldg3anewbraunfelstx-2026-11-09",
+      "title": "Warehoused Estates Auction",
+      "address": "3546 Loop 337, Bldg 3A, New Braunfels, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196458889"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-tiblessalecomicfngacbuhlexw9gjeockif7",
+      "title": "Collectibles Sale - Comic Books!",
+      "address": "6206 Ashford Point Drive, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-collectibles-sale-comic/fngacBuHLexw9gjeockiF7"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-edaymarkethugesvvk7cl5cbbrpc5uncukey",
+      "title": "Sandhills Trade Day Market - Huge Vendor Event This Saturday! (Seguin)",
+      "address": "6362 FM 1117, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/seguin-sandhills-trade-day-market-huge/sVvk7CL5CBbrPc5UnCuKEy"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.20000,-98.55000|Adult & Teen Challenge Garage Sale",
+      "title": "Adult & Teen Challenge Garage Sale",
+      "address": "3850 S Loop 1604 W, San Antonio, TX 78264",
+      "url": "https://garagesalefinder.com/s/N9CIv/3850-s-loop-1604-w-san-antonio-tx-78264"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-3850sloop1604wsanantoniotx-2026-12-03",
+      "title": "Adult & Teen Challenge Garage Sale",
+      "address": "3850 S Loop 1604 W, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196474215"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-saletuesfridaytkwqwgnw1kofkfk7xohddh",
+      "title": "6028-30 S Flores sale Tues - Friday",
+      "address": "Flores St, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-flores-sale-tues-friday/tkWqWGNw1kofkfk7xoHddH"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-unitygaragesalewwwm1mgkyptqjpx93ygpqz",
+      "title": "Community garage sale",
+      "address": "Doeppenschmidt near Briar Meadow, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/new-braunfels-community-garage-sale/wWwM1MgKYPTQjpX93YGpqZ"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-amsellingstuffamvovjcxzy4iicqjpsgx6u",
+      "title": "I am selling STUFF",
+      "address": "1254 Austin Hwy near Seidel / Van Diver, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-am-selling-stuff/aMVovjCxzY4iiCQjPSGx6u"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-salemillennialsaz3dm7go4w7ugkru6rc7bq",
+      "title": "Yard Sale - A Millennial’s Childhood + More",
+      "address": "207 Lakeshore Dr, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-yard-sale-millennials/az3DM7go4W7UgkRU6Rc7bQ"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "wcn-391937",
+      "title": "Floresville Huge on-site estate sale",
+      "address": "224 Misty Bend, Floresville, TX",
+      "url": "https://www.wilsoncountynews.com/classifieds/garage-sale/391937/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.50000,-98.39000|LAST CHANCE SALE FOR 2026 My yard, my driveway and my garage",
+      "title": "LAST CHANCE SALE FOR 2026 My yard, my driveway and my garage",
+      "address": "134 Covina Ave, San Antonio, TX 78218",
+      "url": "https://garagesalefinder.com/s/N9COt/134-covina-ave-san-antonio-tx-78218"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Rural Floresville Estate Sale",
+      "title": "Rural Floresville Estate Sale",
+      "address": "224 Misty Bend, Floresville, TX 78114",
+      "url": "https://garagesalefinder.com/s/N9uNt/224-misty-bend-floresville-tx-78114"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-134covinaavesanantoniotx-2026-12-04",
+      "title": "Last Chance Sale For 2026 My Yard, My Driveway And My Garage",
+      "address": "134 Covina Ave, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196474345"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "sgx-1bdc06d1",
+      "title": "Christmas at The River Barn Holiday",
+      "address": "4 Augusta Drive, Seguin, TX",
+      "url": "https://seguingazette.com/classifieds/garage_sales/garage_sales/christmas-at-the-river-barn-holiday/ad_1bdc06d1-ad32-5eb7-8d0a-b0de03eff13b.html"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.36450,-98.49417|Estate clean-out at 6030 S Flores",
+      "title": "Estate clean-out at 6030 S Flores",
+      "address": "6030 S Flores, San Antonio, TX 78214",
+      "url": "https://www.facebook.com/marketplace/item/1185193534032462"
+    },
+    {
+      "reason": "business_liquidation",
+      "input_file": "san-antonio.json",
+      "id": "29.55251,-98.49414|Liquidation sale at 101 E Nakoma",
+      "title": "Liquidation sale at 101 E Nakoma",
+      "address": "101 E Nakoma, San Antonio, TX 78216",
+      "url": "https://facebook.com/groups/onlinegaragesalebuyselltradeinsanantonio/permalink/28914320598251021/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.61018,-98.16152|Harvest Hills community yard sale, Marion",
+      "title": "Harvest Hills community yard sale, Marion",
+      "address": "3405 Harolds Hill, Marion, TX 78124",
+      "url": "https://nextdoor.com/p/TXFzc6JqrGyS"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.58658,-98.56345|Multi-family yard sale in Shavano Park",
+      "title": "Multi-family yard sale in Shavano Park",
+      "address": "207 Hunters Branch St S, Shavano Park, TX 78231",
+      "url": "https://nextdoor.com/for_sale_and_free/3e4211eb-0310-430f-9987-d624cbe5ae98/"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "eso-2476413",
+      "title": "A Treasure Trove in Storage Online Auction by Caring Transitions - Ends 12/9!",
+      "address": "Schertz, TX 78154",
+      "url": "https://estatesales.org/estate-sales/tx/schertz/78154/a-treasure-trove-in-storage-2476413"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Fitch Estate Sales Proudly Presents the Estate of James Stout!",
+      "title": "Fitch Estate Sales Proudly Presents the Estate of James Stout!",
+      "address": "102 Skyline Dr, Center Point, TX 78010",
+      "url": "https://garagesalefinder.com/s/N9Cbc/102-skyline-dr-center-point-tx-78010"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.59000,-98.47000|Garage sale",
+      "title": "Garage sale",
+      "address": "16915 Turkey Pt, San Antonio, TX 78232",
+      "url": "https://garagesalefinder.com/s/N9CQe/16915-turkey-pt-san-antonio-tx-78232"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42000,-98.70000|📢 HUGE GARAGE SALE | WESTON OAKS",
+      "title": "📢 HUGE GARAGE SALE | WESTON OAKS",
+      "address": "1111 Swenson Rnch, San Antonio, TX 78245",
+      "url": "https://garagesalefinder.com/s/N9CVx/1111-swenson-rnch-san-antonio-tx-78245"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Multi Family Christmas Garage Sale",
+      "title": "Multi Family Christmas Garage Sale",
+      "address": "82 Oak Fields Dr, Floresville, TX 78114",
+      "url": "https://garagesalefinder.com/s/N9C2a/82-oak-fields-dr-floresville-tx-78114"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.74000,-98.65000|Lets make a deal",
+      "title": "Lets make a deal",
+      "address": "8402 Fairway Pt, Boerne, TX 78015",
+      "url": "https://garagesalefinder.com/s/N9CPT/8402-fairway-pt-boerne-tx-78015"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-16915turkeyptsanantoniotx-2026-12-05",
+      "title": "Garage Sale",
+      "address": "16915 Turkey Pt, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196475135"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-1111swensonrnchsanantoniotx-2026-12-05",
+      "title": "📢 Huge Garage Sale | Weston Oaks",
+      "address": "1111 Swenson Rnch, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196474465"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-8402fairwayptboernetx-2026-12-04",
+      "title": "Lets Make A Deal",
+      "address": "8402 Fairway Pt, Boerne, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196474425"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-alefarwestsideijj8anssea9clxhqf7kyyp",
+      "title": "GARAGE SALE Far West Side New and Preowned Clothing",
+      "address": "1038 Sundance Fort, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale-far-west-side/iJJ8aNssEa9CLXhQf7KyYP"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "cl-viewestatesnew6sej4m16tjq6mlrhnszpnw",
+      "title": "Towne View Estates New Braunfels Estate Sale",
+      "address": "New braunfels near New braunfels, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/new-braunfels-towne-view-estates-new/6sej4M16tjq6MLrhNsZpNw"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.38440,-98.44169|YARD SALE — 3903 Meadowlark Ave",
+      "title": "YARD SALE — 3903 Meadowlark Ave",
+      "address": "3903 MEADOWLARK AVE, SAN ANTONIO, TX, 78210",
+      "url": "https://nextdoor.com/local_events/Hj-9ZXNSBcLc/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.38708,-98.38226|YARD SALE — 3507 Truce Oak",
+      "title": "YARD SALE — 3507 Truce Oak",
+      "address": "3507 TRUCE OAK, SAN ANTONIO, TX, 78222",
+      "url": "https://www.facebook.com/marketplace/item/4563050507283060"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.54984,-98.59661|ESTATE SALE — Woodridge",
+      "title": "ESTATE SALE — Woodridge",
+      "address": "5742 CEDAR COVE, SAN ANTONIO, TX, 78249",
+      "url": "https://www.facebook.com/marketplace/item/1683560393106281"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.57429,-98.42825|GARAGE SALE — Coral Grove",
+      "title": "GARAGE SALE — Coral Grove",
+      "address": "3235 CORAL GROVE DR, SAN ANTONIO, TX, 78247",
+      "url": "https://nextdoor.com/local_events/R-HfcZ3_ddfs/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.57302,-98.40425|HOUSE CONTENTS SALE WITH TWO FAMILY YARD SALE — 4439 Hay Market",
+      "title": "HOUSE CONTENTS SALE WITH TWO FAMILY YARD SALE — 4439 Hay Market",
+      "address": "4439 HAYMARKET ST, SAN ANTONIO, TX, 78217",
+      "url": "https://www.facebook.com/marketplace/item/1140094872167373"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.34886,-98.62232|YARD SALE — 6118 Frio Valley Dr",
+      "title": "YARD SALE — 6118 Frio Valley Dr",
+      "address": "6118 FRIO VALLEY DR, SAN ANTONIO, TX, 78242",
+      "url": "https://www.facebook.com/marketplace/item/1138754855593345"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42459,-98.73277|GARAGE SALE — 12124 Eucalyptus St",
+      "title": "GARAGE SALE — 12124 Eucalyptus St",
+      "address": "12124 EUCALYPTUS ST, SAN ANTONIO, TX, 78245",
+      "url": "https://nextdoor.com/local_events/K6zzkQDpQXGm"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.48298,-98.51214|GARAGE SALE — winter clothing, 142 Rancho Blanco Blvd",
+      "title": "GARAGE SALE — winter clothing, 142 Rancho Blanco Blvd",
+      "address": "142 RANCHO BLANCO BLVD, SAN ANTONIO, TX, 78201",
+      "url": "https://nextdoor.com/local_events/xw6bcdfZRNYM/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.41629,-98.59686|GARAGE SALE — 1711 Marwhite, Van De Walle",
+      "title": "GARAGE SALE — 1711 Marwhite, Van De Walle",
+      "address": "1711 MARWHITE RD, SAN ANTONIO, TX, 78227",
+      "url": "https://nextdoor.com/p/KZPsGgTmjfs2"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.59377,-98.44677|GARAGE SALE — 16915 Turkey Point St, Thousand Oaks",
+      "title": "GARAGE SALE — 16915 Turkey Point St, Thousand Oaks",
+      "address": "16915 TURKEY POINT ST, SAN ANTONIO, TX, 78232",
+      "url": "https://nextdoor.com/p/nQ-KXCJqfZB6"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52617,-98.68123|ESTATE SALE — 9332 Gillcross Way",
+      "title": "ESTATE SALE — 9332 Gillcross Way",
+      "address": "9332 GILLCROSS WAY, SAN ANTONIO, TX, 78250",
+      "url": "https://www.facebook.com/marketplace/item/1454551879647286"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51277,-98.65897|YARD SALE — Mainland Woods",
+      "title": "YARD SALE — Mainland Woods",
+      "address": "9034 VERANDA CT, SAN ANTONIO, TX, 78250",
+      "url": "https://nextdoor.com/p/SFKRnTSprGrp"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52926,-98.53854|ESTATE SALE — 158 Algerita Drive (Wildwood, near Medical Center)",
+      "title": "ESTATE SALE — 158 Algerita Drive (Wildwood, near Medical Center)",
+      "address": "158 ALGERITA DR, SAN ANTONIO, TX, 78230",
+      "url": "https://nextdoor.com/p/5LsH8sB2ct7R"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.39695,-98.38674|YARD SALE — 3-family, 2435 Bermuda",
+      "title": "YARD SALE — 3-family, 2435 Bermuda",
+      "address": "2435 BERMUDA, SAN ANTONIO, TX, 78222",
+      "url": "https://nextdoor.com/local_events/8gkYrq2YzxyT/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51621,-98.70398|YARD SALE — Bridgewood, 8127 Arrowhead Pool",
+      "title": "YARD SALE — Bridgewood, 8127 Arrowhead Pool",
+      "address": "8127 ARROWHEAD POOL, SAN ANTONIO, TX, 78254",
+      "url": "https://nextdoor.com/local_events/ktNcBRfsWn5X"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.46218,-98.70655|GARAGE SALE — Oak Creek",
+      "title": "GARAGE SALE — Oak Creek",
+      "address": "1747 County Cork Rd, San Antonio, TX 78251",
+      "url": "https://nextdoor.com/p/DJMXqHJDTxLt"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.39589,-98.71564|GARAGE SALE — 11307 Simple Spot, Champion Landing",
+      "title": "GARAGE SALE — 11307 Simple Spot, Champion Landing",
+      "address": "11307 SIMPLY SPOT, SAN ANTONIO, TX, 78245",
+      "url": "https://nextdoor.com/p/KZPsGgTmjfs2"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "eso-2476597",
+      "title": "The Farmer/Developer’s Estate-John Deere Tractor, Toro mower, horse trailer & Arnold Vail Art & more",
+      "address": "San Antonio, TX 78211",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78211/the-farmerdevelopers-estatejohn-deere-tractor-2476597"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2476594",
+      "title": "Estate Sale",
+      "address": "1226 Greer St, San Antonio, TX 78210",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78210/estate-sale-2476594"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|50% off SUNDAY - Rustic Roots and Worldly Elegance in Wimberley",
+      "title": "50% off SUNDAY - Rustic Roots and Worldly Elegance in Wimberley",
+      "address": "125 Water Park Rd, Wimberley, TX 78676",
+      "url": "https://garagesalefinder.com/s/N9irx/125-water-park-rd-wimberley-tx-78676"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-1226greerstsanantoniotx-2026-12-04",
+      "title": "Estate Sale",
+      "address": "1226 Greer St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196475221"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Yard Sale with Huge Variety and Vintage along with Old Fashion Prices",
+      "title": "Yard Sale with Huge Variety and Vintage along with Old Fashion Prices",
+      "address": "501 Deer Creek Dr, San Marcos, TX 78666",
+      "url": "https://garagesalefinder.com/s/N9CRv/501-deer-creek-dr-san-marcos-tx-78666"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ualhohoholidayetth1snueshcdxdblwkdze",
+      "title": "Annual Ho Ho Holiday Christmas Market",
+      "address": "3310 N. New Braunfels near Funston, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-annual-ho-ho-holiday/ettH1snuesHcdXdBLWKdZE"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-saleinnixontxnr2lrjhx5n6jennr7ipfjv",
+      "title": "ESTATE SALE in NIXON, TX",
+      "address": "Hwy 80 N near school, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/pandora-estate-sale-in-nixon-tx/nR2LrJHX5n6jennr7iPfJV"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ardsalehondotx8qy84aw9fktdxo7ddm1kay",
+      "title": "Huge Yard Sale Hondo, Tx",
+      "address": "1300 County Road 241, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/hondo-huge-yard-sale-hondo-tx/8qy84aW9fkTDXo7dDm1kAy"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00235081",
+      "title": "Every Treasure Has a Story!",
+      "address": "914 Persian Garden, San Antonio, TX 78260",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/every-treasure-has-a-story-general_1090"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.47000,-98.78000|Multi-Family Garage/Yard Sale",
+      "title": "Multi-Family Garage/Yard Sale",
+      "address": "2204 Calate Rdg, San Antonio, TX 78253",
+      "url": "https://garagesalefinder.com/s/N9CKM/2204-calate-rdg-san-antonio-tx-78253"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.43000,-98.52000|Multifamily Yard Sale",
+      "title": "Multifamily Yard Sale",
+      "address": "1619 W Poplar St, San Antonio, TX 78207",
+      "url": "https://garagesalefinder.com/s/N9CFK/1619-w-poplar-st-san-antonio-tx-78207"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Garage sale",
+      "title": "Garage sale",
+      "address": "8528 Woodcliff Blvd, Selma, TX 78154",
+      "url": "https://garagesalefinder.com/s/N9CFn/8528-woodcliff-blvd-selma-tx-78154"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-14323clearcreeksanantoniotx-2026-12-05",
+      "title": "Snap-On Man Downsizes 50-Year Home!",
+      "address": "14323 Clear Creek, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196472951"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-2204calaterdgsanantoniotx-2026-12-04",
+      "title": "Multi-Family Garage/Yard Sale",
+      "address": "2204 Calate Rdg, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196475927"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-1619wpoplarstsanantoniotx-2026-12-04",
+      "title": "Multifamily Yard Sale",
+      "address": "1619 W Poplar St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196475817"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-8528woodcliffblvdselmatx-2026-12-04",
+      "title": "Garage Sale",
+      "address": "8528 Woodcliff Blvd, Selma, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196475813"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-oodbuckeyeih104breja2adzjwmbbwugrlqj",
+      "title": "*1446 W Lynwood @ Buckeye * IH-10 @ Hildebrand Area",
+      "address": "1446 W Lynwood near Buckeye, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-1446-lynwood-buckeye-ih-10/4bREja2adzjwmBbWUGrLqj"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.57429,-98.42825|YARD SALE — Coral Grove",
+      "title": "YARD SALE — Coral Grove",
+      "address": "3235 Coral Grove Drive, San Antonio, TX 78247",
+      "url": "https://nextdoor.com/local_events/R-HfcZ3_ddfs/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.58445,-98.24258|HUGE 3 Family Yard Sale of the Year",
+      "title": "HUGE 3 Family Yard Sale of the Year",
+      "address": "217 Long Cove Drive, Cibolo, TX",
+      "url": "https://www.facebook.com/marketplace/item/4666491773673885"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.57302,-98.40425|HOUSE CONTENTS SALE WITH TWO FAMILY YARD SALE",
+      "title": "HOUSE CONTENTS SALE WITH TWO FAMILY YARD SALE",
+      "address": "4439 Hay Market, San Antonio, TX",
+      "url": "https://www.facebook.com/marketplace/item/1140094872167373"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.41629,-98.59686|GARAGE SALE — Van De Walle",
+      "title": "GARAGE SALE — Van De Walle",
+      "address": "1711 Marwhite, San Antonio, TX",
+      "url": "https://nextdoor.com/p/KZPsGgTmjfs2"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51277,-98.65897|YARD SALE — Mainland Woods",
+      "title": "YARD SALE — Mainland Woods",
+      "address": "9034 Veranda Court, San Antonio, TX",
+      "url": "https://nextdoor.com/p/SFKRnTSprGrp"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.61018,-98.16152|YARD SALE — Harvest Hills community sale, Marion",
+      "title": "YARD SALE — Harvest Hills community sale, Marion",
+      "address": "3405 Harolds Hill, Marion, TX",
+      "url": "https://nextdoor.com/p/TXFzc6JqrGyS"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52926,-98.53854|ESTATE SALE — Wildwood",
+      "title": "ESTATE SALE — Wildwood",
+      "address": "158 Algerita Drive, San Antonio, TX",
+      "url": "https://nextdoor.com/p/5LsH8sB2ct7R"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.39589,-98.71564|GARAGE SALE — Champion Landing",
+      "title": "GARAGE SALE — Champion Landing",
+      "address": "11307 Simple Spot, San Antonio, TX 78245",
+      "url": "https://nextdoor.com/p/KZPsGgTmjfs2"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-leyardsale2728mt7lnvgzf7johuaoii4era",
+      "title": "Moving Sale / Yard sale      2728 W. Southcross 78212",
+      "address": "2728 W. southcross, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-moving-sale-yard-sale-2728/mT7LNVgZf7JohUAoii4Era"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42000,-98.57000|Huge church sale",
+      "title": "Huge church sale",
+      "address": "747 SW 39th St, San Antonio, TX 78237",
+      "url": "https://garagesalefinder.com/s/N9CLk/747-sw-39th-st-san-antonio-tx-78237"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.52000|Big garage sale",
+      "title": "Big garage sale",
+      "address": "307 Addax Dr, San Antonio, TX 78213",
+      "url": "https://garagesalefinder.com/s/N9ENr/307-addax-dr-san-antonio-tx-78213"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-efreshhotmealsoqwernvktapwu7s6ckv6or",
+      "title": "Fresh hot meals❤",
+      "address": "774 pecan row 78132 new Braunfels, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/canyon-lake-fresh-hot-meals/oQwErnVktapwu7S6ckV6or"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42000,-98.70000|Community garage sale",
+      "title": "Community garage sale",
+      "address": "14668 Semele Vw, San Antonio, TX 78245",
+      "url": "https://garagesalefinder.com/s/N9ExT/14668-semele-vw-san-antonio-tx-78245"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-307addaxdrsanantoniotx-2026-12-05",
+      "title": "Big Garage Sale",
+      "address": "307 Addax Dr, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196476427"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-747sw39thstsanantoniotx-2026-12-06",
+      "title": "Huge Church Sale",
+      "address": "747 SW 39th St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196476261"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-hugemovingsalenurvfc9gimhctrfrkjxwpe",
+      "title": "Huge moving sale",
+      "address": "345 Northshore trail, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/new-braunfels-huge-moving-sale/nUrvFC9GiMHCtRFRKjXWPe"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-saleallmustgojgw5sukmpdhboxnd3msnvu",
+      "title": "Moving Sale —All must go Dec 5th",
+      "address": "13111 almond bend lane, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/universal-city-moving-sale-all-must-go/jGW5sukMpDHboxnD3MSNVU"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42260,-98.68567|YARD SALE",
+      "title": "YARD SALE",
+      "address": "10307 Cone Hill Dr, San Antonio, TX 78245",
+      "url": "https://facebook.com/groups/onlinegaragesalebuyselltradeinsanantonio/permalink/28937643399252074/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.40552,-98.47754|YARD SALE",
+      "title": "YARD SALE",
+      "address": "611 Carolina St., San Antonio",
+      "url": "https://facebook.com/groups/388018294324151/permalink/1042999615492679/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.63826,-98.47259|HUGE YARD SALE",
+      "title": "HUGE YARD SALE",
+      "address": "21215 Leslie Carson, San Antonio",
+      "url": "https://facebook.com/groups/388018294324151/permalink/1042880362171271/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.41279,-98.72136|GARAGE SALE",
+      "title": "GARAGE SALE",
+      "address": "11518 Butterfly Walk, San Antonio, TX",
+      "url": "https://nextdoor.com/for_sale_and_free/78e77930-0eeb-48cb-9f84-d6646063ea9c/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.56491,-98.23225|YARD SALE",
+      "title": "YARD SALE",
+      "address": "129 Comanche Cir, Cibolo, TX",
+      "url": "https://www.facebook.com/marketplace/item/1468335171386939"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51598,-98.66408|YARD SALE",
+      "title": "YARD SALE",
+      "address": "9214 Steamboat Run, San Antonio, TX 78250",
+      "url": "https://www.facebook.com/marketplace/item/1588851352582056"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.43974,-98.51417|YARD SALE",
+      "title": "YARD SALE",
+      "address": "1607 W Poplar, San Antonio",
+      "url": "https://www.facebook.com/marketplace/item/1177698654786879"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.34666,-98.42049|ESTATE SALE",
+      "title": "ESTATE SALE",
+      "address": "3715 Newton Bay, San Antonio, TX 78223",
+      "url": "https://nextdoor.com/local_events/q7b7r9DMWK2d"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.43016,-98.68845|YARD SALE",
+      "title": "YARD SALE",
+      "address": "831 Dekalb, San Antonio, TX",
+      "url": "https://nextdoor.com/local_events/mmg5MxThtxfn/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.50470,-98.61384|YARD SALE",
+      "title": "YARD SALE",
+      "address": "6511 Trotter Lane, San Antonio, TX 78240",
+      "url": "https://nextdoor.com/for_sale_and_free/3f63b572-52d4-4bff-a9ec-d7ce9e3698f0/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.45629,-98.74442|MULTI FAMILY GARAGE SALE",
+      "title": "MULTI FAMILY GARAGE SALE",
+      "address": "2204 Calate Ridge, San Antonio, TX 78253",
+      "url": "https://nextdoor.com/for_sale_and_free/9b8b0020-cd5b-41da-bbcd-120bb3184b15/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.45065,-98.58169|YARD SALE",
+      "title": "YARD SALE",
+      "address": "4805 Pettus Street, San Antonio, TX",
+      "url": "https://nextdoor.com/local_events/bhdcx4ztwwwC/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.56115,-98.51536|CHRISTMAS GARAGE SALE",
+      "title": "CHRISTMAS GARAGE SALE",
+      "address": "12806 Vista Haven, San Antonio, TX 78216",
+      "url": "https://www.facebook.com/marketplace/item/2359660674809709"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.40320,-98.64441|GARAGE SALE",
+      "title": "GARAGE SALE",
+      "address": "7919 Chaps, San Antonio, TX 78227",
+      "url": "https://www.facebook.com/marketplace/item/1712103890515599"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.55296,-98.51994|MOVING SALE",
+      "title": "MOVING SALE",
+      "address": "1410 Tarton Lane, San Antonio, TX",
+      "url": "https://nextdoor.com/local_events/NZmqJNMr5BdX"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.59377,-98.44677|GARAGE SALE",
+      "title": "GARAGE SALE",
+      "address": "16915 Turkey Point St, San Antonio, TX",
+      "url": "https://nextdoor.com/local_events/ShFPf4NRhqFq/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.56057,-98.39047|GARAGE SALE",
+      "title": "GARAGE SALE",
+      "address": "5120–5130 La Posita Street, San Antonio, TX",
+      "url": "https://nextdoor.com/local_events/y9d_7Jbbkc8j/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51621,-98.70398|YARD SALE",
+      "title": "YARD SALE",
+      "address": "8127 Arrowhead Pool, San Antonio, TX",
+      "url": "https://nextdoor.com/local_events/ktNcBRfsWn5X"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.39000,-98.39000|Garage sale",
+      "title": "Garage sale",
+      "address": "5127 Terlingua Pass, San Antonio, TX 78222",
+      "url": "https://garagesalefinder.com/s/N9EXY/5127-terlingua-pass-san-antonio-tx-78222"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.46000,-98.68000|Garage Sale",
+      "title": "Garage Sale",
+      "address": "9550 Mulberry Path, San Antonio, TX 78251",
+      "url": "https://garagesalefinder.com/s/N9EJY/9550-mulberry-path-san-antonio-tx-78251"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42000,-98.70000|Texas Research Park Community Garage sale",
+      "title": "Texas Research Park Community Garage sale",
+      "address": "15796 Selene Vw, San Antonio, TX 78245",
+      "url": "https://garagesalefinder.com/s/N9ElC/15796-selene-vw-san-antonio-tx-78245"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-5127terlinguapasssanantoniotx-2026-12-05",
+      "title": "Garage Sale",
+      "address": "5127 Terlingua Pass, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196477357"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-9550mulberrypathsanantoniotx-2026-12-05",
+      "title": "Garage Sale",
+      "address": "9550 Mulberry Path, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196477295"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "eso-2477001",
+      "title": "Timeless Beauty Estate Sale in Boerne, TX. Bidding ends 12/15.",
+      "address": "Boerne, TX 78006",
+      "url": "https://estatesales.org/estate-sales/tx/boerne/78006/timeless-beauty-estate-sale-in-2477001"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.60950,-98.61691|Estate Sale — La Cantera",
+      "title": "Estate Sale — La Cantera",
+      "address": "6818 Arrow Way, San Antonio, TX 78256",
+      "url": "https://www.facebook.com/marketplace/item/2180174102661025"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.48616,-98.61082|Multi-Family Garage Sale",
+      "title": "Multi-Family Garage Sale",
+      "address": "5765 Watercress Dr, San Antonio",
+      "url": "https://facebook.com/groups/388018294324151/permalink/1044226192036688/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.36973,-98.43063|Huge Two-Day Garage Sale",
+      "title": "Huge Two-Day Garage Sale",
+      "address": "135 Dublin, San Antonio, TX 78204",
+      "url": "https://facebook.com/groups/SanAntonioTXCommunity/permalink/4762030514018315/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42904,-98.68547|Multiple Families Garage Sale — Heritage",
+      "title": "Multiple Families Garage Sale — Heritage",
+      "address": "10318 Old Farm, San Antonio, TX",
+      "url": "https://nextdoor.com/p/xJmR8FKQmnGr"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.40204,-98.89035|Garage Sale",
+      "title": "Garage Sale",
+      "address": "2563 FM 471 North, Castroville, TX",
+      "url": "https://nextdoor.com/local_events/pLbwxD-yg_WP/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52800,-98.61387|Multi-Family Yard Sale — Lost Oaks",
+      "title": "Multi-Family Yard Sale — Lost Oaks",
+      "address": "8835 Lost Bend, San Antonio, TX",
+      "url": "https://nextdoor.com/local_events/phgZWd9MBSh_/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.70846,-98.49229|Retro and Vintage Estate Sale",
+      "title": "Retro and Vintage Estate Sale",
+      "address": "27612 Bonn Mountain, Timberwood Park, San Antonio, TX 78260",
+      "url": "https://nextdoor.com/p/LnmPKM8q6kxM"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52310,-98.31598|Yard Sale",
+      "title": "Yard Sale",
+      "address": "110 Meadow Way, San Antonio, TX 78109",
+      "url": "https://www.facebook.com/marketplace/item/2588815578294024"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.40641,-98.52544|Yard Sale",
+      "title": "Yard Sale",
+      "address": "510 Ceralvo St, San Antonio, TX 78207",
+      "url": "https://www.facebook.com/marketplace/item/962990143417613"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.53700,-98.49901|Christmas Yard Sale — Greater Harmony Hills",
+      "title": "Christmas Yard Sale — Greater Harmony Hills",
+      "address": "326 Serenade Drive, San Antonio",
+      "url": "https://nextdoor.com/for_sale_and_free/08792509-8596-4fa0-83f6-f1dcf7a436f3/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.38985,-98.36879|Yard Sale",
+      "title": "Yard Sale",
+      "address": "6211 Still Meadow, San Antonio",
+      "url": "https://nextdoor.com/p/TC_pNwLHtG4J"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.48545,-98.55354|Yard Sale",
+      "title": "Yard Sale",
+      "address": "235 Pleasant Drive, Balcones Heights, TX",
+      "url": "https://nextdoor.com/local_events/m82WJYz6WBKn/"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42478,-98.63362|Huge Garage Sale (Moving) — Meadow Village",
+      "title": "Huge Garage Sale (Moving) — Meadow Village",
+      "address": "7138 Pineville Rd, San Antonio, TX",
+      "url": "https://nextdoor.com/p/rZP7JFt7khpX"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.46000,-98.68000|Mini garage sale and pop up",
+      "title": "Mini garage sale and pop up",
+      "address": "1015 Magnolia Fld, San Antonio, TX 78251",
+      "url": "https://garagesalefinder.com/s/N9E0k/1015-magnolia-fld-san-antonio-tx-78251"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-1015magnoliafldsanantoniotx-2026-12-06",
+      "title": "Mini Garage Sale And Pop Up",
+      "address": "1015 Magnolia Fld, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196477747"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.52000|A Lifetime of Love, Travel & Treasured Memories – San Antonio Estate Sale",
+      "title": "A Lifetime of Love, Travel & Treasured Memories – San Antonio Estate Sale",
+      "address": "San Antonio, TX 78213",
+      "url": "https://garagesalefinder.com/s/N9EEk/san-antonio-tx-78213"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Canyon Lake Delights! Online Auction by Caring Transitions - Ends 12/16!",
+      "title": "Canyon Lake Delights! Online Auction by Caring Transitions - Ends 12/16!",
+      "address": "New Braunfels, TX 78133",
+      "url": "https://garagesalefinder.com/s/N9EEw/new-braunfels-tx-78133"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.47000,-98.78000|San Antonio Home for the Holidays Estate Sale- Christmas, Clothes, Collectibles & More!",
+      "title": "San Antonio Home for the Holidays Estate Sale- Christmas, Clothes, Collectibles & More!",
+      "address": "San Antonio, TX 78253",
+      "url": "https://garagesalefinder.com/s/N9Esx/san-antonio-tx-78253"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Seguin Farm Estate Sale",
+      "title": "Seguin Farm Estate Sale",
+      "address": "Seguin, TX 78155",
+      "url": "https://garagesalefinder.com/s/N9EVx/seguin-tx-78155"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "cl-farmestatesale8gkj2sstdfzmmirkdz6x2u",
+      "title": "Seguin Farm Estate Sale",
+      "address": "seguin near seguin, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/seguin-seguin-farm-estate-sale/8gKJ2sSTdfZmMiRKdz6X2u"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-mstuesdaynights3vqgzrtqupfbsp5qwsrfzf",
+      "title": "AUCTION TCA - Tim's Tuesday Nights In December - 12/08/26 @ 7pm",
+      "address": "15316 FM 725 near Indian Trail, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/seguin-auction-tca-tims-tuesday-nights/3VQGZrTqupFBSp5QwsrFzf"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00235771",
+      "title": "Garage Sale",
+      "address": "137 Seeling, San Antonio, TX 78228",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/garage-sale-general_1105"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Timeless Treasures: Clocks, Art, & More Online Auction by Caring Transitions - Ends 12/16!",
+      "title": "Timeless Treasures: Clocks, Art, & More Online Auction by Caring Transitions - Ends 12/16!",
+      "address": "La Vernia, TX 78121",
+      "url": "https://garagesalefinder.com/s/N9EAu/la-vernia-tx-78121"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.51000,-98.67000|Yard Sale Friday Only 7-1",
+      "title": "Yard Sale Friday Only 7-1",
+      "address": "9371 Brushy Pt, San Antonio, TX 78250",
+      "url": "https://garagesalefinder.com/s/N9ErM/9371-brushy-pt-san-antonio-tx-78250"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-9371brushyptsanantoniotx-2026-12-11",
+      "title": "Yard Sale Friday Only 7-1",
+      "address": "9371 Brushy Pt, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196479153"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Massive Vintage Media and Collectibles Sale",
+      "title": "Massive Vintage Media and Collectibles Sale",
+      "address": "17305 I-35 N, Schertz, TX 78154",
+      "url": "https://garagesalefinder.com/s/N9EKv/17305-i35-n-schertz-tx-78154"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "yss-17305i35nschertztx-2026-12-11",
+      "title": "Massive Vintage Media And Collectibles Sale",
+      "address": "17305 I-35 N, Schertz, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196479741"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.45925,-98.46813|Holiday Gift Deals — Avalon Estates",
+      "title": "Holiday Gift Deals — Avalon Estates",
+      "address": "3601 Broadway, San Antonio, TX 78209",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78209/5164392"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.44352,-98.50791|SALE, 50% OFF — 351 Culebra",
+      "title": "SALE, 50% OFF — 351 Culebra",
+      "address": "351 Culebra, San Antonio, TX 78201",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78201/5158845"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.49660,-98.42053|HUGE WAREHOUSE SALE — Alamo City Mercantile",
+      "title": "HUGE WAREHOUSE SALE — Alamo City Mercantile",
+      "address": "3903 Eisenhauer, San Antonio, TX 78218",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78218/5182008"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-citymovingsale4qcypggbfbyendsaxwzq9v",
+      "title": "Moving sale",
+      "address": "218 crystal canyon terrace, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/universal-city-moving-sale/4QCYPGGbFByeNdSAxwzQ9v"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Multi Family Yard Sale",
+      "title": "Multi Family Yard Sale",
+      "address": "Glacier Bay St, San Antonio, TX 78242",
+      "url": "https://garagesalefinder.com/s/N9MHv/glacier-bay-st-san-antonio-tx-78242"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "yss-glacierbaystsanantoniotx-2026-12-11",
+      "title": "Multi Family Yard Sale",
+      "address": "Glacier Bay St, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196480551"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-yardsalefriday1wa5m5fchxsh6zo798gtam",
+      "title": "3-Family Yard Sale (Friday December 11th ● 518 Tacoma Ave. 78221",
+      "address": "518 Tacoma Ave 78221 near W. Harding Blvd., San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-family-yard-sale-friday/1WA5m5fChxSh6Zo798GtaM"
+    },
+    {
+      "reason": "business_liquidation",
+      "input_file": "san-antonio.json",
+      "id": "cl-salefrisatdecewkvjezhudjuqnmwgt2z7e",
+      "title": "Estate Sale - Fri & Sat Dec 11-12 (Converse)",
+      "address": "9538 Lookover Bay, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-estate-sale-fri-sat-dec/ewKVjezhudjuQnmwGt2Z7e"
+    },
+    {
+      "reason": "implausible_sale_window",
+      "input_file": "san-antonio.json",
+      "id": "cl-stmasgaragesalemdujmni22gwnl3cdhkemvw",
+      "title": "EPIC CHRISTMAS GARAGE SALE WITH TECH, VIDEO GAMES, ELECTRONICS, STAR W",
+      "address": "Hillside Trl, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-epic-christmas-garage-sale/mDUjMNi22GWnL3CdhkeMVw"
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "address|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1104 W. Mistletoe AVE",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.48577,-98.37141|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "5914 CASTLE HUNT DR, San Antonio, TX 78218",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.57289,-98.47710|City-permitted estate sale",
+      "title": "City-permitted estate sale",
+      "address": "14323 CLEAR CREEK ST, San Antonio, TX 78232",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.41277,-98.53338|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "862 JEAN ST, San Antonio, TX 78207",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.57057,-98.36504|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "14235 PURPLE MARTIN, San Antonio, TX 78233",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.47295,-98.63981|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "7463 PIPERS BLUFF, San Antonio, TX 78251",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.47095,-98.52209|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1626 SANTA ANNA, San Antonio, TX 78201",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.49577,-98.68126|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "5850 CLIFFDALE, San Antonio, TX 78250",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.38918,-98.38389|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "5247 HICKORY PLACE, San Antonio, TX 78222",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.55819,-98.46063|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "12326 ASHLEY PLACE, San Antonio, TX 78247",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.58105,-98.43062|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "15306 ELM PARK DR, San Antonio, TX 78247",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.38040,-98.51478|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "713 DIVISION, San Antonio, TX 78225",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.51055,-98.41701|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "3922 HIGHCLIFF DR, San Antonio, TX 78218",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.45427,-98.57856|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "415 GLOBE AVE, San Antonio, TX 78228",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "address|Idalia Guzman",
+      "title": "Idalia Guzman",
+      "address": "2118 Hunter BLVD",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.44961,-98.56103|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "155 CAMINO SANTA MARIA, San Antonio, TX 78228",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.33180,-98.42870|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "213 MARGO ST, San Antonio, TX 78223",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.53547,-98.67661|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "10038 FALL HARVEST, San Antonio, TX 78254",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.34027,-98.53232|8510 ZARZAMORA ST",
+      "title": "8510 ZARZAMORA ST",
+      "address": "8510 S ZARZAMORA ST, San Antonio, TX 78224",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.42178,-98.56902|607 34TH ST",
+      "title": "607 34TH ST",
+      "address": "607 SW 34TH ST, San Antonio, TX 78237",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.40350,-98.53751|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "835 BRADY BLVD, San Antonio, TX 78207",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.47868,-98.51656|1321 HERMOSA DR",
+      "title": "1321 HERMOSA DR",
+      "address": "1321 W HERMOSA DR, San Antonio, TX 78201",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.36042,-98.53172|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1433 KENDALIA AVE, San Antonio, TX 78224",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.33154,-98.55167|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1918 PALO ALTO RD, San Antonio, TX 78211",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.45366,-98.53630|622 JOSEPHINE TOBIN",
+      "title": "622 JOSEPHINE TOBIN",
+      "address": "622 S JOSEPHINE TOBIN, San Antonio, TX 78201",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.58793,-98.43495|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "3222 NANCY FALL, San Antonio, TX 78247",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.40613,-98.66035|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "506 DEMYA, San Antonio, TX 78227",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.62610,-98.45518|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1715 ENCINO ROCK, San Antonio, TX 78259",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.45775,-98.61161|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "6318 VIVA MAX, San Antonio, TX 78238",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.33805,-98.54557|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "2402 PATRON, San Antonio, TX 78224",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.36163,-98.48925|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "254 CLUTTER AVE, San Antonio, TX 78214",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.37253,-98.49127|601 HARLAN AVE",
+      "title": "601 HARLAN AVE",
+      "address": "601 E HARLAN AVE, San Antonio, TX 78214",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.45971,-98.57727|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "227 COLFAX ST, San Antonio, TX 78228",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.46304,-98.52077|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1446 W LYNWOOD, San Antonio, TX 78201",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.36601,-98.45847|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "510 KOEHLER COURT, San Antonio, TX 78223",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.38431,-98.44193|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "3903 MEADOWLARK AVE, San Antonio, TX 78210",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.38701,-98.38234|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "3507 TRUCE OAK, San Antonio, TX 78222",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.30069,-98.59994|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "12227 DOWER HEIGHTS, San Antonio, TX 78073",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.52953,-98.53786|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "158 ALGERITA DR, San Antonio, TX 78230",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.65360,-98.51293|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "914 PERSIAN GARDEN, San Antonio, TX 78260",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.36361,-98.48525|414 HUFF",
+      "title": "414 HUFF",
+      "address": "414 E HUFF, San Antonio, TX 78214",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.56090,-98.51525|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "12806 VISTA HAVEN, San Antonio, TX 78216",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.54968,-98.59701|City-permitted estate sale",
+      "title": "City-permitted estate sale",
+      "address": "5742 CEDAR COVE, San Antonio, TX 78249",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.33433,-98.49489|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "8946 HEATHER COURT, San Antonio, TX 78221",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.38875,-98.45357|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1226 GREER ST, San Antonio, TX 78210",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.56993,-98.54764|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "3631 HUNTERS PIER, San Antonio, TX 78230",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.37473,-98.43680|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "226 POLLYDALE DR, San Antonio, TX 78223",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.43218,-98.58684|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "6542 MONTEREY ST, San Antonio, TX 78237",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.35542,-98.60495|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "5415 RAY ELLISON BLVD, San Antonio, TX 78242",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.33422,-98.63555|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "6910 TIDES TRAILS, San Antonio, TX 78252",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.57022,-98.46438|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1702 FOREST SPRING ST, San Antonio, TX 78232",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.46973,-98.53100|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "2806 FREDERICKSBURG RD, San Antonio, TX 78201",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.58850,-98.36431|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "16539 FOX KNOLL, San Antonio, TX 78247",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.47714,-98.60229|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "5826 DEER HORN DR, San Antonio, TX 78238",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.58907,-98.54348|City-permitted estate sale",
+      "title": "City-permitted estate sale",
+      "address": "3 CHARTERWOOD, San Antonio, TX 78248",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.34410,-98.51866|920 AMBER",
+      "title": "920 AMBER",
+      "address": "920 W AMBER, San Antonio, TX 78221",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.49883,-98.58376|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "6903 DOROTHY LOUISE DR, San Antonio, TX 78229",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.31573,-98.52606|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "10135 HARR KNOLL, San Antonio, TX 78224",
+      "url": null
+    }
+  ],
+  "merged": [
+    {
+      "kept": "yss-3546loop337bldg3suiteanewbraunfelstx-2026-12-02",
+      "address": "3546 Loop 337 Bldg 3 Suite A, New Braunfels, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9C2t/3546-loop-337-bldg-3-suite-a-new-braunfels-tx-78130",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196474657"
+      ],
+      "titles": [
+        "Jewelry And Native American Collectibles For Christmas",
+        "Jewelry and Native American Collectibles for Christmas"
+      ]
+    },
+    {
+      "kept": "wcn-392313",
+      "address": "181 Country Gardens, La Vernia, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://www.wilsoncountynews.com/classifieds/garage-sale/392305/",
+        "https://www.wilsoncountynews.com/classifieds/garage-sale/392313/"
+      ],
+      "titles": [
+        "La Vernia Multi-family garage sale",
+        "Wilson County LAVERNIA. Multi-Family Garage Sale"
+      ]
+    },
+    {
+      "kept": "eso-2474896",
+      "address": "15711 Wood Sorrel, San Antonio, TX 78247",
+      "merged_records": 2,
+      "source_urls": [
+        "https://estatesales.org/estate-sales/tx/san-antonio/78247/30-years-of-treasures-estate-2474896",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196469241"
+      ],
+      "titles": [
+        "30 Years Of Treasures — Estate Sale!",
+        "30 YEARS OF TREASURES — ESTATE SALE!"
+      ]
+    },
+    {
+      "kept": "yss-14219jonesmaltsbergerrdsanantoniotx-2026-12-11",
+      "address": "14219 Jones Maltsberger Rd, San Antonio, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9C8j/14219-jones-maltsberger-rd-san-antonio-tx-78247",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196476255"
+      ],
+      "titles": [
+        "Garage Sale",
+        "Garage Sale"
+      ]
+    },
+    {
+      "kept": "yss-6827enchantedspringsdrsanantoniotx-2026-12-11",
+      "address": "6827 Enchanted Springs Dr, San Antonio, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9EK0/6827-enchanted-springs-dr-san-antonio-tx-78249",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196479757"
+      ],
+      "titles": [
+        "Multi Family Garage Sale Fri 12/11-Sat 12/2",
+        "Multi family Garage sale Fri 12/11-Sat 12/2"
+      ]
+    },
+    {
+      "kept": "yss-211herweckdrsanantoniotx-2026-12-12",
+      "address": "211 Herweck Dr, San Antonio, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9MNT/211-herweck-dr-san-antonio-tx-78213",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196480263"
+      ],
+      "titles": [
+        "Huge Multi-Family Garage Sale!",
+        "HUGE MULTI-FAMILY GARAGE SALE!"
+      ]
+    },
+    {
+      "kept": "yss-3622stormmoonconversetx-2026-12-12",
+      "address": "3622 Storm Moon, Converse, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9M50/3622-storm-moon-converse-tx-78109",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196480443"
+      ],
+      "titles": [
+        "Yard Sale!",
+        "Yard Sale!"
+      ]
+    },
+    {
+      "kept": "eso-2477855",
+      "address": "4714 Shavano Oak, San Antonio, TX 78249",
+      "merged_records": 2,
+      "source_urls": [
+        "https://estatesales.org/estate-sales/tx/san-antonio/78249/huge-offeronly-estate-sale-antiques-2477855",
+        "https://www.craigslist.org/view/d/san-antonio-estate-sale-sat-am-shavano/xsPRz83nKAPRr8Gm6A5tzU"
+      ],
+      "titles": [
+        "Estate Sale Sat 8 AM, Shavano Park: Antiques, Breweriana, Art, Furniture",
+        "Huge Offer-Only Estate Sale: Antiques, British Pub Signs, Art, Furniture"
+      ]
+    },
+    {
+      "kept": "yss-8099blancordsanantoniotx-2026-12-11",
+      "address": "8099 Blanco Rd, San Antonio, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9ELP/8099-blanco-rd-san-antonio-tx-78213",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196480137"
+      ],
+      "titles": [
+        "Huge Overdue Garage Sale",
+        "HUGE overdue Garage Sale"
+      ]
+    },
+    {
+      "kept": "yss-8007forestcabinliveoaktx-2026-12-12",
+      "address": "8007 Forest Cabin, Live Oak, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9EWU/8007-forest-cabin-live-oak-tx-78233",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196479817"
+      ],
+      "titles": [
+        "Big Garage Sale – Small Prices, Big Purpose! All Proceeds Help The Homeless!",
+        "BIG Garage Sale – Small Prices, Big Purpose! All Proceeds Help the Homeless!"
+      ]
+    },
+    {
+      "kept": "yss-103zorniadrsanantoniotx-2026-12-12",
+      "address": "103 Zornia Dr, San Antonio, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9Mov/103-zornia-dr-san-antonio-tx-78213",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196480303"
+      ],
+      "titles": [
+        "Yard/Garage Sale",
+        "Yard/Garage Sale"
+      ]
+    },
+    {
+      "kept": "yss-1007mtseroloddrsanantoniotx-2026-12-12",
+      "address": "1007 Mt Serolod Dr, San Antonio, TX",
+      "merged_records": 3,
+      "source_urls": [
+        "https://estatesales.org/estate-sales/tx/san-antonio/78213/a-lifetime-of-love-travel-2477477",
+        "https://garagesalefinder.com/s/N9EEk/1007-mt-serolod-dr-san-antonio-tx-78213",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196478803"
+      ],
+      "titles": [
+        "A Lifetime Of Love, Travel & Treasured Memories – San Antonio Estate Sale",
+        "A Lifetime of Love, Travel & Treasured Memories – San Antonio Estate Sale",
+        "A Lifetime of Love, Travel & Treasured Memories – San Antonio Estate Sale"
+      ]
+    },
+    {
+      "kept": "yss-12914cedarflysanantoniotx-2026-12-11",
+      "address": "12914 Cedar Fly, San Antonio, TX",
+      "merged_records": 3,
+      "source_urls": [
+        "https://estatesales.org/estate-sales/tx/san-antonio/78253/san-antonio-home-for-the-2477095",
+        "https://garagesalefinder.com/s/N9Esx/12914-cedar-fly-san-antonio-tx-78253",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196477815"
+      ],
+      "titles": [
+        "San Antonio Home For The Holidays Estate Sale- Christmas, Clothes, Collectibles & More!",
+        "San Antonio Home for the Holidays Estate Sale- Christmas, Clothes, Collectibles & More!",
+        "San Antonio Home for the Holidays Estate Sale- Christmas, Clothes, Collectibles & More!"
+      ]
+    },
+    {
+      "kept": "eso-2478061",
+      "address": "1300 Oak St, Schertz, TX 78154",
+      "merged_records": 2,
+      "source_urls": [
+        "https://estatesales.org/estate-sales/tx/schertz/78154/multifamily-estate-sale-2478061",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196481543"
+      ],
+      "titles": [
+        "Multi-Family Estate Sale",
+        "Multi-Family Estate sale"
+      ]
+    },
+    {
+      "kept": "yss-1911alphawolfbaysanantoniotx-2026-12-12",
+      "address": "1911 Alpha Wolf Bay, San Antonio, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9MHa/1911-alpha-wolf-bay-san-antonio-tx-78245",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196480595"
+      ],
+      "titles": [
+        "One Day Only Yard Sale!",
+        "One day Only yard sale!"
+      ]
+    },
+    {
+      "kept": "yss-9538lookoverbayconversetx-2026-12-11",
+      "address": "9538 Lookover Bay, Converse, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9Mxa/9538-lookover-bay-converse-tx-78109",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196480781"
+      ],
+      "titles": [
+        "Estate Sale - Fri & Sat Dec 11-12 (Converse)",
+        "Estate Sale - Fri & Sat Dec 11-12 (Converse)"
+      ]
+    }
+  ]
+}

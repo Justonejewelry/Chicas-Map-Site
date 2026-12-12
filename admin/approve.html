@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Desk closed · Chicas Map</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <style>
+    body { margin: 0; min-height: 100dvh; font: 500 16px/1.45 Inter, system-ui, sans-serif; background: #121212; color: #f3eee4; }
+    main { max-width: 28rem; margin: 14vh auto; padding: 0 18px; }
+    .brand { letter-spacing: .14em; text-transform: uppercase; font-size: 12px; color: #c4b8a8; }
+    a { color: #c513af; }
+    input { width: 100%; box-sizing: border-box; margin-top: 16px; padding: 12px; border-radius: 10px; border: 1px solid #3a342e; background: #1a1714; color: #f3eee4; }
+    button { margin-top: 10px; border: 0; border-radius: 10px; padding: 12px 16px; background: #c513af; color: #fff; font-weight: 800; cursor: pointer; }
+  </style>
+<link rel="stylesheet" href="/css/site-menu.css?v=1"/></head>
+<body>
+  <div class="chica-site-menu"><details id="home-menu" data-site-menu="1"><summary class="brand" aria-label="Chicas Map menu"><picture><source srcset="/images/chica-logo-72.webp" type="image/webp"/><img src="/images/chica-logo-72.png" width="36" height="36" alt="" aria-hidden="true"/></picture><span>Chicas Map</span></summary><nav class="menu-panel" aria-label="Site"><a href="/" data-home-i18n="navHome">Home</a><details class="menu-group"><summary data-home-i18n="navFind">Find sales</summary><a href="/map/" data-home-i18n="mapShort">Map</a><a href="/map/" data-home-i18n="navPet">Pet events</a><a href="/list/" data-home-i18n="list">Sale list</a><a href="/calendar/" data-home-i18n="calendar">Sales calendar</a><a href="/#chica-hoods" data-home-i18n="hoods">Sales by neighborhood</a></details><details class="menu-group"><summary data-home-i18n="navList">List a sale</summary><a href="/submit/" data-home-i18n="add">Add my sale</a><a href="/claim/" data-home-i18n="boost">Boost My Sale</a></details><details class="menu-group"><summary>Tools</summary><a href="/deals/" data-home-i18n="deals">Deal Finder 💸</a><a href="/food/">Find Food</a><a href="/stats/" data-home-i18n="stats">Map stats</a><a href="/atlas/">Alamo Atlas</a></details><details class="menu-group"><summary>About</summary><a href="/backstory/" data-home-i18n="story">Our story</a><a href="/principle/" data-home-i18n="principle">Pack principle</a><a href="/press/" data-home-i18n="press">Press kit</a><a href="/business/" data-home-i18n="business">For businesses</a><a href="/bulletin/" data-home-i18n="contact">Contact</a><a href="/legal/" data-home-i18n="legal">Legal</a></details></nav></details></div><main>
+    <p class="brand">Chicas Map</p>
+    <h1>This desk is closed.</h1>
+    <p>Public map stays public. Approvals are not a GitHub Pages form anymore.</p>
+    <p><a href="/map">Back to the map</a></p>
+    <form id="gate" hidden>
+      <input id="code" type="password" placeholder="Owner desk" autocomplete="off" />
+      <button type="submit">Open</button>
+    </form>
+  </main>
+  <script>
+    (function () {
+      var form = document.getElementById("gate");
+      if ((location.hash || "") === "#desk") form.hidden = false;
+      form.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var v = (document.getElementById("code").value || "").trim();
+        if (v === "sentinel") {
+          sessionStorage.setItem("chica-desk", "1");
+          location.href = "/map";
+        }
+      });
+    })();
+  </script>
+<script src="/js/chica-menu.js?v=17" defer></script></body>
+</html>

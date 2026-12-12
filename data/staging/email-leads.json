@@ -1,0 +1,34 @@
+{
+  "target_date": "2026-12-12",
+  "source": "Email:EstateSales.org + GarageSaleFinder",
+  "net_new_staged": 2,
+  "incomplete_held": 0,
+  "rejected": 8,
+  "leads": [
+    {
+      "title": "Garage Sale",
+      "street_address": "67 Basswood Dr, San Antonio, TX 78213",
+      "dates": ["2026-12-12", "2026-12-13"],
+      "hours": "Priced to sell. Please no early birds.",
+      "source": "Email:GarageSaleFinder",
+      "notes": "From GSF daily Dec 12. Greater SA 78213. Not found in current public[] address search. Lat/lon pending geocode.",
+      "lat": null,
+      "lon": null,
+      "accuracy": "confirmed_address",
+      "confidence": 0.75
+    },
+    {
+      "title": "San Antonio Home for the Holidays Estate Sale- Christmas, Clothes, Collectibles & More!",
+      "street_address": "12914 Cedar Fly, San Antonio, TX 78253",
+      "dates": ["2026-12-11", "2026-12-12", "2026-12-13"],
+      "hours": "Sale starts Fri. Dec 11, 2026 at 9:00 AM CST",
+      "source": "Email:EstateSales.org",
+      "notes": "Odell Estate Sales. From ESO/GSF. Greater SA 78253. Gate entry note in source. Not in current public feed address search. Held to avoid race with in-progress chica-daily.yml run 48967592374.",
+      "lat": null,
+      "lon": null,
+      "accuracy": "confirmed_address",
+      "confidence": 0.75
+    }
+  ],
+  "notes": "Weekend master 2026-12-12. Emails scanned: 3 (2 GSF, 1 ESO). No Formspree. Rejected: online CTBids (Hard Rock 78240, Friends Family 78240, etc.), New Braunfels, Buda, Boerne, Las Vegas auction. Most other local already in feed (Enchanted Springs, Herweck, Jones Maltsberger, Mt Serolod, etc.). Staged due to running master populate to prevent double-write."
+}

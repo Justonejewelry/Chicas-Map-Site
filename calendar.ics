@@ -1,0 +1,1208 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chicas Map//Unified Sales Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chica's Map – San Antonio Sales
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:50a98407d9b6b44c60842e84215644d541c4565b@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:#636: Rust\, Dust & Musts for the Holidays
+LOCATION:#636: Port Estate Sale (address posts 9 a.m. CT the day before)\, 
+ San Antonio\, TX 78070
+DESCRIPTION:Hours not published\; verify with seller.\n#636: Rust\, Dust & 
+ Musts for the Holidays. The street address posts at 9 a.m. CT the day befo
+ re the sale begins. This pin is the sale area\, not a driveway.\nSource: A
+  Better Estate Sale\nView on Chica's Map: https://www.chicasmap.com/map/?s
+ ale=abes-636
+URL:https://www.chicasmap.com/map/?sale=abes-636
+TRANSP:TRANSPARENT
+GEO:29.4246002;-98.4951405
+END:VEVENT
+BEGIN:VEVENT
+UID:24a8ab56021cd6a597c48eede120281793cf2767@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:30 YEARS OF TREASURES — ESTATE SALE!
+LOCATION:15711 Wood Sorrel\, San Antonio\, TX 78247
+DESCRIPTION:2026-12-12 9:00 am-3:00 am\; 2026-12-12 9:00 am-3:00 am\nAfter 
+ 30 wonderful years in this home\, it’s time to pass along a lifetime of 
+ beautiful finds\, cherished collections\, and household treasures to new h
+ omes! The home is packed with high quality furniture\, collectibles\, craf
+ ts\, décor\, kitchen essentia...\nSource: EstateSales.org\nView on Chica'
+ s Map: https://www.chicasmap.com/map/?sale=eso-2474896
+URL:https://www.chicasmap.com/map/?sale=eso-2474896
+TRANSP:TRANSPARENT
+GEO:29.588222;-98.40565
+END:VEVENT
+BEGIN:VEVENT
+UID:53425e2711e94b846c6e00437d96b04c6a8f4d31@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:A Lifetime Of Love\, Travel & Treasured Memories – San Antonio Es
+ tate Sale
+LOCATION:1007 Mt Serolod Dr\, San Antonio\, TX
+DESCRIPTION:2026-12-12 9:00 am-2:00 pm\nCaring Transitions of San Antonio C
+ entral. Join us for a special estate sale celebrating the lives of a wonde
+ rful San Antonio couple who shared nearly 50 years of marriage\, adventure
+  and cherished memories. Both retired from CPS Energy\, they embraced life
+  with a passion for traveling the wor...\nSource: YardSaleSearch\nView on 
+ Chica's Map: https://www.chicasmap.com/map/?sale=yss-1007mtseroloddrsanant
+ oniotx-2026-12-12
+URL:https://www.chicasmap.com/map/?sale=yss-1007mtseroloddrsanantoniotx-202
+ 6-12-12
+TRANSP:TRANSPARENT
+GEO:29.537105;-98.5084026
+END:VEVENT
+BEGIN:VEVENT
+UID:31b6344c21c1178d69f2882f3ec13583220b8e5d@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T190000Z
+SUMMARY:Adkins Huge multi-family garage sale
+LOCATION:222 CR 323\, Adkins\, TX
+DESCRIPTION:8am-1pm\nAdkins. Huge multi-family garage sale\, 222 CR 323\, S
+ at.\, Dec. 12\, from 8-1. Tools\, baby items\, furniture\, light fixtures\
+ , doors\, Read more...\nSource: Wilson County News\nView on Chica's Map: h
+ ttps://www.chicasmap.com/map/?sale=wcn-390805
+URL:https://www.chicasmap.com/map/?sale=wcn-390805
+TRANSP:TRANSPARENT
+GEO:29.309290375795;-98.197616125656
+END:VEVENT
+BEGIN:VEVENT
+UID:2f045e9238510a89bd0d1f25b1998589c6e36671@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART:20261212T150000Z
+DTEND:20261212T200000Z
+SUMMARY:Alamo Heights Estate Sale — Tanglewood Condominiums
+LOCATION:102 RUELLE LN\, SAN ANTONIO\, TX\, 78209
+DESCRIPTION:9:00 AM – 2:00 PM\nDate and hours as posted: Saturday 12/12/2
+ 6\, 9 AM – 2 PM. Census matched "102 Ruelle" to 102 Ruelle Ln\, San Anto
+ nio\, TX 78209\; 5.1 miles from downtown San Antonio. Added Dec 12\, 2026 
+ with Justin's approval (t384u).\nUnit 103-B\, Tanglewood Condominiums (Ala
+ mo Heights). Please park on the street\, NOT in the condo parking area.\nS
+ ource: Community submission\nView on Chica's Map: https://www.chicasmap.co
+ m/map/?sale=user-102-ruelle-2026-12-12
+URL:https://www.chicasmap.com/map/?sale=user-102-ruelle-2026-12-12
+TRANSP:TRANSPARENT
+GEO:29.490994527988;-98.457617380117
+END:VEVENT
+BEGIN:VEVENT
+UID:bbe65a4894bb30764055588c93e3dda5034fe650@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BEAR SHACK COMMUNITY RUMMAGE SALE
+LOCATION:9553 Kriewald Road\, San Antonio\, TX 78245
+DESCRIPTION:Hours not published\; verify with seller.\n11 AM–5 PM. Christ
+ mas gifts and festive finds.\nSource: nextdoor\nView on Chica's Map: https
+ ://www.chicasmap.com/map/?sale=sale-e8a58141c9dcf75bd712
+URL:https://www.chicasmap.com/map/?sale=sale-e8a58141c9dcf75bd712
+TRANSP:TRANSPARENT
+GEO:29.390596429123;-98.672920267411
+END:VEVENT
+BEGIN:VEVENT
+UID:3d29d5185f22fd63f08bca49a4d53f233f1cc29b@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Big Garage Sale
+LOCATION:4103 Camfield near Culebra\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nThis Saturday Decemb
+ er 12th starting at 8:30 am. Clothing\, Fine Jewelry\, Home Decor and much
+  more! Location: 4103 Camfield\, San Antonio\, TX 78251.\nSource: Craigsli
+ st\nView on Chica's Map: https://www.chicasmap.com/map/?sale=cl-obiggarage
+ salejfrzj1pgvgvbt1he4lgrb8
+URL:https://www.chicasmap.com/map/?sale=cl-obiggaragesalejfrzj1pgvgvbt1he4l
+ grb8
+TRANSP:TRANSPARENT
+GEO:29.4734;-98.6588
+END:VEVENT
+BEGIN:VEVENT
+UID:5c1433bcfd004c891416dddab2ff2c310cb72ef4@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Big Garage Sale – Small Prices\, Big Purpose! All Proceeds Help T
+ he Homeless!
+LOCATION:8007 Forest Cabin\, Live Oak\, TX
+DESCRIPTION:Hours not published\; verify with seller.\n❤️ HUGE GARAGE S
+ ALE FOR A CAUSE! 🌲\n\nLots of stuff\, amazing deals\, and an even…\nS
+ ource: YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/
+ ?sale=yss-8007forestcabinliveoaktx-2026-12-12
+URL:https://www.chicasmap.com/map/?sale=yss-8007forestcabinliveoaktx-2026-1
+ 2-12
+TRANSP:TRANSPARENT
+GEO:29.541654;-98.341542
+END:VEVENT
+BEGIN:VEVENT
+UID:0f587110151da475fee1c149ce00a87efe416e99@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Castle Hills Garage asale
+LOCATION:108 Dani Ln near West Ave\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\n108 Dani Lane Decemb
+ er 11th and 12th at 8:00am -jewelry/silver -patio furniture -vintage dollh
+ ouse and accessories -women’s and big and tall men’s clothing -power t
+ ools -vintage quilts -fishing equipment -lots of good Christmas gifts\nSou
+ rce: Craigslist\nView on Chica's Map: https://www.chicasmap.com/map/?sale=
+ cl-illsgarageasaleumgbpcsmyxsiwz7qco6fqm
+URL:https://www.chicasmap.com/map/?sale=cl-illsgarageasaleumgbpcsmyxsiwz7qc
+ o6fqm
+TRANSP:TRANSPARENT
+GEO:29.5321;-98.5243
+END:VEVENT
+BEGIN:VEVENT
+UID:1c5c9df40ba62f745827c2562ba259bcfcbfb77e@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:CLEARING OUT STORAGE - EVERYTHING MUST GO!
+LOCATION:1842 w mistletoe\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\n--- 🚨🔥 GARAGE 
+ SALE - SATURDAY & SUNDAY - 8AM to 6PM 🔥🚨 *CLEARING OUT STORAGE - EVE
+ RYTHING MUST GO!* 📍 *1842 West Mistletoe\, San Antonio* Near I-10 & Woo
+ dlawn We are clearing out storage and EVERYTHING is priced to go! Some ite
+ ms are NEW\, some are used — all kinds of assorted items! Here’s just 
+ some of what we have: 🎨 Crafts & Jewelry Making Supplies 📚 School Su
+ pplies 👕 Clothes - All Sizes 🐶 Dog We\nSource: Craigslist\nView on C
+ hica's Map: https://www.chicasmap.com/map/?sale=cl-aringoutstorage92tiu8ev
+ gr5tgwmvr8n91g
+URL:https://www.chicasmap.com/map/?sale=cl-aringoutstorage92tiu8evgr5tgwmvr
+ 8n91g
+TRANSP:TRANSPARENT
+GEO:29.4711;-98.5356
+END:VEVENT
+BEGIN:VEVENT
+UID:2483727f114e07e4286d47aae9ed998345ce4bd0@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Come Visit Santa! Sat Dec 12th
+LOCATION:6151 NW Loop 410\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nSanta will be at Ala
+ mo Craft Co Saturday Dec 12th - 1:00pm - 2:00 pm Come take a picture. Adul
+ ts & children welcome. (Behind Olive Garden) 6151 NW Loop 410\, #302 SATX 
+ 78238\nSource: Craigslist\nView on Chica's Map: https://www.chicasmap.com/
+ map/?sale=cl-sitsantasatdecu5klssb2wzey3gxlaums8g
+URL:https://www.chicasmap.com/map/?sale=cl-sitsantasatdecu5klssb2wzey3gxlau
+ ms8g
+TRANSP:TRANSPARENT
+GEO:29.5561;-98.6095
+END:VEVENT
+BEGIN:VEVENT
+UID:768d40cafcbf3e07839fdbcf08a7c6e67a0cbac1@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Estate Sale - Fri & Sat Dec 11-12 (Converse)
+LOCATION:9538 Lookover Bay\, Converse\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nEstate Sale — Ever
+ ything Must Go!\nFriday\, Dec 11 & Saturday\, Dec 12\, 9:00 AM…\nSource:
+  YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=
+ yss-9538lookoverbayconversetx-2026-12-11
+URL:https://www.chicasmap.com/map/?sale=yss-9538lookoverbayconversetx-2026-
+ 12-11
+TRANSP:TRANSPARENT
+GEO:29.522174;-98.298556
+END:VEVENT
+BEGIN:VEVENT
+UID:6953a17268864bfa56651a3452656b6b203123fc@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Estate Sale Dec 12-13th
+LOCATION:126 Ashland Dr\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nEstate Sale Dec 12-1
+ 3th 126 Ashland Dr 78218 9am - 6pm Grab a vacuum bag take all in it for 10
+ $ Grab a trash bag of clothes take all in it for 15$ Lots of stuff at lest
+  to me\, iv got stuff posted on fb with prices also. You can haggle we wan
+ t most of the stuff gone\, prices are not firm! I wish the rest of you a M
+ erry Christmas!\nSource: Craigslist\nView on Chica's Map: https://www.chic
+ asmap.com/map/?sale=cl-saledec1213th7qhrlbweva7nnktzqhpdyn
+URL:https://www.chicasmap.com/map/?sale=cl-saledec1213th7qhrlbweva7nnktzqhp
+ dyn
+TRANSP:TRANSPARENT
+GEO:29.5046;-98.4112
+END:VEVENT
+BEGIN:VEVENT
+UID:83ee9000104d471e0692fb951912c9e88e042ca2@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:ESTATE SALE — 13759 US Hwy 87 E\, Adkins
+LOCATION:13759 US Hwy 87 E\, Adkins\, TX 78101
+DESCRIPTION:Hours not published\; verify with seller.\nEstate sale via Face
+ book Marketplace. Friday Dec 11 and Saturday Dec 12\, 9 AM–4 PM each day
+ .\nSource: facebook\nView on Chica's Map: https://www.chicasmap.com/map/?s
+ ale=sale-2913b17cbe7ec2b37eff
+URL:https://www.chicasmap.com/map/?sale=sale-2913b17cbe7ec2b37eff
+TRANSP:TRANSPARENT
+GEO:29.359923081321;-98.211863437807
+END:VEVENT
+BEGIN:VEVENT
+UID:6cfd98e0c27f533bf13b6e501f208442d31dc61a@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Everything Must SELL
+LOCATION:5526 Merlin Dr\, San Antonio\, TX 78218
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-f426c8
+ 6cad9763ad4184
+URL:https://www.chicasmap.com/map/?sale=sale-f426c86cad9763ad4184
+TRANSP:TRANSPARENT
+GEO:29.5;-98.39
+END:VEVENT
+BEGIN:VEVENT
+UID:10c89f0031ddd9449d4ba006d4993e7251090d0f@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Garage Sale
+LOCATION:67 Basswood Dr\, San Antonio\, TX 78213
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-30711d
+ 873b6327d35c94
+URL:https://www.chicasmap.com/map/?sale=sale-30711d873b6327d35c94
+TRANSP:TRANSPARENT
+GEO:29.52;-98.52
+END:VEVENT
+BEGIN:VEVENT
+UID:1af92eec409f3d7bddd7b4a47201278e6432ac12@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Garage Sale
+LOCATION:14219 Jones Maltsberger Rd\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nHousehold and kitche
+ n items\, Christmas decorations\, outdoor displays and light…\nSource: Y
+ ardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=ys
+ s-14219jonesmaltsbergerrdsanantoniotx-2026-12-11
+URL:https://www.chicasmap.com/map/?sale=yss-14219jonesmaltsbergerrdsananton
+ iotx-2026-12-11
+TRANSP:TRANSPARENT
+GEO:29.5709229;-98.4495433
+END:VEVENT
+BEGIN:VEVENT
+UID:0075d8010cf602b2020067f15d3571e76ccef47e@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Garage Sale on December 12-13 - Tools\, Furniture\, and more
+LOCATION:Cork Tree Ct\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nGarage Sale on Decem
+ ber 12th and 13th from 10am to 5pm. Includes: Outdoor Tools General Purpos
+ e Tools Shop Smith Shelving Furniture Low Vision Assisted Reader Audio Equ
+ ipment Books and Records Fishing Gear Pet Grooming Table And more! More de
+ tails to come about specific items. Pick up only. $1 or best offer. Email 
+ for address.\nSource: Craigslist\nView on Chica's Map: https://www.chicasm
+ ap.com/map/?sale=cl-saleondecembermjz7mcupq7pk36qt7gdsql
+URL:https://www.chicasmap.com/map/?sale=cl-saleondecembermjz7mcupq7pk36qt7g
+ dsql
+TRANSP:TRANSPARENT
+GEO:29.570972;-98.442527
+END:VEVENT
+BEGIN:VEVENT
+UID:33725aabf057fd9bc2fd36b802ff463a773507dc@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Garage Sale this Saturday December 12 - Selling Everything!
+LOCATION:115 Sheila Dr\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\n🚨 GARAGE SALE THI
+ S SATURDAY! 🚨 Come treasure hunting and discover some great bargains! W
+ e’re selling a little bit of everything. You never know what you might f
+ ind! 📅 Saturday\, December 12\, 2026 ⏰ 9 AM to 2 PM 📍 115 Sheila D
+ r\, San Antonio\, TX 78209 A variety of items\, great deals\, and somethin
+ g for everyone! Come early for the best selection. Bring your friends and 
+ family! ONE DAY ONLY! ⸻ ¡GRAN VE\nSource: Craigslist\nView on Chica's M
+ ap: https://www.chicasmap.com/map/?sale=cl-alethissaturdayeqkndqeqz9ldnet1
+ pen3az
+URL:https://www.chicasmap.com/map/?sale=cl-alethissaturdayeqkndqeqz9ldnet1p
+ en3az
+TRANSP:TRANSPARENT
+GEO:29.485728;-98.434285
+END:VEVENT
+BEGIN:VEVENT
+UID:67fd8cbd8e7944209eece864308a2509acd9ab58@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART:20261212T133000Z
+DTEND:20261212T160000Z
+SUMMARY:Garage Sale — 11118 Sea Holly
+LOCATION:11118 SEA HOLLY\, SAN ANTONIO\, TX\, 78245
+DESCRIPTION:7:30 AM – 10:00 AM\nDate and hours as posted: Sat Dec 12\, 7:
+ 30 AM – 10 AM. Census-geocoded\; 13.5 miles from downtown San Antonio. A
+ dded Dec 12\, 2026 with Justin's approval (t384u).\nGarage sale\, Saturday
+  Dec 12\, 7:30 AM – 10:00 AM.\nSource: Community submission\nView on Chi
+ ca's Map: https://www.chicasmap.com/map/?sale=user-11118-sea-holly-2026-12
+ -12
+URL:https://www.chicasmap.com/map/?sale=user-11118-sea-holly-2026-12-12
+TRANSP:TRANSPARENT
+GEO:29.383675683141;-98.713767779413
+END:VEVENT
+BEGIN:VEVENT
+UID:5e53b01655c232d0707a68cdfdef33b7c41549ed@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GARAGE SALE — 3125 S. Flores
+LOCATION:3125 S. Flores\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nBikes\, clothes\, to
+ ys\, jewelry. Rolling daily sale. Poster: Jeremy Segovia (Facebook Marketp
+ lace).\nSource: facebook\nView on Chica's Map: https://www.chicasmap.com/m
+ ap/?sale=sale-dd81eadec8a1e5461560
+URL:https://www.chicasmap.com/map/?sale=sale-dd81eadec8a1e5461560
+TRANSP:TRANSPARENT
+GEO:29.393103304537;-98.504156801046
+END:VEVENT
+BEGIN:VEVENT
+UID:e43c062f4d392cc6c433a665b4a7d258ad04cbbb@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GARAGE SALE — 3610 Olympus Mons\, Converse
+LOCATION:3610 Olympus Mons\, Converse\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nEverything you can t
+ hink of — new things put out regularly. Poster: Facebook Marketplace (po
+ sted Dec 7). Rolling daily.\nSource: facebook\nView on Chica's Map: https:
+ //www.chicasmap.com/map/?sale=sale-4dc90ca97aefa52e6de5
+URL:https://www.chicasmap.com/map/?sale=sale-4dc90ca97aefa52e6de5
+TRANSP:TRANSPARENT
+GEO:29.462446745684;-98.348350332828
+END:VEVENT
+BEGIN:VEVENT
+UID:9ae47fb960f23c305bb89245c528396b3a8b1cf0@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Garage Sale — Saturday Dec 12\, 8am-2pm — Christmas Items\, Law
+ n Care\, H
+LOCATION:11743 Silver Prairie\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nGarage Sale Saturday
+ \, December 12\, 2026 8:00 AM - 2:00 PM 11743 Silver Prairie\, San Antonio
+ \, TX 78254 Christmas items\, lawn care items\, miscellaneous goods\, and 
+ housewares. Come take a look — everything priced to move. First come\, f
+ irst served.\nSource: Craigslist\nView on Chica's Map: https://www.chicasm
+ ap.com/map/?sale=cl-esaturdaydec128abymqccawyznoazmu7nt7
+URL:https://www.chicasmap.com/map/?sale=cl-esaturdaydec128abymqccawyznoazmu
+ 7nt7
+TRANSP:TRANSPARENT
+GEO:29.540184;-98.671102
+END:VEVENT
+BEGIN:VEVENT
+UID:dbdaeea5880a85d89f89146fea4bc0919bba2e4c@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:GARAGE SALE! Oct 12 & 13\, 8 AM – 2 PM
+LOCATION:12807 Ft Belknap\, San Antonio\, TX 78245
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-f36865
+ 7736de8acf93fb
+URL:https://www.chicasmap.com/map/?sale=sale-f368657736de8acf93fb
+TRANSP:TRANSPARENT
+GEO:29.42;-98.7
+END:VEVENT
+BEGIN:VEVENT
+UID:d9905cbc48eeb9e1daa4b806907e9172bd6eabec@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T190000Z
+SUMMARY:Garage sale- lots of maternity\, womens\, and infant clothes
+LOCATION:182 BLOSSOM VALLEY STREAM\, BUDA\, TX\, 78610
+DESCRIPTION:8:00 AM – 1:00 PM\nDate and hours as posted on the GarageSale
+ Finder listing (checked Dec 9\, 2026). Listed in the Austin city file only
+ \, missing from the live 60-mile San Antonio map\; Census-geocoded 58.7 mi
+ les from downtown San Antonio.\nMaternity\, women's and infant clothes. Ba
+ by clothes $2\, women's tops $2\, bottoms $5\, dresses $5\, fill a bag $25
+ . Bonus: community garage sale.\nSource: GarageSaleFinder\nView on Chica's
+  Map: https://www.chicasmap.com/map/?sale=gsf-21843421
+URL:https://www.chicasmap.com/map/?sale=gsf-21843421
+TRANSP:TRANSPARENT
+GEO:30.05724813337;-97.840895655651
+END:VEVENT
+BEGIN:VEVENT
+UID:45e5c43bb0f65d96d7140f619471ab6557d98940@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Huge Multi-Family Garage Sale!
+LOCATION:211 Herweck Dr\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nIT’S A GREEN CHRIS
+ TMAS EXTRAVAGANZA\,\nNEIGHBORS!\nMULTI-FAMILY GARAGE\nSALE!…\nSource: Ya
+ rdSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=yss
+ -211herweckdrsanantoniotx-2026-12-12
+URL:https://www.chicasmap.com/map/?sale=yss-211herweckdrsanantoniotx-2026-1
+ 2-12
+TRANSP:TRANSPARENT
+GEO:29.50940964;-98.51181527
+END:VEVENT
+BEGIN:VEVENT
+UID:e648fe7939dc92799484956dc7752fe99da4048c@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Huge Offer-Only Estate Sale: Antiques\, British Pub Signs\, Art\, F
+ urniture
+LOCATION:4714 Shavano Oak\, San Antonio\, TX 78249
+DESCRIPTION:2026-12-12 8:00 am-4:00 am\nHuge offer-only estate sale this Sa
+ turday\, https://docs.google.com/forms/d/e/1FAIpQLSeTF9zlHxaEkrMsdsIk0l6Qr
+ 64B8N27jlqIye-yg917qJQzdw/viewform ( this is our Google form sign up sheet
+ !) December 12\, from 8 AM in the Shavano Park area! Message for the addre
+ ss. Packed with antiques and British pub memorabilia: a hand-carved oak ha
+ ll bench with storage seat\, antique Singer sewing machine with oak case\n
+ Source: EstateSales.org\nView on Chica's Map: https://www.chicasmap.com/ma
+ p/?sale=eso-2477855
+URL:https://www.chicasmap.com/map/?sale=eso-2477855
+TRANSP:TRANSPARENT
+GEO:29.590772;-98.576371
+END:VEVENT
+BEGIN:VEVENT
+UID:bf5b05990e2e77724452bb743532e487124207f4@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Huge Overdue Garage Sale
+LOCATION:8099 Blanco Rd\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nCrockpot\, blender\,
+  toaster\, toaster over\, clothing some new with tags- Zara…\nSource: Ya
+ rdSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=yss
+ -8099blancordsanantoniotx-2026-12-11
+URL:https://www.chicasmap.com/map/?sale=yss-8099blancordsanantoniotx-2026-1
+ 2-11
+TRANSP:TRANSPARENT
+GEO:29.536884;-98.506415
+END:VEVENT
+BEGIN:VEVENT
+UID:f3a46bd3b41d511908114270b1aa901fe11677ae@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Huge Yard Sale! Something for everyone! All invited
+LOCATION:5018 Green Coral\, San Antonio\, TX 78223
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-c8557d
+ cea76feeb6e76d
+URL:https://www.chicasmap.com/map/?sale=sale-c8557dcea76feeb6e76d
+TRANSP:TRANSPARENT
+GEO:29.36;-98.42
+END:VEVENT
+BEGIN:VEVENT
+UID:87d29264e13c8e41de499982e00101c025af6110@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Incredible 4 Day Sale - Golden Girls Estate Sales -
+LOCATION:181 Highland Meadows\, Bandera\, TX 78003
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-3d8a71
+ 1bc3105d4a0a09
+URL:https://www.chicasmap.com/map/?sale=sale-3d8a711bc3105d4a0a09
+TRANSP:TRANSPARENT
+GEO:29.4241;-98.4936
+END:VEVENT
+BEGIN:VEVENT
+UID:da70b3155fa807b3acf72c265b9cc81b6c27f643@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Jewelry And Native American Collectibles For Christmas
+LOCATION:3546 Loop 337 Bldg 3 Suite A\, New Braunfels\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nFine assortment of j
+ ewelry\, art\, rugs\, and Native American collectibles in time…\nSource:
+  YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=
+ yss-3546loop337bldg3suiteanewbraunfelstx-2026-12-02
+URL:https://www.chicasmap.com/map/?sale=yss-3546loop337bldg3suiteanewbraunf
+ elstx-2026-12-02
+TRANSP:TRANSPARENT
+GEO:29.692048;-98.1564193
+END:VEVENT
+BEGIN:VEVENT
+UID:4e2b2ab4ff13504c4649ecb3098b71bf54e1a3a9@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T220000Z
+SUMMARY:La Vernia Multi-family garage sale
+LOCATION:181 Country Gardens\, La Vernia\, TX
+DESCRIPTION:8am-4pm\nLAVERNIA. Multi-Family Garage Sale\, 181 Country Garde
+ ns\, Saturday Only! 8-4\, Dec. 12. Misc. items. chrome wheels\, golf clubs
+ \, household items\, Read more...\nSource: Wilson County News\nView on Chi
+ ca's Map: https://www.chicasmap.com/map/?sale=wcn-392313
+URL:https://www.chicasmap.com/map/?sale=wcn-392313
+TRANSP:TRANSPARENT
+GEO:29.349116963316;-98.117394032251
+END:VEVENT
+BEGIN:VEVENT
+UID:126f3d3e04fc97cc683bbbcf79fb38c3c21f09fe@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T210000Z
+SUMMARY:Madonna Center Community Yard Sale
+LOCATION:1906 CASTROVILLE RD\, SAN ANTONIO\, TX\, 78237
+DESCRIPTION:8:00 AM – 3:00 PM\nDate and hours as posted on the Facebook p
+ ost (Sat Dec 12\, 2026). ZIP 78237 from the Census geocode\; 4.4 miles fro
+ m downtown San Antonio. Added Dec 12\, 2026 with Justin's approval (t384u)
+ .\nClothing\, toys\, books\, and household items. Community yard sale at M
+ adonna Center.\nSource: Facebook\nView on Chica's Map: https://www.chicasm
+ ap.com/map/?sale=fb-1906-castroville-2026-12-12
+URL:https://www.chicasmap.com/map/?sale=fb-1906-castroville-2026-12-12
+TRANSP:TRANSPARENT
+GEO:29.413769858945;-98.565993835369
+END:VEVENT
+BEGIN:VEVENT
+UID:ddac12e68780a09a5966f0401dee449018cd50fe@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mini Christmas Yard Sale 2- days only
+LOCATION:5027 Lancelot Dr\, San Antonio\, TX 78218
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-828667
+ 867b3a20c5ef97
+URL:https://www.chicasmap.com/map/?sale=sale-828667867b3a20c5ef97
+TRANSP:TRANSPARENT
+GEO:29.5;-98.39
+END:VEVENT
+BEGIN:VEVENT
+UID:cf42ffe35552a47c3db1d4f556deec7d92e223aa@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Moving Sale
+LOCATION:18 Mossrock Dr\, New Braunfels\, TX 78130
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-61db20
+ 5720eb7993a34c
+URL:https://www.chicasmap.com/map/?sale=sale-61db205720eb7993a34c
+TRANSP:TRANSPARENT
+GEO:29.4241;-98.4936
+END:VEVENT
+BEGIN:VEVENT
+UID:5fef24cbf9fdd21e94e6144e8668f4e4b3eeb5f8@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:MOVING SALE — Rose Risor
+LOCATION:3031 Mission Bell\, San Antonio\, TX 78224
+DESCRIPTION:Hours not published\; verify with seller.\n9 AM–4 PM each day
+ .\nSource: nextdoor\nView on Chica's Map: https://www.chicasmap.com/map/?s
+ ale=sale-c0f19cca913b0f060f8f
+URL:https://www.chicasmap.com/map/?sale=sale-c0f19cca913b0f060f8f
+TRANSP:TRANSPARENT
+GEO:29.315558878243;-98.5558559567
+END:VEVENT
+BEGIN:VEVENT
+UID:38706c3ee24b44bf127d6011683bb235cad52827@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Multi Family Garage Sale Fri 12/11-Sat 12/2
+LOCATION:6827 Enchanted Springs Dr\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\n🤑 Calling all bar
+ gain hunters and treasure seekers! Come shop with us this…\nSource: Yard
+ SaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=yss-6
+ 827enchantedspringsdrsanantoniotx-2026-12-11
+URL:https://www.chicasmap.com/map/?sale=yss-6827enchantedspringsdrsanantoni
+ otx-2026-12-11
+TRANSP:TRANSPARENT
+GEO:29.55399021;-98.626978
+END:VEVENT
+BEGIN:VEVENT
+UID:c27a6b119bb0fc62229644c6844681c253fb69d0@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Multi Family Yard Sale
+LOCATION:351 SNOW OWL HOLLOW\, BUDA\, TX\, 78610
+DESCRIPTION:Fri Dec 11: 9:00 AM – 2:00 PM\; Sat Dec 12: 8:00 AM – 2:00 
+ PM\nDates and hours as posted on the GarageSaleFinder listing (checked Dec
+  9\, 2026). Census-geocoded 58.5 miles from downtown San Antonio\, inside 
+ the 60-mile metro.\nMulti-family yard sale. Household items\, furniture\, 
+ home décor\, crafting supplies\, toys\, small luggage\, seasonal items\, 
+ adult and children's clothing\, shoes\, books. Cash only. Saturday is also
+  The Meadows of Buda Community Yard Sale.\nSource: GarageSaleFinder\nView 
+ on Chica's Map: https://www.chicasmap.com/map/?sale=gsf-21844319
+URL:https://www.chicasmap.com/map/?sale=gsf-21844319
+TRANSP:TRANSPARENT
+GEO:30.052242964724;-97.840771977976
+END:VEVENT
+BEGIN:VEVENT
+UID:cb0d36310e983dc81f7b52a19108271e861c34dd@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Multi-Family Estate sale
+LOCATION:1300 Oak St\, Schertz\, TX 78154
+DESCRIPTION:2026-12-12 8:00 am-3:00 am\nMulti-family estate sale\, men's an
+ d women's shoes and clothing\, furniture\, pets\, games\, DVD'S\, Books\, 
+ toys and housewares. Full kitchen assortment (Small appliances\, dishes\, 
+ etc.) Party Supplies\, and tools!\nSource: EstateSales.org\nView on Chica'
+ s Map: https://www.chicasmap.com/map/?sale=eso-2478061
+URL:https://www.chicasmap.com/map/?sale=eso-2478061
+TRANSP:TRANSPARENT
+GEO:29.559558;-98.280824
+END:VEVENT
+BEGIN:VEVENT
+UID:3e3f7711094e8e54ca94a916d2895d51abe15b64@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:One Day Only Yard Sale!
+LOCATION:1911 Alpha Wolf Bay\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nLots of stuff. Cloth
+ es\, shoes\, baby items\, Christmas decor\, Christmas bells…\nSource: Ya
+ rdSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=yss
+ -1911alphawolfbaysanantoniotx-2026-12-12
+URL:https://www.chicasmap.com/map/?sale=yss-1911alphawolfbaysanantoniotx-20
+ 26-12-12
+TRANSP:TRANSPARENT
+GEO:29.412255;-98.703548
+END:VEVENT
+BEGIN:VEVENT
+UID:cdc447d80d35930fffefbe035c5ed2813a81a198@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Rummage sale 2026!
+LOCATION:713 Division Ave.\,San Antonio\, Texas\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nSource: AllEvents\nV
+ iew on Chica's Map: https://www.chicasmap.com/map/?sale=ae-200031206637808
+URL:https://www.chicasmap.com/map/?sale=ae-200031206637808
+TRANSP:TRANSPARENT
+GEO:29.3799;-98.514633
+END:VEVENT
+BEGIN:VEVENT
+UID:4e669f3e785595f9a053a76d9f68722379e51528@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:RUMMAGE SALE — Zion Lutheran Church
+LOCATION:1106 Fiorella St\, Castroville\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nPre-Christmas rummag
+ e sale\, variety of items. Poster: Zion Lutheran Church (Nextdoor Local Ev
+ ent).\nSource: nextdoor\nView on Chica's Map: https://www.chicasmap.com/ma
+ p/?sale=sale-8edfe5e3fa5d7789d6e7
+URL:https://www.chicasmap.com/map/?sale=sale-8edfe5e3fa5d7789d6e7
+TRANSP:TRANSPARENT
+GEO:29.35577986046;-98.875680535335
+END:VEVENT
+BEGIN:VEVENT
+UID:9e6eb93f728a84cddcc832485d9ff1e8806dad7a@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:San Antonio Home For The Holidays Estate Sale- Christmas\, Clothes\
+ , Collectibles & More!
+LOCATION:12914 Cedar Fly\, San Antonio\, TX
+DESCRIPTION:2026-12-11 9:00 am-3:00 pm\; 2026-12-12 9:00 am-3:00 pm\; 2026-
+ 12-13 9:00 am-3:00 pm\nOdell Estate Sales & liquidation. Important Gate En
+ try Information Please call us upon arrival for the gate access code 830 9
+ 14 0134. The code will not be available until 9:00 AM\, so please allow a 
+ few extra minutes for entry into the community. We apologize for any incon
+ venience ...\nSource: YardSaleSearch\nView on Chica's Map: https://www.chi
+ casmap.com/map/?sale=yss-12914cedarflysanantoniotx-2026-12-11
+URL:https://www.chicasmap.com/map/?sale=yss-12914cedarflysanantoniotx-2026-
+ 12-11
+TRANSP:TRANSPARENT
+GEO:29.4825592;-98.7490951
+END:VEVENT
+BEGIN:VEVENT
+UID:d1bb52ab800852e63ab917b2857bdbc89466fb51@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Seguin Farm Estate Sale
+LOCATION:1576 Settlers Way\, Seguin\, TX 78155
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-09c005
+ 2b3aa078e50d9e
+URL:https://www.chicasmap.com/map/?sale=sale-09c0052b3aa078e50d9e
+TRANSP:TRANSPARENT
+GEO:29.48368226148;-98.022779235587
+END:VEVENT
+BEGIN:VEVENT
+UID:b66589e5c21f019bebe2d1638d4852c0f2210621@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:SUPER GARAGE SALE — Liliana Carrazco
+LOCATION:4103 Camfield\, San Antonio\, TX 78251
+DESCRIPTION:Hours not published\; verify with seller.\nClothes\, bags\, San
+ rio items\, designer bags\, jewelry\, home decor.\nSource: nextdoor\nView 
+ on Chica's Map: https://www.chicasmap.com/map/?sale=sale-5662e7a204ebd229f
+ a7a
+URL:https://www.chicasmap.com/map/?sale=sale-5662e7a204ebd229fa7a
+TRANSP:TRANSPARENT
+GEO:29.473601773854;-98.658779639387
+END:VEVENT
+BEGIN:VEVENT
+UID:26fd8da09e58cd1d8e379f28e416b369a805aceb@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:THE BEST HOLIDAY TREASURES
+LOCATION:1057 W Bitters Rd\, San Antonio\, TX 78216
+DESCRIPTION:Hours not published\; verify with seller.\n9 AM–3 PM each day
+ . San Antonio Estate Sales.\nSource: estatesales.net\nView on Chica's Map:
+  https://www.chicasmap.com/map/?sale=sale-ced8584678e94aff174c
+URL:https://www.chicasmap.com/map/?sale=sale-ced8584678e94aff174c
+TRANSP:TRANSPARENT
+GEO:29.581196701319;-98.506598216427
+END:VEVENT
+BEGIN:VEVENT
+UID:ac8182408ca5b2a38467e0ed62c7e206510df2f5@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:TRINKETS & TREASURES EVERYTHING SALE + FOOD BANK DRIVE
+LOCATION:8910 Callaghan\, San Antonio\, TX 78230
+DESCRIPTION:Hours not published\; verify with seller.\nTRINKETS & TREASURES
+ \nEVERYTHING SALE + FOOD BANK DRIVE\n8910 Callaghan 78230. Dec 12+13. 10-4
+  Art Furn Antiques china crystal camping collectibles jwlry musical TVs to
+ ols toys sport plants books vintage clothes auto\nText 210-344-8910 to sel
+ l your stuff $25\nSource: Express-News Marketplace\nView on Chica's Map: h
+ ttps://www.chicasmap.com/map/?sale=exn-ipcsae00236081
+URL:https://www.chicasmap.com/map/?sale=exn-ipcsae00236081
+TRANSP:TRANSPARENT
+GEO:29.521909549785;-98.541723014596
+END:VEVENT
+BEGIN:VEVENT
+UID:5eac7498b0622f1d272ce040f80ad59f915dbf23@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T230000Z
+SUMMARY:Yard Sale — 2928 Wood Cir
+LOCATION:2928 WOOD CIR\, SAN ANTONIO\, TX\, 78251
+DESCRIPTION:8:00 AM – 5:00 PM\nDate and hours as posted: Sat Dec 12\, 8 A
+ M – 5 PM. Census-geocoded\; 10.3 miles from downtown San Antonio. Added 
+ Dec 12\, 2026 with Justin's approval (t384u).\nYard sale\, Saturday Dec 12
+ \, 8:00 AM – 5:00 PM.\nSource: Community submission\nView on Chica's Map
+ : https://www.chicasmap.com/map/?sale=user-2928-wood-cir-2026-12-12
+URL:https://www.chicasmap.com/map/?sale=user-2928-wood-cir-2026-12-12
+TRANSP:TRANSPARENT
+GEO:29.469993331011;-98.65593299007
+END:VEVENT
+BEGIN:VEVENT
+UID:01495cbff3fb8e493dd1a0d0dd8c9b7175ccafcc@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Yard Sale!
+LOCATION:3622 Storm Moon\, Converse\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nPlumbing supplies\, 
+ inversion table\, standing jewelry box\, costume jewelry\, men’s…\nSou
+ rce: YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?s
+ ale=yss-3622stormmoonconversetx-2026-12-12
+URL:https://www.chicasmap.com/map/?sale=yss-3622stormmoonconversetx-2026-12
+ -12
+TRANSP:TRANSPARENT
+GEO:29.463478;-98.34647
+END:VEVENT
+BEGIN:VEVENT
+UID:fe30dac65d6093fcb3637e543e7977075655d1a1@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Yard/Garage Sale
+LOCATION:103 Zornia Dr\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nToys\, stuffed anima
+ ls\, assorted household items…\nSource: YardSaleSearch\nView on Chica's 
+ Map: https://www.chicasmap.com/map/?sale=yss-103zorniadrsanantoniotx-2026-
+ 12-12
+URL:https://www.chicasmap.com/map/?sale=yss-103zorniadrsanantoniotx-2026-12
+ -12
+TRANSP:TRANSPARENT
+GEO:29.527711;-98.520255
+END:VEVENT
+BEGIN:VEVENT
+UID:960e0457f66dcd5bb774c959fe4e6ebf7257be85@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:#636: Rust\, Dust & Musts for the Holidays
+LOCATION:#636: Port Estate Sale (address posts 9 a.m. CT the day before)\, 
+ San Antonio\, TX 78070
+DESCRIPTION:Hours not published\; verify with seller.\n#636: Rust\, Dust & 
+ Musts for the Holidays. The street address posts at 9 a.m. CT the day befo
+ re the sale begins. This pin is the sale area\, not a driveway.\nSource: A
+  Better Estate Sale\nView on Chica's Map: https://www.chicasmap.com/map/?s
+ ale=abes-636
+URL:https://www.chicasmap.com/map/?sale=abes-636
+TRANSP:TRANSPARENT
+GEO:29.4246002;-98.4951405
+END:VEVENT
+BEGIN:VEVENT
+UID:8f4df53918c011d1f734c273a71b2b16ecd20179@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:30 YEARS OF TREASURES — ESTATE SALE!
+LOCATION:15711 Wood Sorrel\, San Antonio\, TX 78247
+DESCRIPTION:2026-12-12 9:00 am-3:00 am\; 2026-12-12 9:00 am-3:00 am\nAfter 
+ 30 wonderful years in this home\, it’s time to pass along a lifetime of 
+ beautiful finds\, cherished collections\, and household treasures to new h
+ omes! The home is packed with high quality furniture\, collectibles\, craf
+ ts\, décor\, kitchen essentia...\nSource: EstateSales.org\nView on Chica'
+ s Map: https://www.chicasmap.com/map/?sale=eso-2474896
+URL:https://www.chicasmap.com/map/?sale=eso-2474896
+TRANSP:TRANSPARENT
+GEO:29.588222;-98.40565
+END:VEVENT
+BEGIN:VEVENT
+UID:b233ab9ca85de5f12776fa3aaf07ffde68b98848@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:CLEARING OUT STORAGE - EVERYTHING MUST GO!
+LOCATION:1842 w mistletoe\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\n--- 🚨🔥 GARAGE 
+ SALE - SATURDAY & SUNDAY - 8AM to 6PM 🔥🚨 *CLEARING OUT STORAGE - EVE
+ RYTHING MUST GO!* 📍 *1842 West Mistletoe\, San Antonio* Near I-10 & Woo
+ dlawn We are clearing out storage and EVERYTHING is priced to go! Some ite
+ ms are NEW\, some are used — all kinds of assorted items! Here’s just 
+ some of what we have: 🎨 Crafts & Jewelry Making Supplies 📚 School Su
+ pplies 👕 Clothes - All Sizes 🐶 Dog We\nSource: Craigslist\nView on C
+ hica's Map: https://www.chicasmap.com/map/?sale=cl-aringoutstorage92tiu8ev
+ gr5tgwmvr8n91g
+URL:https://www.chicasmap.com/map/?sale=cl-aringoutstorage92tiu8evgr5tgwmvr
+ 8n91g
+TRANSP:TRANSPARENT
+GEO:29.4711;-98.5356
+END:VEVENT
+BEGIN:VEVENT
+UID:e5eb68e5e9d37337dc8b67f6690aa84317f4027b@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Estate Sale Dec 12-13th
+LOCATION:126 Ashland Dr\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nEstate Sale Dec 12-1
+ 3th 126 Ashland Dr 78218 9am - 6pm Grab a vacuum bag take all in it for 10
+ $ Grab a trash bag of clothes take all in it for 15$ Lots of stuff at lest
+  to me\, iv got stuff posted on fb with prices also. You can haggle we wan
+ t most of the stuff gone\, prices are not firm! I wish the rest of you a M
+ erry Christmas!\nSource: Craigslist\nView on Chica's Map: https://www.chic
+ asmap.com/map/?sale=cl-saledec1213th7qhrlbweva7nnktzqhpdyn
+URL:https://www.chicasmap.com/map/?sale=cl-saledec1213th7qhrlbweva7nnktzqhp
+ dyn
+TRANSP:TRANSPARENT
+GEO:29.5046;-98.4112
+END:VEVENT
+BEGIN:VEVENT
+UID:c97ab4e575dce371fa9d6805f6a3494c07cccf76@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Garage Sale
+LOCATION:67 Basswood Dr\, San Antonio\, TX 78213
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-30711d
+ 873b6327d35c94
+URL:https://www.chicasmap.com/map/?sale=sale-30711d873b6327d35c94
+TRANSP:TRANSPARENT
+GEO:29.52;-98.52
+END:VEVENT
+BEGIN:VEVENT
+UID:dea316fdb12806ecb512ca703175c7d89a4138f8@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Garage Sale on December 12-13 - Tools\, Furniture\, and more
+LOCATION:Cork Tree Ct\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nGarage Sale on Decem
+ ber 12th and 13th from 10am to 5pm. Includes: Outdoor Tools General Purpos
+ e Tools Shop Smith Shelving Furniture Low Vision Assisted Reader Audio Equ
+ ipment Books and Records Fishing Gear Pet Grooming Table And more! More de
+ tails to come about specific items. Pick up only. $1 or best offer. Email 
+ for address.\nSource: Craigslist\nView on Chica's Map: https://www.chicasm
+ ap.com/map/?sale=cl-saleondecembermjz7mcupq7pk36qt7gdsql
+URL:https://www.chicasmap.com/map/?sale=cl-saleondecembermjz7mcupq7pk36qt7g
+ dsql
+TRANSP:TRANSPARENT
+GEO:29.570972;-98.442527
+END:VEVENT
+BEGIN:VEVENT
+UID:bf94390d41865e7c86b55646a97ee9a6fb7bf27e@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GARAGE SALE — 3125 S. Flores
+LOCATION:3125 S. Flores\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nBikes\, clothes\, to
+ ys\, jewelry. Rolling daily sale. Poster: Jeremy Segovia (Facebook Marketp
+ lace).\nSource: facebook\nView on Chica's Map: https://www.chicasmap.com/m
+ ap/?sale=sale-dd81eadec8a1e5461560
+URL:https://www.chicasmap.com/map/?sale=sale-dd81eadec8a1e5461560
+TRANSP:TRANSPARENT
+GEO:29.393103304537;-98.504156801046
+END:VEVENT
+BEGIN:VEVENT
+UID:b57a8a1dbfa01bfe0c69875efe157cd6a6820893@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GARAGE SALE — 3610 Olympus Mons\, Converse
+LOCATION:3610 Olympus Mons\, Converse\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nEverything you can t
+ hink of — new things put out regularly. Poster: Facebook Marketplace (po
+ sted Dec 7). Rolling daily.\nSource: facebook\nView on Chica's Map: https:
+ //www.chicasmap.com/map/?sale=sale-4dc90ca97aefa52e6de5
+URL:https://www.chicasmap.com/map/?sale=sale-4dc90ca97aefa52e6de5
+TRANSP:TRANSPARENT
+GEO:29.462446745684;-98.348350332828
+END:VEVENT
+BEGIN:VEVENT
+UID:ccfc83d97186218faefa9f34a346317a9d119629@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GARAGE SALE! Oct 12 & 13\, 8 AM – 2 PM
+LOCATION:12807 Ft Belknap\, San Antonio\, TX 78245
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-f36865
+ 7736de8acf93fb
+URL:https://www.chicasmap.com/map/?sale=sale-f368657736de8acf93fb
+TRANSP:TRANSPARENT
+GEO:29.42;-98.7
+END:VEVENT
+BEGIN:VEVENT
+UID:941f9e5614d5d87f7f94898f3f4ffef8b62a6764@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Huge Multi-Family Garage Sale!
+LOCATION:211 Herweck Dr\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nIT’S A GREEN CHRIS
+ TMAS EXTRAVAGANZA\,\nNEIGHBORS!\nMULTI-FAMILY GARAGE\nSALE!…\nSource: Ya
+ rdSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=yss
+ -211herweckdrsanantoniotx-2026-12-12
+URL:https://www.chicasmap.com/map/?sale=yss-211herweckdrsanantoniotx-2026-1
+ 2-12
+TRANSP:TRANSPARENT
+GEO:29.50940964;-98.51181527
+END:VEVENT
+BEGIN:VEVENT
+UID:f9ebfa1b28a893430cd480af2d17292148ac3d81@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Incredible 4 Day Sale - Golden Girls Estate Sales -
+LOCATION:181 Highland Meadows\, Bandera\, TX 78003
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-3d8a71
+ 1bc3105d4a0a09
+URL:https://www.chicasmap.com/map/?sale=sale-3d8a711bc3105d4a0a09
+TRANSP:TRANSPARENT
+GEO:29.4241;-98.4936
+END:VEVENT
+BEGIN:VEVENT
+UID:312fd51c5d27e48231b4477da6400a4433000a6f@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Jewelry And Native American Collectibles For Christmas
+LOCATION:3546 Loop 337 Bldg 3 Suite A\, New Braunfels\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nFine assortment of j
+ ewelry\, art\, rugs\, and Native American collectibles in time…\nSource:
+  YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=
+ yss-3546loop337bldg3suiteanewbraunfelstx-2026-12-02
+URL:https://www.chicasmap.com/map/?sale=yss-3546loop337bldg3suiteanewbraunf
+ elstx-2026-12-02
+TRANSP:TRANSPARENT
+GEO:29.692048;-98.1564193
+END:VEVENT
+BEGIN:VEVENT
+UID:398809bb2402bb11ed7ea313e524412cbeae202c@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Moving Sale
+LOCATION:18 Mossrock Dr\, New Braunfels\, TX 78130
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-61db20
+ 5720eb7993a34c
+URL:https://www.chicasmap.com/map/?sale=sale-61db205720eb7993a34c
+TRANSP:TRANSPARENT
+GEO:29.4241;-98.4936
+END:VEVENT
+BEGIN:VEVENT
+UID:66b16aa498e3ad386c6ae4f3966ce2476090a42e@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:MOVING SALE — Rose Risor
+LOCATION:3031 Mission Bell\, San Antonio\, TX 78224
+DESCRIPTION:Hours not published\; verify with seller.\n9 AM–4 PM each day
+ .\nSource: nextdoor\nView on Chica's Map: https://www.chicasmap.com/map/?s
+ ale=sale-c0f19cca913b0f060f8f
+URL:https://www.chicasmap.com/map/?sale=sale-c0f19cca913b0f060f8f
+TRANSP:TRANSPARENT
+GEO:29.315558878243;-98.5558559567
+END:VEVENT
+BEGIN:VEVENT
+UID:44d004d67b674f9e2320dbc01293ffabae432da4@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:San Antonio Home For The Holidays Estate Sale- Christmas\, Clothes\
+ , Collectibles & More!
+LOCATION:12914 Cedar Fly\, San Antonio\, TX
+DESCRIPTION:2026-12-11 9:00 am-3:00 pm\; 2026-12-12 9:00 am-3:00 pm\; 2026-
+ 12-13 9:00 am-3:00 pm\nOdell Estate Sales & liquidation. Important Gate En
+ try Information Please call us upon arrival for the gate access code 830 9
+ 14 0134. The code will not be available until 9:00 AM\, so please allow a 
+ few extra minutes for entry into the community. We apologize for any incon
+ venience ...\nSource: YardSaleSearch\nView on Chica's Map: https://www.chi
+ casmap.com/map/?sale=yss-12914cedarflysanantoniotx-2026-12-11
+URL:https://www.chicasmap.com/map/?sale=yss-12914cedarflysanantoniotx-2026-
+ 12-11
+TRANSP:TRANSPARENT
+GEO:29.4825592;-98.7490951
+END:VEVENT
+BEGIN:VEVENT
+UID:2555998091b5e0b8d342a3c4dcf1e2f0c8d4425f@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Seguin Farm Estate Sale
+LOCATION:1576 Settlers Way\, Seguin\, TX 78155
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-09c005
+ 2b3aa078e50d9e
+URL:https://www.chicasmap.com/map/?sale=sale-09c0052b3aa078e50d9e
+TRANSP:TRANSPARENT
+GEO:29.48368226148;-98.022779235587
+END:VEVENT
+BEGIN:VEVENT
+UID:fb4110c5996d58febe09671363a8da651670a687@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:THE BEST HOLIDAY TREASURES
+LOCATION:1057 W Bitters Rd\, San Antonio\, TX 78216
+DESCRIPTION:Hours not published\; verify with seller.\n9 AM–3 PM each day
+ . San Antonio Estate Sales.\nSource: estatesales.net\nView on Chica's Map:
+  https://www.chicasmap.com/map/?sale=sale-ced8584678e94aff174c
+URL:https://www.chicasmap.com/map/?sale=sale-ced8584678e94aff174c
+TRANSP:TRANSPARENT
+GEO:29.581196701319;-98.506598216427
+END:VEVENT
+BEGIN:VEVENT
+UID:fa3e8c0a469168eaec8350c4640ea83024ec298b@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🎄 MASSIVE ONE-DAY YARD SALE — 700+ ITEMS!
+LOCATION:332 Willow Dr\, Mc Queeney\, TX 78123
+DESCRIPTION:Hours not published\; verify with seller.\nSource: GarageSaleFi
+ nder\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-b36726
+ 8402d7eda1c98f
+URL:https://www.chicasmap.com/map/?sale=sale-b367268402d7eda1c98f
+TRANSP:TRANSPARENT
+GEO:29.4241;-98.4936
+END:VEVENT
+BEGIN:VEVENT
+UID:58bf00bb191c25ce4692d33b8529d5c70cb0cb1e@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:GARAGE SALE — 3610 Olympus Mons\, Converse
+LOCATION:3610 Olympus Mons\, Converse\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nEverything you can t
+ hink of — new things put out regularly. Poster: Facebook Marketplace (po
+ sted Dec 7). Rolling daily.\nSource: facebook\nView on Chica's Map: https:
+ //www.chicasmap.com/map/?sale=sale-4dc90ca97aefa52e6de5
+URL:https://www.chicasmap.com/map/?sale=sale-4dc90ca97aefa52e6de5
+TRANSP:TRANSPARENT
+GEO:29.462446745684;-98.348350332828
+END:VEVENT
+BEGIN:VEVENT
+UID:40fe0bd0879d7e945220cb175b8a1fecd6a61080@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Jewelry And Native American Collectibles For Christmas
+LOCATION:3546 Loop 337 Bldg 3 Suite A\, New Braunfels\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nFine assortment of j
+ ewelry\, art\, rugs\, and Native American collectibles in time…\nSource:
+  YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=
+ yss-3546loop337bldg3suiteanewbraunfelstx-2026-12-02
+URL:https://www.chicasmap.com/map/?sale=yss-3546loop337bldg3suiteanewbraunf
+ elstx-2026-12-02
+TRANSP:TRANSPARENT
+GEO:29.692048;-98.1564193
+END:VEVENT
+BEGIN:VEVENT
+UID:b61c7d0483944fda6933d26de5e24f28aae8b596@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Jewelry And Native American Collectibles For Christmas
+LOCATION:3546 Loop 337 Bldg 3 Suite A\, New Braunfels\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nFine assortment of j
+ ewelry\, art\, rugs\, and Native American collectibles in time…\nSource:
+  YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=
+ yss-3546loop337bldg3suiteanewbraunfelstx-2026-12-02
+URL:https://www.chicasmap.com/map/?sale=yss-3546loop337bldg3suiteanewbraunf
+ elstx-2026-12-02
+TRANSP:TRANSPARENT
+GEO:29.692048;-98.1564193
+END:VEVENT
+BEGIN:VEVENT
+UID:cc05489a98138661326b129b0241ea696e378818@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Jewelry And Native American Collectibles For Christmas
+LOCATION:3546 Loop 337 Bldg 3 Suite A\, New Braunfels\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nFine assortment of j
+ ewelry\, art\, rugs\, and Native American collectibles in time…\nSource:
+  YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=
+ yss-3546loop337bldg3suiteanewbraunfelstx-2026-12-02
+URL:https://www.chicasmap.com/map/?sale=yss-3546loop337bldg3suiteanewbraunf
+ elstx-2026-12-02
+TRANSP:TRANSPARENT
+GEO:29.692048;-98.1564193
+END:VEVENT
+BEGIN:VEVENT
+UID:61956f0d9fbd0dffe3cb51507384aad92f2d73b9@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Jewelry And Native American Collectibles For Christmas
+LOCATION:3546 Loop 337 Bldg 3 Suite A\, New Braunfels\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nFine assortment of j
+ ewelry\, art\, rugs\, and Native American collectibles in time…\nSource:
+  YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=
+ yss-3546loop337bldg3suiteanewbraunfelstx-2026-12-02
+URL:https://www.chicasmap.com/map/?sale=yss-3546loop337bldg3suiteanewbraunf
+ elstx-2026-12-02
+TRANSP:TRANSPARENT
+GEO:29.692048;-98.1564193
+END:VEVENT
+BEGIN:VEVENT
+UID:0ee1ff334a797e79b6feca88bc0b24598b233915@chicasmap.com
+DTSTAMP:20261212T060000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Jewelry And Native American Collectibles For Christmas
+LOCATION:3546 Loop 337 Bldg 3 Suite A\, New Braunfels\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nFine assortment of j
+ ewelry\, art\, rugs\, and Native American collectibles in time…\nSource:
+  YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=
+ yss-3546loop337bldg3suiteanewbraunfelstx-2026-12-02
+URL:https://www.chicasmap.com/map/?sale=yss-3546loop337bldg3suiteanewbraunf
+ elstx-2026-12-02
+TRANSP:TRANSPARENT
+GEO:29.692048;-98.1564193
+END:VEVENT
+END:VCALENDAR

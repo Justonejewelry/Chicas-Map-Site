@@ -1,0 +1,36 @@
+/* Shared site menu: the homepage drop-down on every other page. Source markup: templates/site-menu.html.
+   Scoped under #home-menu so page styles can't break it; the homepage uses the same rules from home.css. */
+.chica-site-menu{position:sticky;top:0;z-index:2000;box-sizing:border-box;display:flex;align-items:center;min-height:56px;padding:6px 12px;background:rgba(18,18,18,.94);border-bottom:1px solid rgba(255,255,255,.1);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);font:500 15px/1.2 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+[data-theme=light] .chica-site-menu{background:rgba(255,253,248,.94);border-bottom-color:rgba(0,0,0,.12)}
+/* Full-screen map pages: a small floating logo button, in the corner the map controls leave free. */
+.chica-site-menu[data-float]{position:fixed;top:max(10px,env(safe-area-inset-top));left:10px;z-index:2147483100;min-height:0;padding:0;background:transparent;border:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+.chica-site-menu[data-float] #home-menu>summary{background:#121212;border:1px solid rgba(255,255,255,.18);box-shadow:0 2px 10px rgba(0,0,0,.35)}
+#home-menu{position:relative;color:#f3eee4;font:500 15px/1.2 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;text-align:left}
+#home-menu>summary.brand{display:flex;align-items:center;justify-content:center;gap:10px;box-sizing:border-box;min-width:44px;min-height:44px;padding:0 6px;border-radius:999px;list-style:none;cursor:pointer;color:inherit}
+#home-menu>summary.brand::-webkit-details-marker{display:none}
+#home-menu .brand picture{display:flex}
+#home-menu .brand img{display:block;width:32px;height:32px;border-radius:50%;object-fit:cover;flex-shrink:0}
+#home-menu .brand span{display:none}
+#home-menu .menu-panel{position:absolute;top:52px;left:0;z-index:2100;box-sizing:border-box;min-width:232px;max-width:calc(100vw - 20px);max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow:auto;padding:6px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:#121212;box-shadow:0 16px 40px rgba(0,0,0,.45)}
+#home-menu .menu-panel a{display:flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 12px;border-radius:10px;color:#f3eee4;font-size:15px;font-weight:500;text-decoration:none}
+#home-menu .menu-panel a:hover{background:#252220}
+#home-menu .menu-panel a[aria-current=page]{font-weight:700}
+#home-menu .menu-group{margin:0;border:0}
+#home-menu .menu-group>summary{display:flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 12px;font:700 11px/1.2 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#b8b0a4;cursor:pointer;list-style:none}
+#home-menu .menu-group>summary::-webkit-details-marker{display:none}
+#home-menu .menu-group>summary::after{content:"\25be";margin-left:auto;font-size:10px}
+#home-menu .menu-group[open]>summary::after{content:"\25b4"}
+#home-menu .menu-group a{padding-left:20px}
+/* Keyboard focus: visible ring that is never clipped by the scrolling panel. */
+#home-menu :focus-visible{outline:3px solid #c513af;outline-offset:2px;box-shadow:0 0 0 2px #fffdf8}
+#home-menu .menu-panel :focus-visible{outline-offset:-3px;box-shadow:inset 0 0 0 5px #121212}
+[data-theme=light] #home-menu{color:#1a1714}
+[data-theme=light] .chica-site-menu[data-float] #home-menu>summary{background:#fffdf8;border-color:rgba(0,0,0,.18)}
+[data-theme=light] #home-menu .menu-panel{background:#fffdf8;border-color:rgba(0,0,0,.16);box-shadow:0 16px 40px rgba(0,0,0,.18)}
+[data-theme=light] #home-menu .menu-panel a{color:#1a1714}
+[data-theme=light] #home-menu .menu-panel a:hover{background:#f1ebdf}
+[data-theme=light] #home-menu .menu-group>summary{color:#5f5850}
+[data-theme=light] #home-menu .menu-panel :focus-visible{box-shadow:inset 0 0 0 5px #fffdf8}
+/* On the page header copies (SEO pages, press, stats) the menu sits inline in the header. */
+.header-inner #home-menu .menu-panel{top:52px}
+@media (forced-colors:active){#home-menu .menu-panel{border:1px solid CanvasText}}
