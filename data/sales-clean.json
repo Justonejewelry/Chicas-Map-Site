@@ -1,0 +1,2928 @@
+{
+  "version": 47,
+  "city": "san-antonio",
+  "generated": "2026-12-19",
+  "timezone": "America/Chicago",
+  "status": "live",
+  "policy": "Explicit sale dates only; uncertain dates excluded. Sales starting more than 60 days out are held back. 60-mile SA metro. Raw overlays preserved.",
+  "total_locations": 68,
+  "today_count": 67,
+  "public": [
+    {
+      "address": "3125 S. Flores, San Antonio, TX",
+      "dates": "2026-12-16 – 2026-12-22",
+      "date_from": "2026-12-16",
+      "date_to": "2026-12-22",
+      "end_date": "2026-12-22",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-22",
+      "date_bucket": "live",
+      "title": "Garage Sale — 3125 S. Flores",
+      "details": "Seller runs this sale every day of the week; listed through Dec 22. Bikes, clothes, toys, jewelry.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/marketplace/item/3189569081248930",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.393103304537,
+      "lon": -98.504156801046,
+      "geocode": "census",
+      "external_id": "fb-3125-s-flores-2026-12-16",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "10:00 AM - 5:00 PM",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/3189569081248930"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-3125-s-flores-2026-12-16"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "3610 Olympus Mons, Converse, TX",
+      "dates": "2026-12-16 – 2026-12-22",
+      "date_from": "2026-12-16",
+      "date_to": "2026-12-22",
+      "end_date": "2026-12-22",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-22",
+      "date_bucket": "live",
+      "title": "Garage Sale — 3610 Olympus Mons, Converse",
+      "details": "Seller runs this sale every day; listed through Dec 22. Everything you can think of, new things put out regularly.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/marketplace/item/1118323964528778",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.462446745684,
+      "lon": -98.348350332828,
+      "geocode": "census",
+      "external_id": "fb-3610-olympus-mons-2026-12-16",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "Converse",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 6:00 PM",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/1118323964528778"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-3610-olympus-mons-2026-12-16"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "Cibolo, TX",
+      "dates": "2026-12-16 – 2026-12-26",
+      "date_from": "2026-12-16",
+      "date_to": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-26",
+      "date_bucket": "live",
+      "title": "Garage Sale Sequel — Meredith Hamilton, Cibolo",
+      "details": "Garage sale sequel running through Dec 26 — message the seller to arrange a visit. Women's clothing/shoes/purses/jewelry, kids/men's clothing, Christmas items. Street address withheld — see source.",
+      "source": "facebook",
+      "url": "https://facebook.com/groups/912825715434312/permalink/29827457426877756/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.5707831,
+      "lon": -98.2330927,
+      "geocode": "city-center",
+      "external_id": "fb-meredith-hamilton-cibolo-2026-12-16",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "Cibolo",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://facebook.com/groups/912825715434312/permalink/29827457426877756/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-meredith-hamilton-cibolo-2026-12-16"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "10 Impala Way, San Antonio, TX 78258",
+      "dates": "2026-12-17 – 2026-12-20",
+      "date_from": "2026-12-17",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "A Thrifty Little Christmas — Stone Oak Moving Sale",
+      "details": "Yard Sale Management. Two stories of merchandise, garage packed with tools, Christmas treasures, furniture, collectibles. Gate code is in the source event.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/events/1664782154620778/",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.659562433291,
+      "lon": -98.490193007684,
+      "geocode": "census",
+      "external_id": "fb-10-impala-way-2026-12-17",
+      "categories": [
+        "moving-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 5:00 PM",
+      "zip": "78258",
+      "source_urls": [
+        "https://www.facebook.com/events/1664782154620778/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-10-impala-way-2026-12-17"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1049 Ivy Lane, San Antonio, TX 78209",
+      "dates": "2026-12-17 – 2026-12-20",
+      "date_from": "2026-12-17",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Estate Sale — Skip Kinzel, 1049 Ivy Lane, Terrell Hills",
+      "details": "Terrell Hills estate sale. Dining set, leather sofa, unique art, holiday decor. Prices drop last day.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/151186965724930/permalink/2392730574903880/",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.479697142212,
+      "lon": -98.435056014919,
+      "geocode": "census",
+      "external_id": "fb-skip-kinzel-1049-ivy-2026-12-17",
+      "categories": [
+        "estate-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "pitched-approved-2026-12-17",
+      "date_certainty": "published",
+      "hours": "10:00 AM - 4:00 PM",
+      "zip": "78209",
+      "source_urls": [
+        "https://www.facebook.com/groups/151186965724930/permalink/2392730574903880/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-skip-kinzel-1049-ivy-2026-12-17"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "10742 Green Trail, San Antonio, TX 78223",
+      "dates": "2026-12-17 – 2026-12-19",
+      "date_from": "2026-12-17",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Indoor Sale — County Line Antique Mall, 10742 Green Trail",
+      "details": "Indoor antique-mall sale by Unique Finds Upcycled. Cash/cards accepted; not garage-sale prices.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/uniquefindsupcycled/posts/pfbid02kPyqHvP8ZCgbU12psL4Mgxa7uNkyXXN6TxTuXjGr5aEgvtVuVUSGJ4Vxp14BiuK7l",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.311918961745,
+      "lon": -98.384662951571,
+      "geocode": "census",
+      "external_id": "fb-county-line-antique-2026-12-17",
+      "categories": [
+        "estate-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "10:00 AM - 4:00 PM",
+      "zip": "78223",
+      "source_urls": [
+        "https://www.facebook.com/uniquefindsupcycled/posts/pfbid02kPyqHvP8ZCgbU12psL4Mgxa7uNkyXXN6TxTuXjGr5aEgvtVuVUSGJ4Vxp14BiuK7l"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-county-line-antique-2026-12-17"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1254 Austin Hwy, San Antonio, TX 78209",
+      "dates": "2026-12-17 – 2026-12-19",
+      "date_from": "2026-12-17",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Indoor Sale — 1254 Austin Hwy",
+      "details": "Furniture, housewares, tools, clothing, Christmas items, rugs, lamps, glassware; BOGO small items. Hours not posted — see source.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/marketplace/item/2126866021365534",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.488810867116,
+      "lon": -98.444124732956,
+      "geocode": "census",
+      "external_id": "fb-1254-austin-hwy-2026-12-17",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "zip": "78209",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/2126866021365534"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-1254-austin-hwy-2026-12-17"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "317 Clear Lake Dr, New Braunfels, TX 78132",
+      "dates": "2026-12-17 – 2026-12-20",
+      "date_from": "2026-12-17",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Newman Family Estate Sale — Canyon Lake",
+      "details": "Canyon Lake area. Gate code #1720 works 9:45 AM-5 PM. Numbers at 9:45 AM. Kitchen/cookware, small appliances, collectibles, designer clothing, garage/tools, furniture.",
+      "source": "facebook",
+      "url": "https://facebook.com/groups/5024692400902348/permalink/29789539023991009/",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.818779165436,
+      "lon": -98.288118092097,
+      "geocode": "census",
+      "external_id": "fb-newman-family-317-clear-lake-2026-12-17",
+      "categories": [
+        "estate-sale",
+        "facebook"
+      ],
+      "city": "New Braunfels",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "10:00 AM - 5:00 PM",
+      "zip": "78132",
+      "source_urls": [
+        "https://facebook.com/groups/5024692400902348/permalink/29789539023991009/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-newman-family-317-clear-lake-2026-12-17"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "8806 Angel Valley, San Antonio, TX 78227",
+      "dates": "2026-12-17 – 2026-12-19",
+      "date_from": "2026-12-17",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Estate Sale — 8806 Angel Valley (About Face)",
+      "details": "About Face Estate Sales; antique furniture, vintage collectibles, artwork, Pyrex, memorabilia. No early birds.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/JAYPEAJuarez/posts/pfbid02uFp8X18YrTCptrn8zFup8JUggNsBaZcxrpxeMBQqVXXEYq481UbxvKUmRNQJzabWl",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.415575913296,
+      "lon": -98.659028126128,
+      "geocode": "census",
+      "external_id": "fb-8806-angel-valley-2026-12-17",
+      "categories": [
+        "estate-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "Thu-Fri 9 AM-5 PM, Sat 9 AM-4 PM",
+      "zip": "78227",
+      "source_urls": [
+        "https://www.facebook.com/JAYPEAJuarez/posts/pfbid02uFp8X18YrTCptrn8zFup8JUggNsBaZcxrpxeMBQqVXXEYq481UbxvKUmRNQJzabWl"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-8806-angel-valley-2026-12-17"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "Tapatio Springs, Boerne, TX 78006",
+      "dates": "2026-12-17 – 2026-12-19",
+      "date_from": "2026-12-17",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Estate Sale — Jasperware & Jingle Bells, Tapatio Springs (Queen Bee)",
+      "details": "Grand Marie estate sale by Queen Bee Estate Services. Wedgwood Jasperware, clocks, holiday decor. Street address withheld — see source.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/tori.bellos/posts/pfbid0233j42s87sxAzg34Nk9K89WQ6D6gswQAEfbVEnBBuRVcmu8PRiSxBRYdKBe28fgril",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.7757084,
+      "lon": -98.8081024,
+      "geocode": "neighborhood-center",
+      "external_id": "fb-tapatio-springs-queen-bee-2026-12-17",
+      "categories": [
+        "estate-sale",
+        "facebook"
+      ],
+      "city": "Boerne",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "10:00 AM - 5:00 PM",
+      "zip": "78006",
+      "source_urls": [
+        "https://www.facebook.com/tori.bellos/posts/pfbid0233j42s87sxAzg34Nk9K89WQ6D6gswQAEfbVEnBBuRVcmu8PRiSxBRYdKBe28fgril"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-tapatio-springs-queen-bee-2026-12-17"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1125 W Craig Pl, San Antonio, TX 78201",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Kimberly Reynolds, 1125 W Craig Pl",
+      "details": "Huge garage sale, lots of new stuff for cheap, garage clean out.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/events/1116662144733140/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.45197764961,
+      "lon": -98.512384495542,
+      "geocode": "census",
+      "external_id": "fb-1125-w-craig-2026-12-18",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 4:00 PM",
+      "zip": "78201",
+      "source_urls": [
+        "https://www.facebook.com/events/1116662144733140/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-1125-w-craig-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1300 County Road 241, Hondo, TX 78861",
+      "dates": "2026-12-18 – 2026-12-20",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Yard Sale — San Martin Hills, 1300 County Road 241, Hondo",
+      "details": "Rain or shine, all reasonable offers accepted. Kids clothes newborn-girls 8, boys clothes, baby items, toys, kitchen, linens, women's/men's clothing, shoes, purses, tools, camping, housewares, decorations, books, furniture.",
+      "source": "craigslist",
+      "url": "https://www.craigslist.org/view/d/hondo-yard-sale-san-martin-hills-hondo/eZMYf89KhPDYbozS4Qedks",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.526257988481,
+      "lon": -99.138405133036,
+      "geocode": "census",
+      "external_id": "cl-hondo-san-martin-2026-12-18",
+      "categories": [
+        "yard-sale",
+        "craigslist"
+      ],
+      "city": "Hondo",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "Fri 1:00-4:00 PM, Sat 10:00 AM-2:00 PM, Sun 1:00-4:00 PM",
+      "zip": "78861",
+      "source_urls": [
+        "https://www.craigslist.org/view/d/hondo-yard-sale-san-martin-hills-hondo/eZMYf89KhPDYbozS4Qedks"
+      ],
+      "sources": [
+        "craigslist"
+      ],
+      "aliases": [
+        "cl-hondo-san-martin-2026-12-18"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "133A Ranch Dr, Boerne, TX 78015",
+      "dates": "2026-12-18 – 2026-12-20",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Estate Sale — Lone Star Legacy, Texas Rose Estate Sales, Boerne",
+      "details": "Texas ranch estate sale: antiques, decor, furniture, Texas/ranch items, dishes, kitchenware, leather sofas, rugs, china, glassware, tools. Sat 25% off, Sun 50% off. Cash/cards.",
+      "source": "facebook",
+      "url": "https://www.estatesales.net/TX/Boerne/78015/5193879",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.76181746032,
+      "lon": -98.688142043217,
+      "geocode": "census",
+      "external_id": "fb-texas-rose-lone-star-2026-12-18",
+      "categories": [
+        "estate-sale",
+        "facebook"
+      ],
+      "city": "Boerne",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "Fri-Sat 10:00 AM - 3:00 PM, Sun 11:00 AM - 3:00 PM",
+      "zip": "78015",
+      "source_urls": [
+        "https://www.estatesales.net/TX/Boerne/78015/5193879"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-texas-rose-lone-star-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "135 Dublin Ave, San Antonio, TX 78223",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Huge Garage Sale — Millie Pecina, 135 Dublin Ave",
+      "details": "Everything must go. All clothing $1 each, baby clothes $1 each, shoes $2 per pair, DVDs $1 each, Halloween costumes $5 each (all brand new).",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/SanAntonioTXCommunity/permalink/4782318128656220/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.369734491513,
+      "lon": -98.430634491944,
+      "geocode": "census",
+      "external_id": "fb-millie-pecina-2026-12-18",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 5:00 PM",
+      "zip": "78223",
+      "source_urls": [
+        "https://www.facebook.com/groups/SanAntonioTXCommunity/permalink/4782318128656220/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-millie-pecina-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1501 N Sabinas St, San Antonio, TX 78207",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Ray Nicks, 1501 N Sabinas St",
+      "details": "Clothes and shoes shown in post photos. Hours not stated in post.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/388018294324151/posts/1059359547190019",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.442305125794,
+      "lon": -98.518428339131,
+      "geocode": "census",
+      "external_id": "fb-ray-nicks-2026-12-18",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "",
+      "zip": "78207",
+      "source_urls": [
+        "https://www.facebook.com/groups/388018294324151/posts/1059359547190019"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-ray-nicks-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "18 Mossrock Dr, New Braunfels, TX 78130",
+      "dates": "2026-12-18 – 2026-12-20",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Moving Sale — Valarie Krauel, 18 Mossrock Dr, New Braunfels",
+      "details": "Furniture/household moving sale. Couch $475, queen bed $500, other items as pictured in post.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/valarie.krauel/posts/pfbid02rVPEcX4ivN9xGWUAXfaZEW8MYuEBaeHdt4U38TpvvdSe3LbQSFyXTUp4V368ohAtl",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.702672424928,
+      "lon": -98.152058513564,
+      "geocode": "census",
+      "external_id": "fb-18-mossrock-2026-12-18",
+      "categories": [
+        "moving-sale",
+        "facebook"
+      ],
+      "city": "New Braunfels",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 2:00 PM",
+      "zip": "78130",
+      "source_urls": [
+        "https://www.facebook.com/valarie.krauel/posts/pfbid02rVPEcX4ivN9xGWUAXfaZEW8MYuEBaeHdt4U38TpvvdSe3LbQSFyXTUp4V368ohAtl"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-18-mossrock-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1810 W Kings Hwy, San Antonio, TX 78201",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Huge Yard Sale — Helen Aleman, 1810 W Kings Hwy",
+      "details": "New Christmas gifts, Betty Boop/Bluey/Hello Kitty/Grinch gifts, toys, $1 kids' clothes, prices from 50 cents, TVs.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/369412867205194/posts/2398642880948839",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.460381329239,
+      "lon": -98.52560129078,
+      "geocode": "census",
+      "external_id": "fb-helen-aleman-2026-12-18",
+      "categories": [
+        "yard-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "Fri 1:00-6:00 PM, Sat 9:00 AM-6:00 PM",
+      "zip": "78201",
+      "source_urls": [
+        "https://www.facebook.com/groups/369412867205194/posts/2398642880948839"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-helen-aleman-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "2002 Providence Dr, San Antonio, TX 78220",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Last-Minute Holiday Gifts Yard Sale — 2002 Providence Dr",
+      "details": "Action figures, Funko Pops, electronics, PS4 games, puzzles, movies, Christmas decor; new items second day. Hours not posted — see source.",
+      "source": "facebook",
+      "url": "https://facebook.com/groups/531041833676188/permalink/30188816990805280/",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.402586877473,
+      "lon": -98.407413156097,
+      "geocode": "census",
+      "external_id": "fb-2002-providence-2026-12-18",
+      "categories": [
+        "yard-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "zip": "78220",
+      "source_urls": [
+        "https://facebook.com/groups/531041833676188/permalink/30188816990805280/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-2002-providence-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "2439 Christian Dr, San Antonio, TX 78222",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Holiday Estate Sale — 2439 Christian Dr",
+      "details": "Household and holiday finds.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/for_sale_and_free/782b1e1b-87e1-4f4d-8168-c9d0600445a9/",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.397441417926,
+      "lon": -98.39192536213,
+      "geocode": "census",
+      "external_id": "nd-2439-christian-2026-12-18",
+      "categories": [
+        "estate-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 4:00 PM",
+      "zip": "78222",
+      "source_urls": [
+        "https://nextdoor.com/for_sale_and_free/782b1e1b-87e1-4f4d-8168-c9d0600445a9/"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-2439-christian-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "2634 W Summit Ave, San Antonio, TX 78228",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Yard Sale — Adareli Arreola, 2634 W Summit Ave",
+      "details": "Yard sale; see source post for items.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/local_events/CqkQS_fYgR4Y",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.458952912547,
+      "lon": -98.547555498573,
+      "geocode": "census",
+      "external_id": "nd-adareli-arreola-2026-12-18",
+      "categories": [
+        "yard-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "10:00 AM - 4:00 PM",
+      "zip": "78228",
+      "source_urls": [
+        "https://nextdoor.com/local_events/CqkQS_fYgR4Y"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-adareli-arreola-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "26765 Orchid Trail, Boerne, TX 78006",
+      "dates": "2026-12-18 – 2026-12-20",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Moving Out Sale — Victoria Lucero, 26765 Orchid Trail, Boerne",
+      "details": "Huge moving out sale, rain or shine, cash only. Le Creuset, Pyrex, KitchenAid, Cuisinart, All-Clad, Vitamix, small appliances, furniture, home decor, designer clothing, kids' toys, video games, collectibles.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/for_sale_and_free/b10d8523-f348-4398-937a-87b359e8edfe/",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.6961552843,
+      "lon": -98.658273379818,
+      "geocode": "census",
+      "external_id": "nd-26765-orchid-2026-12-18",
+      "categories": [
+        "moving-sale",
+        "nextdoor"
+      ],
+      "city": "Boerne",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 4:00 PM",
+      "zip": "78006",
+      "source_urls": [
+        "https://nextdoor.com/for_sale_and_free/b10d8523-f348-4398-937a-87b359e8edfe/"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-26765-orchid-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "3031 Mission Bell, San Antonio, TX 78224",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Moving Sale — Rose Risor, 3031 Mission Bell",
+      "details": "Christmas decor half off, craft items discounted, 10x10 canopy, household leftovers, limited furniture.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/TRskqNJhg-XB",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.315558878243,
+      "lon": -98.5558559567,
+      "geocode": "census",
+      "external_id": "nd-rose-risor-2026-12-18",
+      "categories": [
+        "moving-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "nextdoor-approved-2026-12-16",
+      "date_certainty": "published",
+      "zip": "78224",
+      "source_urls": [
+        "https://nextdoor.com/p/TRskqNJhg-XB"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-rose-risor-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "3166 E Southcross Blvd, San Antonio, TX 78223",
+      "dates": "2026-12-18 – 2026-12-20",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Yard sale/garage sale — 3166 E Southcross Blvd",
+      "details": "Kitchen table, small 3 drawer dresser, fishing poles, tools, a few toys, Christmas items, lots of things $1 and under, offers accepted. Clothes $1-$5, lots of shoes $1 up. Categories: Furniture, Clothes, Tools, Housewares, Outdoor.",
+      "source": "submit-form",
+      "url": "https://www.chicasmap.com/submit/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.377645627743,
+      "lon": -98.439836333142,
+      "geocode": "census",
+      "external_id": "submit-southcross-2026-12-18",
+      "categories": [
+        "garage-sale",
+        "submit-form"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "submit-approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 5:00 PM",
+      "zip": "78223",
+      "qr_slug": "yard-sale-garage-sale-2026-12-18",
+      "source_urls": [
+        "https://www.chicasmap.com/submit/"
+      ],
+      "sources": [
+        "submit-form"
+      ],
+      "aliases": [
+        "submit-southcross-2026-12-18"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "4006 W Travis St, San Antonio, TX 78207",
+      "dates": "2026-12-18 – 2026-12-20",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Yard Sale — Christina Ramirez Reyna, 4006 W Travis St",
+      "details": "All-weekend yard sale with Christmas gifts and stocking stuffers. Cash App, Venmo, and Apple Pay accepted.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/3126084497409721/?multi_permalinks=30219167831008021",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.431291308489,
+      "lon": -98.542488586142,
+      "geocode": "census",
+      "external_id": "fb-christina-reyna-2026-12-18",
+      "categories": [
+        "yard-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "Until 8:00 PM",
+      "zip": "78207",
+      "source_urls": [
+        "https://www.facebook.com/groups/3126084497409721/?multi_permalinks=30219167831008021"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-christina-reyna-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "4018 Grovetree, San Antonio, TX 78247",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Yard Sale — Diana Acosta, 4018 Grovetree",
+      "details": "Brand-new Amazon products, tools, clothes, household items.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/local_events/TFGtJK7YsZ7p/",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.561658472725,
+      "lon": -98.431129751824,
+      "geocode": "census",
+      "external_id": "nd-diana-acosta-2026-12-18",
+      "categories": [
+        "yard-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 3:00 PM",
+      "zip": "78247",
+      "source_urls": [
+        "https://nextdoor.com/local_events/TFGtJK7YsZ7p/"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-diana-acosta-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "4077 Lily Glade Ln, Seguin, TX 78155",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Yard Sale — Matias Bella Iris Zara, 4077 Lily Glade Ln, Seguin",
+      "details": "Clothes for whole family, kids' sweaters/coats, shoes, kitchen appliances, carpets/rugs, Christmas ornaments/decorations, toys.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/1101577761224531/permalink/1635842621131373/",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.634031095652,
+      "lon": -98.028808258261,
+      "geocode": "census",
+      "external_id": "fb-4077-lily-glade-2026-12-18",
+      "categories": [
+        "yard-sale",
+        "facebook"
+      ],
+      "city": "Seguin",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "7:30 AM - 2:00 PM",
+      "zip": "78155",
+      "source_urls": [
+        "https://www.facebook.com/groups/1101577761224531/permalink/1635842621131373/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-4077-lily-glade-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "4807 Fairford Drive, San Antonio, TX 78228",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Anthony Lum, 4807 Fairford Drive",
+      "details": "Antiques, collectibles, baby/infant clothes, housewares, Christmas decor. Raising Christmas budget money.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/for_sale_and_free/225a5ac4-410e-4965-82e4-6c9549914e98/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.486500863507,
+      "lon": -98.582415784474,
+      "geocode": "census",
+      "external_id": "nd-anthony-lum-2026-12-18",
+      "categories": [
+        "garage-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "pitched-approved-2026-12-17",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 2:00/3:00 PM",
+      "zip": "78228",
+      "source_urls": [
+        "https://nextdoor.com/for_sale_and_free/225a5ac4-410e-4965-82e4-6c9549914e98/"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-anthony-lum-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "602 Cypresscliff Dr, San Antonio, TX 78245",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Maria Mena, 602 Cypress Cliff Dr",
+      "details": "Laundry detergent, personal care items. Heritage neighborhood.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/BXWWQyytyB7c",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.435985505115,
+      "lon": -98.681250061669,
+      "geocode": "census",
+      "external_id": "nd-maria-mena-2026-12-18",
+      "categories": [
+        "garage-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 5:00 PM",
+      "zip": "78245",
+      "source_urls": [
+        "https://nextdoor.com/p/BXWWQyytyB7c"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-maria-mena-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "7111 Spring Morning, San Antonio, TX 78249",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage & Moving Sale — 7111 Spring Morning",
+      "details": "2 beds (full and queen, wood frame), books, magazines, crafts, fabric/beads/scrapbooking, 2 white cabinets, carpet cleaner, dresser, wall unit, clothes, shoes, jewelry, kitchen items.",
+      "source": "craigslist",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-and-moving-sales/mw9bRWMYGPUVWnjNK5rkWi",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.548656114182,
+      "lon": -98.628743159548,
+      "geocode": "census",
+      "external_id": "cl-7111-spring-morning-2026-12-18",
+      "categories": [
+        "garage-sale",
+        "craigslist"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 6:00 PM",
+      "zip": "78249",
+      "source_urls": [
+        "https://www.craigslist.org/view/d/san-antonio-garage-and-moving-sales/mw9bRWMYGPUVWnjNK5rkWi"
+      ],
+      "sources": [
+        "craigslist"
+      ],
+      "aliases": [
+        "cl-7111-spring-morning-2026-12-18"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "7119 Rolling Hills Ln, San Antonio, TX 78227",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Miriam Stephan, 7119 Rolling Hills Ln",
+      "details": "Clothes $4 or 3 for $10, other items $1.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/151186965724930/permalink/2392780244898913/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.420653042488,
+      "lon": -98.631680484748,
+      "geocode": "census",
+      "external_id": "fb-miriam-stephan-2026-12-18",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "pitched-approved-2026-12-17",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 5:00 PM",
+      "zip": "78227",
+      "source_urls": [
+        "https://www.facebook.com/groups/151186965724930/permalink/2392780244898913/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-miriam-stephan-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "Kings Crossing, San Antonio, TX",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Estate Sale — South Texas Estate Sales, Kings Crossing",
+      "details": "Friday & Saturday in Kings Crossing. Street address withheld — address posted Thursday per post; see source. Hours not posted.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/SouthTexasEstateSales/posts/pfbid02xw6mhaVJ7vRPsRFsg2fUnvT394T8TkCjf8zSTHvVrdG3RQF316DqxWPVaT1X8eZ8l",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.4246002,
+      "lon": -98.4951405,
+      "geocode": "city-center",
+      "external_id": "fb-kings-crossing-south-texas-2026-12-18",
+      "categories": [
+        "estate-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/SouthTexasEstateSales/posts/pfbid02xw6mhaVJ7vRPsRFsg2fUnvT394T8TkCjf8zSTHvVrdG3RQF316DqxWPVaT1X8eZ8l"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-kings-crossing-south-texas-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "New Braunfels, TX (exact address not posted — see seller's Nextdoor post)",
+      "dates": "2026-12-18 – 2026-12-20",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Moving Sale — Tami Skiles, New Braunfels",
+      "details": "Moving sale: kitchen items, clothing, dog items, furniture, decor. Exact street address not posted — see seller's Nextdoor post.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/XW-3ySq_yR3G",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.69925,
+      "lon": -98.12151,
+      "geocode": "city-center",
+      "external_id": "nd-tami-skiles-2026-12-18",
+      "categories": [
+        "moving-sale",
+        "nextdoor"
+      ],
+      "city": "New Braunfels",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "",
+      "zip": "",
+      "source_urls": [
+        "https://nextdoor.com/p/XW-3ySq_yR3G"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-tami-skiles-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "San Antonio, TX 78239",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Estate Sale — Grit & Grace, last sale of the year (78239)",
+      "details": "Grit & Grace Estate Sales, last sale of the year. Moving/downsize estate sale; great furniture, new-in-box items. Street address and hours withheld — see source.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/GritNGraceEstateSales/posts/pfbid02UvASPKRikSa6zUGtSWdr6XFutV4SX6RQ4uXGzsizn84LnsWeEbt424aHdp6zNGoPl",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.5177779,
+      "lon": -98.3748964,
+      "geocode": "zip-center",
+      "external_id": "fb-grit-grace-78239-2026-12-18",
+      "categories": [
+        "estate-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "zip": "78239",
+      "source_urls": [
+        "https://www.facebook.com/GritNGraceEstateSales/posts/pfbid02UvASPKRikSa6zUGtSWdr6XFutV4SX6RQ4uXGzsizn84LnsWeEbt424aHdp6zNGoPl"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-grit-grace-78239-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "Shavano Highlands, San Antonio, TX 78257",
+      "dates": "2026-12-18 – 2026-12-19",
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Estate Sale — Shavano Highlands (78257)",
+      "details": "Furniture, rugs, decor, kitchenware, art, women's designer clothing, kids designer clothing newborn-6 years. Street address withheld — exact location shared Friday morning per post; see source.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0U9c9frPqQdk4uSjdPqCPTg7GD4266WzxgLgT7DkbhukDodx9MfZutYNMWzfo6ydrl&id=61597487033876",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.6110732,
+      "lon": -98.5611654,
+      "geocode": "neighborhood-center",
+      "external_id": "fb-shavano-highlands-2026-12-18",
+      "categories": [
+        "estate-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "10:00 AM - 5:00 PM",
+      "zip": "78257",
+      "source_urls": [
+        "https://www.facebook.com/permalink.php?story_fbid=pfbid0U9c9frPqQdk4uSjdPqCPTg7GD4266WzxgLgT7DkbhukDodx9MfZutYNMWzfo6ydrl&id=61597487033876"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-shavano-highlands-2026-12-18"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "102 RUELLE LN, SAN ANTONIO, TX, 78209",
+      "source_address": "102 Ruelle, Tanglewood Condos, Bldg 103 (Nextdoor post)",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "hours": "10:00 AM – 2:00 PM",
+      "title": "Estate Sale — 102 Ruelle, Tanglewood Condos",
+      "details": "Estate sale at 102 Ruelle, Tanglewood Condos, Bldg 103 (upstairs). Second and last day, prices reduced. Some antique furniture, kitchen items, costume jewelry, etc.",
+      "source": "Nextdoor",
+      "url": "https://nextdoor.com/p/XSRMwp6h5K5C",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.490994527988,
+      "lon": -98.457617380117,
+      "geocode": "census",
+      "external_id": "nd-102-ruelle-2026-12-19",
+      "categories": [
+        "estate-sale",
+        "nextdoor"
+      ],
+      "zip": "78209",
+      "city": "San Antonio",
+      "in_person": true,
+      "date_note": "Date and hours as posted on Nextdoor: Saturday, 19 Dec, 10 AM – 2 PM. Census matched 102 Ruelle to 102 Ruelle Ln, San Antonio, TX 78209; 5.1 miles from downtown San Antonio. Follow-up to the Dec 12 estate sale at the same address. Added from the Dec 13 email lead.",
+      "date_verified": "email-lead-2026-12-13",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://nextdoor.com/p/XSRMwp6h5K5C"
+      ],
+      "sources": [
+        "Nextdoor"
+      ],
+      "aliases": [
+        "nd-102-ruelle-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "10202 Bull Run, San Antonio, TX 78230",
+      "dates": "2026-12-19 – 2026-12-20",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Estate Sale — Monica Quiroz, 10202 Bull Run",
+      "details": "Everything must go: household items, home decor, tools, high-end wall art/paintings, painting supplies, ladders. Also Mon Dec 21 per event series.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/local_events/L-WW8G5gbpdP",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.534352212989,
+      "lon": -98.55609409285,
+      "geocode": "census",
+      "external_id": "nd-monica-quiroz-2026-12-19",
+      "categories": [
+        "estate-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "10:00 AM - 5:00 PM",
+      "zip": "78230",
+      "source_urls": [
+        "https://nextdoor.com/local_events/L-WW8G5gbpdP"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-monica-quiroz-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1040 Sandwell Court, Seguin, TX 78155",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Store clear out Toys and makup — 1040 Sandwell Court, Seguin",
+      "details": "Store clear-out: tons of brand new squishys for $5, $10 makeup pallets, and more good deals. Categories: Clothes, Kids.",
+      "source": "submit-form",
+      "url": "https://www.chicasmap.com/submit/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.551017384474,
+      "lon": -97.940822920785,
+      "geocode": "census",
+      "external_id": "submit-sandwell-seguin-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "submit-form"
+      ],
+      "city": "Seguin",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 3:00 PM",
+      "zip": "78155",
+      "qr_slug": "store-clear-out-toys-and-makup-2026-12-19",
+      "source_urls": [
+        "https://www.chicasmap.com/submit/"
+      ],
+      "sources": [
+        "submit-form"
+      ],
+      "aliases": [
+        "submit-sandwell-seguin-2026-12-19"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "110 Winchester Dr, Bergheim, TX 78004",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Moving Sale — Bill & Lorrie Scott, 110 Winchester Dr, Bergheim",
+      "details": "Furniture, appliances, tools, household, cargo trailer, workout equipment, RVs.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/for_sale_and_free/de7453e9-2ddb-436a-afa7-6166a29f4969/",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.851878283316,
+      "lon": -98.562736901761,
+      "geocode": "census",
+      "external_id": "nd-scott-bergheim-2026-12-19",
+      "categories": [
+        "moving-sale",
+        "nextdoor"
+      ],
+      "city": "Bergheim",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "7:00 AM - 2:00 PM",
+      "zip": "78004",
+      "source_urls": [
+        "https://nextdoor.com/for_sale_and_free/de7453e9-2ddb-436a-afa7-6166a29f4969/"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-scott-bergheim-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1108 Brunswick Blvd, San Antonio, TX 78211",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Santa Fe Rummage Sale — 1108 Brunswick Blvd",
+      "details": "Most items $1; clothing/shoes for the whole family, kitchen items, fill-a-bag deal.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/events/4711189245830284/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.371315348086,
+      "lon": -98.523070198072,
+      "geocode": "census",
+      "external_id": "fb-1108-brunswick-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "8:30 AM - 11:00 AM",
+      "zip": "78211",
+      "source_urls": [
+        "https://www.facebook.com/events/4711189245830284/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-1108-brunswick-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "114 Creekview Dr, Canyon Lake, TX 78133",
+      "dates": "2026-12-19 – 2026-12-20",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Estate Sale — Betty Hall, 114 Creekview Dr, Canyon Lake",
+      "details": "Furniture, lots of tools, Barbies in original boxes, patio furniture, lots of glassware. Dates: post said Saturday and Sunday, posted Dec 16.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/m_Pp68NTpRWd",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.869528702109,
+      "lon": -98.278349173841,
+      "geocode": "census",
+      "external_id": "nd-betty-hall-2026-12-19",
+      "categories": [
+        "estate-sale",
+        "nextdoor"
+      ],
+      "city": "Canyon Lake",
+      "in_person": true,
+      "origin": "nextdoor-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 4:00 PM",
+      "zip": "78133",
+      "source_urls": [
+        "https://nextdoor.com/p/m_Pp68NTpRWd"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-betty-hall-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "115 Whitecliff, San Antonio, TX 78227",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Yard Sale — 115 Whitecliff, Valley Hi North (Ramlin Garcia)",
+      "details": "Saturday only. New Christmas decorations under $5, boots, shoes, puffy jackets, mattresses, massage table, heat/massage recliner, patio cushions, comforters, carpets. Hours not posted — see source.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/ramlin.garcia/posts/pfbid02kRwoK6gsawJzpeXsN4owC6PJHtp9MRcB6ucJp2XwYSJipYyBUasko6HvudTDcoMcl",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.387444435673,
+      "lon": -98.646081706655,
+      "geocode": "census",
+      "external_id": "fb-115-whitecliff-2026-12-19",
+      "categories": [
+        "yard-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "zip": "78227",
+      "source_urls": [
+        "https://www.facebook.com/ramlin.garcia/posts/pfbid02kRwoK6gsawJzpeXsN4owC6PJHtp9MRcB6ucJp2XwYSJipYyBUasko6HvudTDcoMcl"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-115-whitecliff-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "118 Water St, Boerne, TX 78006",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Jose Luis Rodriguez, 118 Water St, Boerne",
+      "details": "Lots of things; photos show power drills/tools and bicycles.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/986308538064372/?multi_permalinks=30511028125165689",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.784061262889,
+      "lon": -98.731220791739,
+      "geocode": "census",
+      "external_id": "fb-jose-luis-rodriguez-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "Boerne",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "7:00 AM - 1:00 PM",
+      "zip": "78006",
+      "source_urls": [
+        "https://www.facebook.com/groups/986308538064372/?multi_permalinks=30511028125165689"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-jose-luis-rodriguez-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "128 Telegraph Dr, Floresville, TX 78114",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Yard Sale — Michele Hernandez, 128 Telegraph Dr, Floresville",
+      "details": "Cimarron Subdivision. Tools, yard equipment, wheelbarrows, ladders, mower, furniture, vintage/collectibles.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/J3WtMDBXN6J4",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.2640257566,
+      "lon": -98.239863217366,
+      "geocode": "census",
+      "external_id": "nd-michele-hernandez-2026-12-19",
+      "categories": [
+        "yard-sale",
+        "nextdoor"
+      ],
+      "city": "Floresville",
+      "in_person": true,
+      "origin": "pitched-approved-2026-12-17",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 2:00 PM",
+      "zip": "78114",
+      "source_urls": [
+        "https://nextdoor.com/p/J3WtMDBXN6J4"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-michele-hernandez-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "13414 Alcanfor, Universal City, TX 78148",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Rummage Sale — Mary Quandt, 13414 Alcanfor, Universal City",
+      "details": "Off Forum. Christmas decor/new gifts, vintage kitchen platters, jewelry, hat rack.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/2yfct4ZLynSy",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.561882267424,
+      "lon": -98.317031268342,
+      "geocode": "census",
+      "external_id": "nd-mary-quandt-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "nextdoor"
+      ],
+      "city": "Universal City",
+      "in_person": true,
+      "origin": "pitched-approved-2026-12-17",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 2:00 PM",
+      "zip": "78148",
+      "source_urls": [
+        "https://nextdoor.com/p/2yfct4ZLynSy"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-mary-quandt-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "14119 Broken Tree, San Antonio, TX 78247",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Lauren Bartlett, 14119 Broken Tree",
+      "details": "Boys' and women's clothes (some new/barely worn), keyboard, king mattress pad. Date: post said Saturday, posted Dec 16.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/_85XJcGQ52Kq",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.569534613619,
+      "lon": -98.447721754416,
+      "geocode": "census",
+      "external_id": "nd-lauren-bartlett-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "nextdoor-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 5:00 PM",
+      "zip": "78247",
+      "source_urls": [
+        "https://nextdoor.com/p/_85XJcGQ52Kq"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-lauren-bartlett-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "15411 Laughing Owl, San Antonio, TX 78253",
+      "dates": "2026-12-19 – 2026-12-20",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Huge Garage Sale — 15411 Laughing Owl",
+      "details": "Men's shoes, kitchen items, car tools, fans, clothes; cash only. Dates per sale flyer (Sat & Sun Dec 19–20); Craigslist structured fields said Dec 18–19. Pin at ZIP center — new Redbird Ranch street not yet in geocoder; use address for directions.",
+      "source": "craigslist",
+      "url": "https://www.craigslist.org/view/d/san-antonio-huge-garage-sale/wmAkR4MyYtETFWseBZ8N27",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.4450518,
+      "lon": -98.7391012,
+      "geocode": "zip-center",
+      "external_id": "cl-15411-laughing-owl-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "craigslist"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "craigslist-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 5:00 PM",
+      "zip": "78253",
+      "source_urls": [
+        "https://www.craigslist.org/view/d/san-antonio-huge-garage-sale/wmAkR4MyYtETFWseBZ8N27"
+      ],
+      "sources": [
+        "craigslist"
+      ],
+      "aliases": [
+        "cl-15411-laughing-owl-2026-12-19"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "1571 S US Hwy 281, Blanco, TX 78606",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Citywide Garage Sale — Blanco Title, 1571 S Hwy 281, Blanco",
+      "details": "Huge multi-seller citywide garage sale at Blanco Title. Free mimosas and coffee; tacos and salsa for sale.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/events/1168935899321526/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 30.075503177192,
+      "lon": -98.411989785028,
+      "geocode": "census",
+      "external_id": "fb-blanco-citywide-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "Blanco",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 2:00 PM",
+      "zip": "78606",
+      "source_urls": [
+        "https://www.facebook.com/events/1168935899321526/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-blanco-citywide-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "186 Fennel Drive, San Antonio, TX",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Multi-Family Yard Sale — Deborah Villela, Dellview",
+      "details": "Multi-family yard sale under carport in Dellview. Collectibles, gaming items, jewelry.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/local_events/ybRmzyRSXp6z/",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.507849879233,
+      "lon": -98.539250578424,
+      "geocode": "census",
+      "external_id": "nd-deborah-villela-2026-12-19",
+      "categories": [
+        "yard-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "pitched-approved-2026-12-17",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 4:00 PM",
+      "zip": "78213",
+      "source_urls": [
+        "https://nextdoor.com/local_events/ybRmzyRSXp6z/"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-deborah-villela-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "218 Crystal Canyon Terrace, Universal City, TX 78148",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Moving Sale — 218 Crystal Canyon Terrace, Universal City",
+      "details": "Moving sale; items shown in photos in source post. Date note: post body said “Friday starting at 11 goes all week” — structured date Sat Dec 19 used; see source.",
+      "source": "craigslist",
+      "url": "https://www.craigslist.org/view/d/universal-city-moving-sale/4QCYPGGbFByeNdSAxwzQ9v",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.557652100977,
+      "lon": -98.292233768129,
+      "geocode": "census",
+      "external_id": "cl-218-crystal-canyon-2026-12-19",
+      "categories": [
+        "moving-sale",
+        "craigslist"
+      ],
+      "city": "Universal City",
+      "in_person": true,
+      "origin": "craigslist-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "From 11:00 AM",
+      "zip": "78148",
+      "source_urls": [
+        "https://www.craigslist.org/view/d/universal-city-moving-sale/4QCYPGGbFByeNdSAxwzQ9v"
+      ],
+      "sources": [
+        "craigslist"
+      ],
+      "aliases": [
+        "cl-218-crystal-canyon-2026-12-19"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "3915 Summer Breeze Lane, San Antonio, TX 78253",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Justin Mahan, 3915 Summer Breeze Lane",
+      "details": "Furniture, AirFryer, Nerf Guns, clothing, games, electronics, books.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/local_events/kzhZfrbS_SB7",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.473045875843,
+      "lon": -98.713357360703,
+      "geocode": "census",
+      "external_id": "nd-justin-mahan-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 3:00 PM",
+      "zip": "78253",
+      "source_urls": [
+        "https://nextdoor.com/local_events/kzhZfrbS_SB7"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-justin-mahan-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "4184 FM 1784, Pleasanton, TX 78064",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Yard Sale — 4184 FM 1784, Pleasanton",
+      "details": "Clothing, metal-frame bed, dishes, pictures, sinks/faucets, AC unit compressor.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/events/40709252108721023/",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.063973937358,
+      "lon": -98.411158652563,
+      "geocode": "census",
+      "external_id": "fb-pleasanton-fm1784-2026-12-19",
+      "categories": [
+        "yard-sale",
+        "facebook"
+      ],
+      "city": "Pleasanton",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 4:00 PM",
+      "zip": "78064",
+      "source_urls": [
+        "https://www.facebook.com/events/40709252108721023/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-pleasanton-fm1784-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "4904 S Presa St, San Antonio, TX 78223",
+      "dates": "2026-12-19 – 2026-12-20",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Rummage Sale & Christmas Market — Mas Chingon Cantina, 4904 S Presa",
+      "details": "Over 10 small-business vendors and 7 rummage tables. Sun 11 AM-1 PM free pictures with Santa, cookies and hot chocolate.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/MasChingonCantina/posts/pfbid0cdpMQWdBQhoDwoGvPFGLR47HoVgugvdisvARxqtjWzjiLKyiYx7p97vuNf3HyB45l",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.372892137259,
+      "lon": -98.473641326851,
+      "geocode": "census",
+      "external_id": "fb-mas-chingon-rummage-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 1:00 PM",
+      "zip": "78223",
+      "source_urls": [
+        "https://www.facebook.com/MasChingonCantina/posts/pfbid0cdpMQWdBQhoDwoGvPFGLR47HoVgugvdisvARxqtjWzjiLKyiYx7p97vuNf3HyB45l"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-mas-chingon-rummage-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "5663 Castle Glade Dr, San Antonio, TX 78218",
+      "dates": "2026-12-19 – 2026-12-20",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Garage sale, Nixon neck, small couch, small chair, little dresser, things and knickknacks",
+      "details": "Small couch, small chair, little dresser, things and knickknacks. Categories: Furniture, Clothes, Kids, Tools, Antiques, Housewares, Outdoor, Electronics.",
+      "source": "submit-form",
+      "url": "https://www.chicasmap.com/submit/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.95,
+      "status": "verified",
+      "lat": 29.501987384341,
+      "lon": -98.378983007149,
+      "geocode": "census",
+      "external_id": "submit-castle-glade-2026-12-19",
+      "qr_slug": "garage-sale-nixon-neck-small-couch-small-chair-l-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "submit-form"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "submit-approved-2026-12-17",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 3:30 PM",
+      "zip": "78218",
+      "source_urls": [
+        "https://www.chicasmap.com/submit/"
+      ],
+      "sources": [
+        "submit-form"
+      ],
+      "aliases": [
+        "submit-castle-glade-2026-12-19"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "5851 Sweetwater Way, San Antonio, TX 78253",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Moving Sale — La Jane, 5851 Sweetwater Way",
+      "details": "Alamo Ranch/Riverstone moving sale. Kallax shelves, furniture, electronics, 9ft white Christmas tree.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/489187361218586/permalink/4197230163747602/",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.491288706178,
+      "lon": -98.746686726645,
+      "geocode": "census",
+      "external_id": "fb-la-jane-5851-sweetwater-2026-12-19",
+      "categories": [
+        "moving-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "pitched-approved-2026-12-17",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 3:00 PM",
+      "zip": "78253",
+      "source_urls": [
+        "https://www.facebook.com/groups/489187361218586/permalink/4197230163747602/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-la-jane-5851-sweetwater-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "6542 Monterrey St, San Antonio, TX 78237",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — 6542 Monterrey St (Sherisse Rivera)",
+      "details": "Client garage sale: clothing, home decor, small appliances, household items. Handmade beaded bracelets also advertised for this address.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/reesaaloves/posts/pfbid02YY4o1KJkkomsPEZmcYeD3uMdmw64HewQD665DfPMhfwwMt9jJoFM2cdvhAKPVmgVl",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.432248087448,
+      "lon": -98.586002300175,
+      "geocode": "census",
+      "external_id": "fb-6542-monterrey-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "10:00 AM - 4:00 PM",
+      "zip": "78237",
+      "source_urls": [
+        "https://www.facebook.com/reesaaloves/posts/pfbid02YY4o1KJkkomsPEZmcYeD3uMdmw64HewQD665DfPMhfwwMt9jJoFM2cdvhAKPVmgVl"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-6542-monterrey-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "711 W Buchanan Blvd, San Antonio, TX 78221",
+      "dates": "2026-12-19 – 2026-12-20",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Storage Yard Sale — Paloma Fernandez, 711 W Buchanan Blvd",
+      "details": "Big storage-unit yard sale: furniture, collectibles, toys, Christmas decorations, wall art.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/365550000221462/posts/29110688538614225/",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.3230632857,
+      "lon": -98.514701474929,
+      "geocode": "census",
+      "external_id": "fb-paloma-fernandez-2026-12-19",
+      "categories": [
+        "yard-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18-evening",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 3:00 PM",
+      "zip": "78221",
+      "source_urls": [
+        "https://www.facebook.com/groups/365550000221462/posts/29110688538614225/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-paloma-fernandez-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "743 Mission Trail, New Braunfels, TX 78130",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Sandra Langston, 743 Mission Trail, New Braunfels",
+      "details": "Kitchen items, furniture, decor.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/-S5n9Wtk8pxL",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.700488561667,
+      "lon": -98.156234163884,
+      "geocode": "census",
+      "external_id": "nd-sandra-langston-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "nextdoor"
+      ],
+      "city": "New Braunfels",
+      "in_person": true,
+      "origin": "pitched-approved-2026-12-17",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 2:00 PM",
+      "zip": "78130",
+      "source_urls": [
+        "https://nextdoor.com/p/-S5n9Wtk8pxL"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-sandra-langston-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "7643 Moss Brook, San Antonio, TX 78255",
+      "dates": "2026-12-19 – 2026-12-20",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Garage Sale — 7643 Moss Brook",
+      "details": "Hundreds of knives with leather sheaths, name-brand clothing and shoes, tools.",
+      "source": "craigslist",
+      "url": "https://www.craigslist.org/view/d/san-antonio-garage-sale-this-weekend/qWDhiRZhfERe6PkYSn9WEz",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.600799373614,
+      "lon": -98.636360904182,
+      "geocode": "census",
+      "external_id": "cl-7643-moss-brook-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "craigslist"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "craigslist-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "From 9:30 AM",
+      "zip": "78255",
+      "source_urls": [
+        "https://www.craigslist.org/view/d/san-antonio-garage-sale-this-weekend/qWDhiRZhfERe6PkYSn9WEz"
+      ],
+      "sources": [
+        "craigslist"
+      ],
+      "aliases": [
+        "cl-7643-moss-brook-2026-12-19"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "773 Great Cloud Dr, New Braunfels, TX 78130",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Karmin Box, 773 Great Cloud Dr, New Braunfels",
+      "details": "Garage sale; see source post for items.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/3013221568922885/permalink/4792266724351685/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.76078621338,
+      "lon": -98.067506063096,
+      "geocode": "census",
+      "external_id": "fb-karmin-box-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "New Braunfels",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 1:00 PM",
+      "zip": "78130",
+      "source_urls": [
+        "https://www.facebook.com/groups/3013221568922885/permalink/4792266724351685/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-karmin-box-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "774 Pecan Row, New Braunfels, TX 78132",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Krystal Gentz, 774 Pecan Row, New Braunfels",
+      "details": "Saturday only. Clothes $2 or less, stuffed animals $2 or less, shoes $3 or less, hardcover books $2, softcover $1, Christmas items half off, DVDs $1, comics/sports cards buy 2 get 1 half off.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/3013221568922885/permalink/4793214954256862/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.841221526501,
+      "lon": -98.173029717147,
+      "geocode": "census",
+      "external_id": "fb-krystal-gentz-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "New Braunfels",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 2:00 PM",
+      "zip": "78132",
+      "source_urls": [
+        "https://www.facebook.com/groups/3013221568922885/permalink/4793214954256862/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-krystal-gentz-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "8538 Marathon, Universal City, TX 78148",
+      "dates": "2026-12-19 – 2026-12-20",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Moving Out / Garage Sale — 8538 Marathon, Universal City",
+      "details": "Furniture, exercise equipment, knick knacks, clothes. Bring own transport.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/marketplace/item/1599438095275188",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.570332983775,
+      "lon": -98.315887863597,
+      "geocode": "census",
+      "external_id": "fb-8538-marathon-2026-12-19",
+      "categories": [
+        "moving-sale",
+        "facebook"
+      ],
+      "city": "Universal City",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 3:00 PM",
+      "zip": "78148",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/1599438095275188"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-8538-marathon-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "Boerne, TX",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Boerne (Shannon Hernandez)",
+      "details": "Girls clothes 4-9 years, stuffed animals, furniture, kitchen items/appliances, home decor; most items $5. Street address withheld — see source.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/events/1658906329313506/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.7946641,
+      "lon": -98.7319703,
+      "geocode": "city-center",
+      "external_id": "fb-shannon-hernandez-boerne-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "Boerne",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "9:00 AM - 1:00 PM",
+      "source_urls": [
+        "https://www.facebook.com/events/1658906329313506/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-shannon-hernandez-boerne-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "Camelot subdivision, San Antonio, TX",
+      "dates": "2026-12-19 – 2026-12-20",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-20",
+      "date_bucket": "live",
+      "title": "Garage Sale — Raven Zamora, Camelot",
+      "details": "Garage sale in the Camelot subdivision off Walzem Rd/Midcrown. Street address withheld — see source.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/cGNnsCrC2HSg",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.5009198,
+      "lon": -98.3834224,
+      "geocode": "neighborhood-center",
+      "external_id": "nd-raven-zamora-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "nextdoor-approved-2026-12-16",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://nextdoor.com/p/cGNnsCrC2HSg"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-raven-zamora-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "Mcquenney Estates, San Antonio area, TX",
+      "dates": "2026-12-19 – 2026-12-21",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-21",
+      "end_date": "2026-12-21",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-21",
+      "date_bucket": "live",
+      "title": "Moving Out Yard Sale — Mcquenney Estates",
+      "details": "Furniture, women's XL-2XL and men's XL-4XL clothes, toys, shoes, accessories. Street address withheld — address released Saturday morning; see source.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/events/1518145693561754/",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.4246002,
+      "lon": -98.4951405,
+      "geocode": "city-center",
+      "external_id": "fb-mcquenney-estates-2026-12-19",
+      "categories": [
+        "moving-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "Sat 1-6 PM, Sun-Mon 7 AM-6 PM",
+      "boost": true,
+      "boost_until": "2026-12-21",
+      "source_urls": [
+        "https://www.facebook.com/events/1518145693561754/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-mcquenney-estates-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "San Antonio, TX 78255 (near La Cantera & Six Flags)",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage Sale — Baby & Kids Clothes from $1, Yarleny Calderon (78255, near La Cantera)",
+      "details": "Saturday-only garage sale by Yarleny Calderon in ZIP 78255, near La Cantera and Six Flags. Baby clothes (ropa de bebé), boys' clothes (ropa de niño), girls' clothes (ropa de niña), baby items and gear (artículos y cosas para bebés), and much more (¡y muchas cosas más!). Clothing from $1 and $2 (ropa desde $1 y $2 dólares). Flyer shows racks of kids' clothing, folded baby clothes, and stuffed animals. Venta de garaje este sábado: ropa de bebé, ropa de niño, ropa de niña, artículos y cosas para bebés, ¡y muchas cosas más! Ropa desde $1 y $2 dólares, cerca de La Cantera y Six Flags (78255). Exact street address not posted — see seller's Facebook post.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/events/2178344782805566/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.595,
+      "lon": -98.625,
+      "geocode": "zip-center",
+      "external_id": "fb-yarleny-calderon-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "facebook",
+        "baby-kids"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "approved-2026-12-18",
+      "date_certainty": "published",
+      "hours": "8:00 AM - 2:00 PM",
+      "zip": "78255",
+      "boost": true,
+      "boost_until": "2026-12-19",
+      "source_urls": [
+        "https://www.facebook.com/events/2178344782805566/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-yarleny-calderon-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "Shavano Park, TX",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Estate Sale — Shavano Park antiques & pub signs (Round 2)",
+      "details": "Antiques, carved oak furniture, British pub signs/breweriana, display cases, vintage decor, warehouse of art; paintings $15. Street address withheld — address by signup form or DM; see source.",
+      "source": "facebook",
+      "url": "https://facebook.com/groups/151186965724930/permalink/2389882291855375/",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.5849496,
+      "lon": -98.5525194,
+      "geocode": "city-center",
+      "external_id": "fb-shavano-park-antiques-2026-12-19",
+      "categories": [
+        "estate-sale",
+        "facebook"
+      ],
+      "city": "Shavano Park",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "hours": "From 8:00 AM",
+      "source_urls": [
+        "https://facebook.com/groups/151186965724930/permalink/2389882291855375/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-shavano-park-antiques-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "Wildhorse Parkway area, San Antonio, TX",
+      "dates": "2026-12-19",
+      "date_from": "2026-12-19",
+      "date_to": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "date_bucket": "live",
+      "title": "Garage/Yard Sale — Serenity Jimenez, Wildhorse Parkway",
+      "details": "All kinds of goodies for low prices. Street address withheld — see source.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/7xsxRPbNx-LL",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.4246002,
+      "lon": -98.4951405,
+      "geocode": "city-center",
+      "external_id": "nd-serenity-jimenez-2026-12-19",
+      "categories": [
+        "garage-sale",
+        "nextdoor"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "nextdoor-approved-2026-12-16",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://nextdoor.com/p/7xsxRPbNx-LL"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-serenity-jimenez-2026-12-19"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "San Antonio, TX",
+      "dates": "2026-12-20",
+      "date_from": "2026-12-20",
+      "date_to": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "date_bucket": "upcoming",
+      "title": "Garage Sale — Monica Ochoa (Sunday)",
+      "details": "Sunday garage sale. Street address and hours withheld — see source post for details.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/monica.ochoa.52/posts/pfbid02NKi4w74mvGRkrFzZFLFS66KCWmUUcMqE2ABU9ARve2VSPv6wgnGq5ioZiLRhpeFJl",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.4246002,
+      "lon": -98.4951405,
+      "geocode": "city-center",
+      "external_id": "fb-monica-ochoa-2026-12-20",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/monica.ochoa.52/posts/pfbid02NKi4w74mvGRkrFzZFLFS66KCWmUUcMqE2ABU9ARve2VSPv6wgnGq5ioZiLRhpeFJl"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-monica-ochoa-2026-12-20"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    }
+  ],
+  "permits": [],
+  "unconfirmed": []
+}

@@ -1,0 +1,151 @@
+{
+  "as_of": "2026-12-19",
+  "raw_records": 85,
+  "eligible_before_dedupe": 68,
+  "canonical_sales": 68,
+  "today_sales": 67,
+  "duplicates_merged": 0,
+  "excluded_by_reason": {
+    "unconfirmed_sale_date": 15,
+    "past_sale": 2
+  },
+  "excluded": [
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.47000,-98.49062|Estate Sale — The Greatest Of All Part 2 @ Olmos Park",
+      "title": "Estate Sale — The Greatest Of All Part 2 @ Olmos Park",
+      "address": "601 Thelma Dr, Olmos Park, TX 78212",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.62600,-98.30298|Estate Sale — Legacy in Garden Ridge",
+      "title": "Estate Sale — Legacy in Garden Ridge",
+      "address": "21015 Cedar Branch, Garden Ridge, TX 78266",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.51682,-98.37045|Garage Sale — 6017 Bayou Bend",
+      "title": "Garage Sale — 6017 Bayou Bend",
+      "address": "6017 Bayou Bend, Windcrest, TX 78239",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.61419,-98.22421|Sale — 3429 Whisper Haven",
+      "title": "Sale — 3429 Whisper Haven",
+      "address": "3429 Whisper Haven, Schertz, TX",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.53772,-98.70281|Sale — 10206 Caspian Bend",
+      "title": "Sale — 10206 Caspian Bend",
+      "address": "10206 Caspian Bend, San Antonio, TX",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.43106,-98.63114|Sale — 7106 Salamander Way",
+      "title": "Sale — 7106 Salamander Way",
+      "address": "7106 Salamander Way, San Antonio, TX",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.27406,-98.35376|Sale — 6965 Calcite Trail",
+      "title": "Sale — 6965 Calcite Trail",
+      "address": "6965 Calcite Trail, Elmendorf, TX 78112",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.43188,-98.53277|Sale — 502 Gould St",
+      "title": "Sale — 502 Gould St",
+      "address": "502 Gould St, San Antonio, TX",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.40951,-98.49315|Sale — 516 E Guenther St",
+      "title": "Sale — 516 E Guenther St",
+      "address": "516 E Guenther St, San Antonio, TX",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.36295,-98.42532|Sale — 434 Nash Blvd",
+      "title": "Sale — 434 Nash Blvd",
+      "address": "434 Nash Blvd, San Antonio, TX",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.51555,-98.48506|Sale — 634 Redcliff Dr",
+      "title": "Sale — 634 Redcliff Dr",
+      "address": "634 Redcliff Dr, San Antonio, TX 78216",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.39665,-98.68983|Sale — 3402 Marble Spur",
+      "title": "Sale — 3402 Marble Spur",
+      "address": "3402 Marble Spur, San Antonio, TX 78245",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.41149,-98.57161|Sale — 127 Olga",
+      "title": "Sale — 127 Olga",
+      "address": "127 Olga, San Antonio, TX",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.40806,-98.64273|Sale — 7802 Bronco Ln",
+      "title": "Sale — 7802 Bronco Ln",
+      "address": "7802 Bronco Ln, San Antonio, TX",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_sale_date",
+      "input_file": "san-antonio.json",
+      "id": "29.43225,-98.58600|Sale — 6542 Monterrey St",
+      "title": "Sale — 6542 Monterrey St",
+      "address": "6542 Monterrey St, San Antonio, TX 78237",
+      "url": null
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio-user.json",
+      "id": "nd-saul-flores-2026-12-17",
+      "title": "Yard Sale — Saul Flores, 3458 Krie Highlands",
+      "address": "3458 Krie Highlands, San Antonio, TX 78245",
+      "url": "https://nextdoor.com/p/pZ98j3bR22LC"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio-user.json",
+      "id": "fb-emilee-601-thelma-2026-12-18",
+      "title": "Estate Sale — Estate Sales by Emilee, 601 Thelma, Olmos Park",
+      "address": "601 Thelma, Olmos Park, TX 78212",
+      "url": "https://www.facebook.com/reel/28489046314105753/"
+    }
+  ],
+  "merged": []
+}
