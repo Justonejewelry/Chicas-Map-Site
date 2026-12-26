@@ -1,0 +1,796 @@
+{
+  "version": 47,
+  "city": "san-antonio",
+  "generated": "2026-12-26",
+  "timezone": "America/Chicago",
+  "status": "live",
+  "policy": "Explicit sale dates only; uncertain dates excluded. Sales starting more than 60 days out are held back. 60-mile SA metro. Raw overlays preserved.",
+  "total_locations": 10,
+  "today_count": 9,
+  "public": [
+    {
+      "address": "Cibolo, TX",
+      "dates": "2026-12-16 – 2026-12-26",
+      "date_from": "2026-12-16",
+      "date_to": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-26",
+      "date_bucket": "live",
+      "title": "Garage Sale Sequel — Meredith Hamilton, Cibolo",
+      "details": "Garage sale sequel running through Dec 26 — message the seller to arrange a visit. Women's clothing/shoes/purses/jewelry, kids/men's clothing, Christmas items. Street address withheld — see source.",
+      "source": "facebook",
+      "url": "https://facebook.com/groups/912825715434312/permalink/29827457426877756/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.5707831,
+      "lon": -98.2330927,
+      "geocode": "city-center",
+      "external_id": "fb-meredith-hamilton-cibolo-2026-12-16",
+      "categories": [
+        "garage-sale",
+        "facebook"
+      ],
+      "city": "Cibolo",
+      "in_person": true,
+      "origin": "facebook-approved-2026-12-16",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://facebook.com/groups/912825715434312/permalink/29827457426877756/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-meredith-hamilton-cibolo-2026-12-16"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "17305 I-35 N, Schertz, TX",
+      "dates": "2026-12-21 – 2026-12-27",
+      "date_from": "2026-12-21",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "hours": null,
+      "title": "Huge Collectables And Physical Media Sale",
+      "details": "Huge End of the Year Indoor Sale \n\nMonday, December 21 thru Sunday December 27…",
+      "source": "YardSaleSearch",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485237",
+      "photos": 0,
+      "type": "garage",
+      "categories": [
+        "garage-sale"
+      ],
+      "confidence": 0.88,
+      "status": "verified",
+      "lat": 29.597411,
+      "lon": -98.282941,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "yss-17305i35nschertztx-2026-12-21",
+      "date_start": "2026-12-21",
+      "date_end": "2026-12-27",
+      "date_bucket": "live",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9Qmz/17305-i35-n-schertz-tx-78154",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485237"
+      ],
+      "sources": [
+        "GarageSaleFinder",
+        "YardSaleSearch"
+      ],
+      "aliases": [
+        "29.42410,-98.49360|Huge Collectables and Physical Media Sale",
+        "yss-17305i35nschertztx-2026-12-21"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "3125 S. Flores St, San Antonio, TX 78204",
+      "dates": "2026-12-21 – 2026-12-28",
+      "date_from": "2026-12-21",
+      "date_to": "2026-12-28",
+      "end_date": "2026-12-28",
+      "title": "Garage Sale — every day",
+      "details": "Bikes, clothes, toys, jewelry, and a lot of cool stuff, some new, some used. Poster: Jeremy Segovia (for his mother)",
+      "source": "facebook",
+      "url": "https://www.facebook.com/marketplace/item/3189569081248930",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.393103304537,
+      "lon": -98.504156801046,
+      "geocode": "census",
+      "origin": "muse-email-2026-12-21",
+      "date_start": "2026-12-21",
+      "date_end": "2026-12-28",
+      "date_bucket": "live",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/3189569081248930"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "29.39310,-98.50416|Garage Sale — every day"
+      ],
+      "external_id": "sale-9f17ddde0f6d234d702b",
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "3610 Olympus Mons, Converse, TX 78109",
+      "dates": "2026-12-21 – 2026-12-28",
+      "date_from": "2026-12-21",
+      "date_to": "2026-12-28",
+      "end_date": "2026-12-28",
+      "title": "Garage Sale — every day",
+      "details": "Everything you can think of — new things put out regularly. Text before going, especially Christmas Eve/Day. Poster: Joshua Schiller, 210-396-2088",
+      "source": "facebook",
+      "url": "https://www.facebook.com/marketplace/item/1118323964528778",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.462446745684,
+      "lon": -98.348350332828,
+      "geocode": "census",
+      "origin": "muse-email-2026-12-21",
+      "date_start": "2026-12-21",
+      "date_end": "2026-12-28",
+      "date_bucket": "live",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/1118323964528778"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "29.46245,-98.34835|Garage Sale — every day"
+      ],
+      "external_id": "sale-d16c81f542ae35866297",
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "26765 Orchid Trail, Boerne, TX 78006",
+      "dates": "2026-12-25 – 2026-12-27",
+      "date_from": "2026-12-25",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "date_start": "2026-12-25",
+      "date_end": "2026-12-27",
+      "date_bucket": "live",
+      "title": "Moving-Out Sale — Victoria Lucero, Boerne (message to schedule)",
+      "details": "Moving-out sale through Sunday Dec 27 — message the seller to schedule a time to come look; no set hours posted. Everything in the seller's video is free; a few select items are $5–$20. Kids' toys and decor, furniture, home decor, clothing, collectibles, kitchen and cookware, appliances and more. Cash, Venmo, or Zelle for priced items. First come, first served.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/marketplace/item/1191700670044837",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.6961552843,
+      "lon": -98.658273379818,
+      "geocode": "census",
+      "external_id": "fb-orchid-trail-boerne-2026-12-25",
+      "categories": [
+        "garage-sale",
+        "moving-sale",
+        "facebook"
+      ],
+      "city": "Boerne",
+      "in_person": true,
+      "origin": "digest-approved-2026-12-25",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/1191700670044837"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-orchid-trail-boerne-2026-12-25"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "13003 Vulture Way, Von Ormy, TX 78073",
+      "dates": "2026-12-26 – 2026-12-28",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-28",
+      "end_date": "2026-12-28",
+      "title": "Yard Sale / House Sale",
+      "details": "Everything must go, no holds, come with cash. TVs, water softeners, hand tools, everything.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/marketplace/item/1170690649201442",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.293921344356,
+      "lon": -98.596531624132,
+      "geocode": "census",
+      "date_start": "2026-12-26",
+      "date_end": "2026-12-28",
+      "date_bucket": "live",
+      "origin": "muse-email-2026-12-25",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/1170690649201442"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "29.29392,-98.59653|Yard Sale / House Sale"
+      ],
+      "external_id": "sale-f92b827efb86c39c8bc3",
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1410 Castroville Rd, San Antonio, TX 78237",
+      "dates": "2026-12-26 – 2026-12-27",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "Multi-vendor Garage/Yard Sale",
+      "details": "After-Christmas multi-vendor sale. Poster: Micheal Rivas",
+      "source": "facebook",
+      "url": "https://www.facebook.com/marketplace/item/1894702761544109",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.415063614425,
+      "lon": -98.56036109114,
+      "geocode": "census",
+      "origin": "muse-email-2026-12-23",
+      "date_start": "2026-12-26",
+      "date_end": "2026-12-27",
+      "date_bucket": "live",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/1894702761544109"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "29.41506,-98.56036|Multi-vendor Garage/Yard Sale"
+      ],
+      "external_id": "sale-8ba39514f57f0420ffc4",
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "351 E Southcross Blvd, San Antonio, TX 78214",
+      "dates": "2026-12-26 – 2026-12-27",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "Garage Sale — every weekend",
+      "details": "Clothing, arcade cabinet, cedar chest, antiques/collectibles. Poster: Bryan Junior",
+      "source": "facebook",
+      "url": "https://www.facebook.com/reel/2271877956727028/",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.368777322753,
+      "lon": -98.497383278524,
+      "geocode": "census",
+      "origin": "muse-email-2026-12-21",
+      "date_start": "2026-12-26",
+      "date_end": "2026-12-27",
+      "date_bucket": "live",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/reel/2271877956727028/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "29.36878,-98.49738|Garage Sale — every weekend"
+      ],
+      "external_id": "sale-4e8f601c091989c5c424",
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "5514 Everett Loop, Converse, TX 78109",
+      "dates": "2026-12-26",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-26",
+      "end_date": "2026-12-26",
+      "title": "Yard Sale — clothing",
+      "details": "Thrift-space overflow, clothing-focused: lots of items start at $1, $10 fill-a-bag. Poster: Johana Word",
+      "source": "facebook",
+      "url": "https://www.facebook.com/marketplace/item/1054286673592525",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.479709094322,
+      "lon": -98.321105529058,
+      "geocode": "census",
+      "origin": "muse-email-2026-12-23",
+      "date_start": "2026-12-26",
+      "date_end": "2026-12-26",
+      "date_bucket": "live",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/1054286673592525"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "29.47971,-98.32111|Yard Sale — clothing"
+      ],
+      "external_id": "sale-b40d077744676266306e",
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "6674 Prue Rd, San Antonio, TX 78240",
+      "dates": "2027-01-16",
+      "date_from": "2027-01-16",
+      "date_to": "2027-01-16",
+      "date_start": "2027-01-16",
+      "date_end": "2027-01-16",
+      "end_date": "2027-01-16",
+      "hours": null,
+      "title": "Azul Yard Sale 🛍️",
+      "details": "",
+      "source": "AllEvents",
+      "url": "https://allevents.in/san-antonio/azul-yard-sale/200031358040631",
+      "photos": 0,
+      "type": "garage",
+      "categories": [
+        "garage-sale"
+      ],
+      "confidence": 0.8,
+      "status": "verified",
+      "lat": 29.544279,
+      "lon": -98.61866,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "ae-200031358040631",
+      "aliases": [
+        "Alamo Farmsteads Babcock Road",
+        "ae-200031358040631"
+      ],
+      "date_bucket": "upcoming",
+      "neighborhood": "Alamo Farmsteads Babcock Road",
+      "neighborhood_aliases": [
+        "Alamo Farmsteads Babcock Road"
+      ],
+      "neighborhood_source": "city-of-san-antonio-neighborhood-associations",
+      "neighborhood_dataset_updated_at": "2026-12-21T05:00:38+00:00",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://allevents.in/san-antonio/azul-yard-sale/200031358040631"
+      ],
+      "sources": [
+        "AllEvents"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    }
+  ],
+  "permits": [],
+  "unconfirmed": [
+    {
+      "address": "4026 AZALEA BREEZE, San Antonio, TX 78259",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821409",
+      "primary_contact": "Megan Gallegos",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.634566,
+      "lon": -98.413238,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "1042 STEVES AVE, San Antonio, TX 78210",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821396",
+      "primary_contact": "Evelyn M Martinez",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.39096,
+      "lon": -98.478599,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "5977 BURNING SUNRISE DR, San Antonio, TX 78244",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821410",
+      "primary_contact": "Maria Lopez",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.467941,
+      "lon": -98.36612,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "12310 ASHLEY PLACE, San Antonio, TX 78247",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821404",
+      "primary_contact": "Caitlin Mayer",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.55773,
+      "lon": -98.4611,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "619 CORONET, San Antonio, TX 78216",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821400",
+      "primary_contact": "Delores Marie Garza",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.523643,
+      "lon": -98.487179,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "1906 CASTROVILLE RD, San Antonio, TX 78237",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821405",
+      "primary_contact": "Jessica Payan",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.413474,
+      "lon": -98.566246,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "1009 Mt Serolod DR, San Antonio, TX 78213",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821406",
+      "primary_contact": "Bobby Wilkinson",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.537158,
+      "lon": -98.508352,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "14214 CORKTREE COURT, San Antonio, TX 78247",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821401",
+      "primary_contact": "Austin Corley",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.571341,
+      "lon": -98.441786,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "263 CONTINENTAL AVE, San Antonio, TX 78228",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821399",
+      "primary_contact": "CELINA CRUZ",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.452973,
+      "lon": -98.575124,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "515 W SOUTHCROSS BLVD, San Antonio, TX 78221",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "515 SOUTHCROSS BLVD",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821408",
+      "primary_contact": "Jose R Capetillo",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.368658,
+      "lon": -98.515297,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "9011 LAGUNA RIO, San Antonio, TX 78251",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821403",
+      "primary_contact": "Tracy Anne Knight",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.478572,
+      "lon": -98.661841,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "1235 STARHAVEN PLACE, San Antonio, TX 78227",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821398",
+      "primary_contact": "Maria G Solis",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.420811,
+      "lon": -98.63539,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "914 PERSIAN GARDEN, San Antonio, TX 78260",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821397",
+      "primary_contact": "Cheryl Dietert",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.6536,
+      "lon": -98.512934,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "2483 W SOUTHCROSS BLVD, San Antonio, TX 78211",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "2483 SOUTHCROSS BLVD",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821407",
+      "primary_contact": "Kristeb De la Rosa",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.369698,
+      "lon": -98.551679,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "20903 LIATRIS LANE, San Antonio, TX 78259",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821411",
+      "primary_contact": "Kathy Duran",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.63572,
+      "lon": -98.416546,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    },
+    {
+      "address": "12722 THOMAS SUMTER, San Antonio, TX 78233",
+      "dates": "Permit issued Fri Dec 11 · typical use within 2 weeks",
+      "date_from": "2026-12-11",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "City-permitted garage sale",
+      "details": "Official City of San Antonio garage-sale permit. Legal sale hours 9 a.m.–6 p.m. Exact sale day not published in open data — verify on-site or with seller.",
+      "source": "Open Data SA (Garage Sale permit)",
+      "permit_number": "BLDG-GS-PMT-13821402",
+      "primary_contact": "Teresa Lynn Brown",
+      "photos": 0,
+      "type": "permit",
+      "categories": [
+        "garage-sale",
+        "permit"
+      ],
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.556435,
+      "lon": -98.364955,
+      "geocode": "city-open-data",
+      "hours": "9 a.m. – 6 p.m. (city rule)",
+      "is_estate": false
+    }
+  ]
+}

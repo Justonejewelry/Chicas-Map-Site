@@ -1,0 +1,143 @@
+{
+  "edition": "Austin Yard-Bird Discovery",
+  "city": "austin",
+  "public": [
+    {
+      "address": "3333 County Road 119 Suite 138, Austin, TX",
+      "dates": "2026-12-20 – 2026-12-26",
+      "date_from": "2026-12-20",
+      "posted_at": "2026-12-20T12:52:53-0600",
+      "date_certainty": "relative_to_post",
+      "date_to": "2026-12-26",
+      "end_date": "2026-12-26",
+      "hours": null,
+      "title": "Second Chance Resale — Thrift Store in Hutto!",
+      "details": "Second Chance Resale — Thrift Store in Hutto! If you can think of it, we probably have it! Clothing, shoes, appliances, games, toys, electronics, lawn equipment and more. Great deals, new inventory daily. Come see us at 3333 County Road 119 Suite 138, Hutto, TX 78634 — call us at show contact info . Shop local. Save more. Give back. Hours: Sun-Thu 11am-7pm, Fri-Sat 10am-8pm.",
+      "date_evidence": "2026-12-20 – 2026-12-26",
+      "source": "Craigslist",
+      "url": "https://www.craigslist.org/view/d/hutto-second-chance-resale-thrift-store/2X2CMTEX8dC4SVJd1EnxEP",
+      "photos": 0,
+      "type": "garage",
+      "categories": [
+        "garage-sale"
+      ],
+      "confidence": 0.82,
+      "status": "verified",
+      "lat": 30.564782,
+      "lon": -97.559395,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "cl-salethriftstore2x2cmtex8dc4svjd1enxep"
+    },
+    {
+      "address": "Round Rock, TX 78664",
+      "dates": "2026-12-21 – 2026-12-28",
+      "date_from": "2026-12-21",
+      "date_to": "2026-12-28",
+      "end_date": "2026-12-28",
+      "title": "Cheers to the Final Bids of 2026 | Ends Dec 28 | 78664",
+      "details": "Caring Transitions of Round Rock. One Last Treasure Hunt Before the New Year! This eclectic collection brings together treasures from years past, timeless classics, and everyday finds ready for a new home. Discover Waterford crystal, Murano art glass, vintage Fenton and Indiana gla...",
+      "source": "EstateSales.org",
+      "url": "https://estatesales.org/estate-sales/tx/round-rock/78664/cheers-to-the-final-bids-2479049",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 30.5041381,
+      "lon": -97.6602365,
+      "geocode": "source",
+      "company": "Caring Transitions of Round Rock",
+      "in_person": false,
+      "external_id": "eso-2479049",
+      "categories": [
+        "estate-sale",
+        "online-auction"
+      ]
+    },
+    {
+      "address": "Austin, TX",
+      "dates": "2026-12-26 – 2026-12-27",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-27",
+      "end_date": "2026-12-27",
+      "title": "A New Year Sale 70-80% Off",
+      "details": "Buyouts Or Cleanout",
+      "source": "EstateSales.net",
+      "url": "https://www.estatesales.net/TX/Georgetown/78628/5198421",
+      "photos": 0,
+      "type": "estate",
+      "categories": [
+        "estate-sale"
+      ],
+      "confidence": 0.65,
+      "status": "verified",
+      "lat": 30.2672,
+      "lon": -97.7431,
+      "geocode": "city-center",
+      "company": null
+    },
+    {
+      "address": "5512 English Ave, Austin, TX 78724",
+      "dates": "Sat Dec 26 – Sat Dec 26",
+      "date_from": "12/26/2026",
+      "date_to": "12/26/2026",
+      "end_date": "2026-12-26",
+      "title": "Garage sale!",
+      "details": "",
+      "source": "GarageSaleFinder",
+      "url": "https://garagesalefinder.com/s/N9QOr/5512-english-ave-austin-tx-78724",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 30.29,
+      "lon": -97.62,
+      "geocode": "zip-centroid"
+    },
+    {
+      "address": "5512 English Ave, Austin, TX",
+      "dates": "2026-12-26 – 2026-12-26",
+      "date_from": "2026-12-26",
+      "date_to": "2026-12-26",
+      "end_date": "2026-12-26",
+      "hours": null,
+      "title": "Garage Sale!",
+      "details": "Lots of items! Trying to downsize.\nIf you have any questions, message me.\n512…",
+      "source": "YardSaleSearch",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485941",
+      "photos": 0,
+      "type": "garage",
+      "categories": [
+        "garage-sale"
+      ],
+      "confidence": 0.88,
+      "status": "verified",
+      "lat": 30.25387,
+      "lon": -97.581404,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "yss-5512englishaveaustintx-2026-12-26"
+    }
+  ],
+  "hot_zones": [
+    "North Austin",
+    "Northwest Hills",
+    "Lakeway",
+    "Round Rock",
+    "Cedar Park",
+    "South Austin"
+  ],
+  "sources": [
+    "craigslist.org",
+    "estatesales.net",
+    "estatesales.org",
+    "garagesalefinder.com",
+    "gsalr.com",
+    "yardsalesearch.com"
+  ],
+  "total_locations": 5,
+  "status": "live",
+  "date": "2026-12-26",
+  "last_refresh": "2026-12-26T10:52:01-06:00",
+  "permits": []
+}

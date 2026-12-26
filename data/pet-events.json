@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "city": "san-antonio",
+  "updated": "2026-12-26T10:52:50-06:00",
+  "events": [
+    {
+      "id": "pet-acs-east-clinic",
+      "external_id": "pet-acs-east-clinic",
+      "type": "pet",
+      "category": "spay-neuter",
+      "title": "ACS East Clinic — Free Spay/Neuter (City Residents)",
+      "address": "1608 S. New Braunfels, Suite 100, San Antonio, TX 78210",
+      "lat": 29.403736,
+      "lon": -98.461173,
+      "dates": "Ongoing",
+      "hours": "By appointment",
+      "date_start": "2026-12-17",
+      "date_end": "2027-01-16",
+      "details": "Free spay/neuter for City of San Antonio residents at the City's East satellite clinic. Appointment required. Spay Neuter Network also runs $25 feral-cat days at this address Tue–Fri, drop-off 9:00 AM.",
+      "source": "San Antonio Animal Care Services",
+      "url": "https://www.sa.gov/Directory/Departments/ACS/Caring/Spay-Neuter",
+      "status": "verified",
+      "confidence": 90,
+      "categories": [
+        "pet-event",
+        "spay-neuter"
+      ],
+      "standing": true
+    },
+    {
+      "id": "pet-acs-west-clinic",
+      "external_id": "pet-acs-west-clinic",
+      "type": "pet",
+      "category": "spay-neuter",
+      "title": "ACS West Clinic — Free Spay/Neuter (City Residents)",
+      "address": "803 Castroville Road, Suite 120, San Antonio, TX 78237",
+      "lat": 29.416966,
+      "lon": -98.552589,
+      "dates": "Ongoing",
+      "hours": "By appointment",
+      "date_start": "2026-12-17",
+      "date_end": "2027-01-16",
+      "details": "Free spay/neuter for City of San Antonio residents at the City's West satellite clinic, run by Animal Care Services. Appointment required.",
+      "source": "San Antonio Animal Care Services",
+      "url": "https://www.sa.gov/Directory/Departments/ACS/Caring/Spay-Neuter",
+      "status": "verified",
+      "confidence": 90,
+      "categories": [
+        "pet-event",
+        "spay-neuter"
+      ],
+      "standing": true
+    },
+    {
+      "id": "pet-snap-brooks",
+      "external_id": "pet-snap-brooks",
+      "type": "pet",
+      "category": "spay-neuter",
+      "title": "SNAP Brooks — Low-Cost Spay/Neuter",
+      "address": "8034 City Base Landing, San Antonio, TX 78235",
+      "lat": 29.3454,
+      "lon": -98.43076,
+      "dates": "Ongoing",
+      "hours": "Surgery Mon–Thu by appointment · Drop-off from 7:05 AM",
+      "date_start": "2026-12-17",
+      "date_end": "2027-01-16",
+      "details": "Nonprofit low-cost spay/neuter and wellness clinic. Surgery by appointment ($25 deposit). Vaccine clinic Mon & Wed 10:00 AM–2:00 PM. Daily feral-cat walk-in slots.",
+      "source": "SNAP Spay-Neuter Assistance Program",
+      "url": "https://snapus.org/san-antonio-brooks/",
+      "status": "verified",
+      "confidence": 90,
+      "categories": [
+        "pet-event",
+        "spay-neuter"
+      ],
+      "standing": true
+    },
+    {
+      "id": "pet-snap-ingram",
+      "external_id": "pet-snap-ingram",
+      "type": "pet",
+      "category": "spay-neuter",
+      "title": "SNAP Ingram — Low-Cost Spay/Neuter",
+      "address": "6758 Ingram Rd, San Antonio, TX 78238",
+      "lat": 29.464628,
+      "lon": -98.624489,
+      "dates": "Ongoing",
+      "hours": "Select days — check SNAP for the current schedule",
+      "date_start": "2026-12-17",
+      "date_end": "2027-01-16",
+      "details": "Nonprofit low-cost spay/neuter on select days, with subsidy programs for qualifying pets. Feral-cat walk-in slots, $25.",
+      "source": "SNAP Spay-Neuter Assistance Program",
+      "url": "https://snapus.org/san-antonio-ingram/",
+      "status": "verified",
+      "confidence": 90,
+      "categories": [
+        "pet-event",
+        "spay-neuter"
+      ],
+      "standing": true
+    },
+    {
+      "id": "pet-sahs-spay-neuter",
+      "external_id": "pet-sahs-spay-neuter",
+      "type": "pet",
+      "category": "spay-neuter",
+      "title": "San Antonio Humane Society — Low-Cost Spay/Neuter",
+      "address": "4804 Fredericksburg Rd, San Antonio, TX 78229",
+      "lat": 29.496253,
+      "lon": -98.55559,
+      "dates": "Ongoing",
+      "hours": "By appointment · Feral cat walk-ins Mon–Fri, check-in 7:15 AM",
+      "date_start": "2026-12-17",
+      "date_end": "2027-01-16",
+      "details": "Low-cost spay/neuter by appointment (cats $71–$79; dogs $98–$225 by sex/weight); free for qualifying ZIP codes. Feral cats: walk-in Mon–Fri, 5 per day, $71. December appointments open Mon Nov 23 around 9:00 AM.",
+      "source": "San Antonio Humane Society",
+      "url": "https://sahumane.org/spay-neuter/",
+      "status": "verified",
+      "confidence": 90,
+      "categories": [
+        "pet-event",
+        "spay-neuter"
+      ],
+      "standing": true
+    }
+  ]
+}

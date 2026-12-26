@@ -1,0 +1,674 @@
+{
+ "_note": "Timed captions for every reel with speech or lyrics (WCAG 1.2.2). Text from local speech-to-text (Whisper large-v3/medium) cross-checked against an independent transcript, then reviewed cue by cue; unclear words are written [inaudible]. build_reels.mjs writes each entry as WebVTT under /media/reels/captions/. \"silent\" lists reels checked for speech and found to have none (music and sound effects only; the lyrics of third-party songs are not transcribed); a new reel in reels.json must be added either to \"reels\" or to \"silent\".",
+ "reels": {
+  "hola-soy-chica": {
+   "lang": "es",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 4.35,
+     "text": "¡Hola, San Antonio! Otros mapas\nestán llenos de anuncios. El mío no."
+    },
+    {
+     "start": 4.39,
+     "end": 8.97,
+     "text": "Soy local, de propiedad de veteranos\ny operado por veteranos. Soy Chica."
+    },
+    {
+     "start": 9.01,
+     "end": 13.33,
+     "text": "Este es el mapa limpio, local y\nverificado de Garage Sales de San Antonio."
+    },
+    {
+     "start": 13.45,
+     "end": 14.82,
+     "text": "¡Únete a la [inaudible]!"
+    }
+   ]
+  },
+  "the-free-weekend-sale-map": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 2.43,
+     "end": 7.42,
+     "text": "Garage sale on Main Street confirmed.\nSale on Broadway verified."
+    },
+    {
+     "start": 7.47,
+     "end": 11.26,
+     "text": "Great work, team. Thanks for the updates.\nMission accomplished, Chica."
+    },
+    {
+     "start": 12.5,
+     "end": 16.42,
+     "text": "[cat meows]"
+    },
+    {
+     "start": 19.71,
+     "end": 22.88,
+     "text": "Follow Chica. Chica follows the deals."
+    }
+   ]
+  },
+  "list-it-sell-it-done": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 5.1,
+     "text": "Listing is free. Light up your\ngarage sale for $5. Join the pack."
+    },
+    {
+     "start": 5.14,
+     "end": 6.22,
+     "text": "Be found."
+    },
+    {
+     "start": 10.31,
+     "end": 11.38,
+     "text": "Hello, everyone."
+    }
+   ]
+  },
+  "san-antonio-heat": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 5.95,
+     "end": 7.38,
+     "text": "Estate sales are worse."
+    },
+    {
+     "start": 7.47,
+     "end": 11.66,
+     "text": "Somebody's abuela dies, the kids put\na $50 tag on a plastic Tupperware,"
+    },
+    {
+     "start": 11.7,
+     "end": 14.84,
+     "text": "and then look at me like I committed\na crime for walking past it."
+    },
+    {
+     "start": 14.97,
+     "end": 20.44,
+     "text": "I'm not being rude. I'm being honest. That\nTupperware has seen things. Let it go."
+    }
+   ]
+  },
+  "local-and-veteran-owned": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 3.75,
+     "text": "¡Hola, San Antonio! Other maps\nare full of ads. Mine isn't."
+    },
+    {
+     "start": 3.79,
+     "end": 8.31,
+     "text": "I'm local, veteran-owned,\nand operated. I'm Chica."
+    },
+    {
+     "start": 8.35,
+     "end": 13.32,
+     "text": "This is San Antonio's clean, local,\nand verified garage sale map."
+    },
+    {
+     "start": 13.7,
+     "end": 14.69,
+     "text": "Join the pack!"
+    }
+   ]
+  },
+  "chica-es-buena-bailando": {
+   "lang": "es",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0.15,
+     "end": 4.51,
+     "text": "Desde San Anto la perrita que detona"
+    },
+    {
+     "start": 4.55,
+     "end": 9.11,
+     "text": "Chica la jefa en su trono se corona"
+    },
+    {
+     "start": 9.15,
+     "end": 13.91,
+     "text": "El cártel felino con su chisme de segunda"
+    },
+    {
+     "start": 13.95,
+     "end": 19.41,
+     "text": "Su merca falsa en la calle no abunda"
+    },
+    {
+     "start": 19.45,
+     "end": 24.12,
+     "text": "Chica guerrilla, desinformación no"
+    },
+    {
+     "start": 24.85,
+     "end": 27.32,
+     "text": "Chica guerrilla,"
+    }
+   ]
+  },
+  "stop-driving-in-circles": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0.25,
+     "end": 3.42,
+     "text": "Chica is at 1207 Fulton this afternoon."
+    },
+    {
+     "start": 3.95,
+     "end": 6.62,
+     "text": "Chica está en [inaudible]\nFulton esta tarde."
+    }
+   ]
+  },
+  "chica-walks-the-river-walk": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 3.98,
+     "text": "San Antonio is massive,\nand traditional news is too slow."
+    },
+    {
+     "start": 4.38,
+     "end": 7.41,
+     "text": "Alamo Atlas gives you a live,\nreal-time pulse of your neighborhood,"
+    },
+    {
+     "start": 7.45,
+     "end": 11.43,
+     "text": "tracking emergency dispatches, incidents,\nand community safety as they happen."
+    },
+    {
+     "start": 11.47,
+     "end": 14.54,
+     "text": "Know what's happening on your\nstreet before it hits the news."
+    }
+   ]
+  },
+  "chica-knows-where-the-sales-are": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 4.26,
+     "text": "Hey, Pack! It's Chica! Ready for garage\nsales? Look at this San Antonio map!"
+    },
+    {
+     "start": 4.3,
+     "end": 8.96,
+     "text": "So many purple pins! Treasure hunt time!\nLet's go find some deals! Follow me!"
+    },
+    {
+     "start": 9.2,
+     "end": 10.1,
+     "text": "[dog barks]"
+    }
+   ]
+  },
+  "find-the-sale": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 2.02,
+     "text": "Welcome to the news. I'm your host."
+    },
+    {
+     "start": 2.21,
+     "end": 6.37,
+     "text": "Today, we're covering garage sales in\nSan Antonio. Check the map for details."
+    },
+    {
+     "start": 6.41,
+     "end": 10.23,
+     "text": "Hey, pack, good morning from San Antonio.\nToday's forecast: 41 sales."
+    },
+    {
+     "start": 10.27,
+     "end": 15.31,
+     "text": "First stop, [inaudible], Alamo Craft Co.,\nAntiques & More, 6151 NW Loop 410,"
+    },
+    {
+     "start": 15.35,
+     "end": 20.7,
+     "text": "open 10 a.m. to 6 p.m. Next,\nChurch Rummage Sale, 5520 S. Flores St.,"
+    },
+    {
+     "start": 20.87,
+     "end": 27.13,
+     "text": "starts 9 a.m. Downsize Decorator Sale,\n501 Thurber Dr. in Schertz, 9 a.m. start."
+    },
+    {
+     "start": 27.17,
+     "end": 29.76,
+     "text": "Mild morning,\nlight drizzle possible later."
+    },
+    {
+     "start": 29.8,
+     "end": 33.94,
+     "text": "Open the map, hit Near Me,\nand follow the nose."
+    },
+    {
+     "start": 34.27,
+     "end": 35.6,
+     "text": "See you on the trail!"
+    }
+   ]
+  },
+  "smarter-than-a-chihuahua": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0.65,
+     "end": 4.35,
+     "text": "Good morning, pack. Let's see who can\ntell me how many thrift and resale"
+    },
+    {
+     "start": 4.39,
+     "end": 6.65,
+     "text": "shops and flea markets\nthere are in San Antonio."
+    },
+    {
+     "start": 8.15,
+     "end": 9.82,
+     "text": "¡Buenos días, manada! A ver…"
+    }
+   ]
+  },
+  "montrose-market-today": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 1.67,
+     "text": "Hey, pack, Chica here."
+    },
+    {
+     "start": 1.71,
+     "end": 5.43,
+     "text": "Tomorrow I'm at Montrose Market,\n426 Montrose in San Antonio."
+    },
+    {
+     "start": 5.47,
+     "end": 8.34,
+     "text": "10 to 6, I'll be right there\nwith the nose on the ground."
+    },
+    {
+     "start": 8.55,
+     "end": 13.1,
+     "text": "Furniture, clothes, kids' stuff,\ntools, antiques, housewares, outdoor,"
+    },
+    {
+     "start": 13.21,
+     "end": 17.86,
+     "text": "electronics, all of it. Come meet me.\nCome hunt with me. Bring a friend."
+    },
+    {
+     "start": 17.91,
+     "end": 22.18,
+     "text": "Find me on the map at chicasmap.com. See\nyou tomorrow, San Antonio. Don't be late."
+    }
+   ]
+  },
+  "best-sales-this-weekend": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 2.53,
+     "end": 5.55,
+     "text": "Follow Chica. Chica follows the deals."
+    }
+   ]
+  },
+  "chicas-map-reel-dog-party": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 3.68,
+     "text": "Happy National Dog Day,\nChica! Go get that big bone!"
+    },
+    {
+     "start": 5.1,
+     "end": 9.46,
+     "text": "Oh my gosh, look at all the treats!\nThis is pure pandemonium!"
+    }
+   ]
+  },
+  "this-weekends-best-sales": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 5.1,
+     "text": "You're still scrolling. Sales are\nopen right now. I already mapped them."
+    },
+    {
+     "start": 5.14,
+     "end": 8.67,
+     "text": "You're late. Dead pin? Not on my watch."
+    },
+    {
+     "start": 9.81,
+     "end": 12.5,
+     "text": "Follow so I stop yelling\nat you every Saturday."
+    }
+   ]
+  },
+  "saturday-sniff-167-sales": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 4.82,
+     "text": "Hey, pack, time to adapt and\novercome. Saturday Sniff is in."
+    },
+    {
+     "start": 5.42,
+     "end": 10.2,
+     "text": "167 garage sales are on the map right now.\nI pinned 119 new ones this morning."
+    }
+   ]
+  },
+  "happy-hunting": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 3.47,
+     "text": "Hello, San Antonio. Join the pack.\nSpread the word. Hola, San Antonio."
+    },
+    {
+     "start": 3.51,
+     "end": 5.12,
+     "text": "Únanse a la manada. Corran la voz."
+    },
+    {
+     "start": 6.25,
+     "end": 10.02,
+     "text": "Your free verified\ngarage sale map is live."
+    },
+    {
+     "start": 10.4,
+     "end": 12.92,
+     "text": "Never miss the good stuff again."
+    }
+   ]
+  },
+  "good-morning-san-antonio": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0,
+     "end": 3.14,
+     "text": "I'm Chica. I find garage sales\nand put them on a map for free."
+    },
+    {
+     "start": 8.55,
+     "end": 9.82,
+     "text": "I'm Chica. I…"
+    }
+   ]
+  },
+  "your-neighbors-arent-mind-readers": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0.5,
+     "end": 2.2,
+     "text": "Your neighbors aren't mind readers."
+    },
+    {
+     "start": 2.3,
+     "end": 5.9,
+     "text": "Just because you put a balloon on your\nmailbox doesn't mean the entire city"
+    },
+    {
+     "start": 6.0,
+     "end": 7.5,
+     "text": "knows you're selling stuff."
+    },
+    {
+     "start": 7.8,
+     "end": 10.3,
+     "text": "Stop relying on your cousin's\nFacebook share."
+    },
+    {
+     "start": 10.3,
+     "end": 14.4,
+     "text": "He's got 47 friends,\nand 43 of them are bots."
+    },
+    {
+     "start": 14.6,
+     "end": 16.6,
+     "text": "Your old junk might be treasure."
+    },
+    {
+     "start": 16.7,
+     "end": 18.4,
+     "text": "That toaster you hate?"
+    },
+    {
+     "start": 18.6,
+     "end": 21.3,
+     "text": "Someone is looking for a toaster\njust like that."
+    }
+   ]
+  },
+  "stop-scrolling-start-hunting": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0.0,
+     "end": 4.4,
+     "text": "I made a live map of every garage,\nyard, and estate sale in San Antonio."
+    },
+    {
+     "start": 4.8,
+     "end": 7.7,
+     "text": "Stop scrolling.\nCheck out chicasmap.com."
+    }
+   ]
+  },
+  "sales-organized-by-neighborhood": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0.8,
+     "end": 4.7,
+     "text": "Did you know Chica's Map has San Antonio\ngarage sales on a map"
+    },
+    {
+     "start": 4.9,
+     "end": 6.6,
+     "text": "and organized by neighborhood?"
+    },
+    {
+     "start": 6.9,
+     "end": 8.0,
+     "text": "For free!"
+    }
+   ]
+  },
+  "precision-drop-or-gremlin-mayhem": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0.0,
+     "end": 2.0,
+     "text": "You decide what happens next."
+    },
+    {
+     "start": 2.5,
+     "end": 5.3,
+     "text": "Precision drop or gremlin mayhem?"
+    }
+   ]
+  },
+  "search-find-buy": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 2.4,
+     "end": 5.3,
+     "text": "Okay, Chica. You can have one more.\nOne. That's it."
+    },
+    {
+     "start": 9.0,
+     "end": 32.0,
+     "text": "[music playing]"
+    }
+   ]
+  },
+  "85-sales-mapped-and-searchable": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 3.9,
+     "end": 8.3,
+     "text": "85 garage sales mapped and searchable\non chicasmap.com."
+    }
+   ]
+  },
+  "85-garage-sales-this-weekend": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0.0,
+     "end": 1.8,
+     "text": "85 garage sales this weekend."
+    },
+    {
+     "start": 1.9,
+     "end": 3.2,
+     "text": "Better viewed in my app."
+    }
+   ]
+  },
+  "all-the-sales-in-one-place": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 2.6,
+     "end": 5.0,
+     "text": "What if all of San [inaudible] sales\nwere in one place?"
+    },
+    {
+     "start": 5.5,
+     "end": 6.7,
+     "text": "I did that!"
+    },
+    {
+     "start": 7.5,
+     "end": 9.2,
+     "text": "Find them all at chicasmap.com."
+    }
+   ]
+  },
+  "missed-the-last-bus": {
+   "lang": "en",
+   "source": "transcription",
+   "cues": [
+    {
+     "start": 0.0,
+     "end": 2.0,
+     "text": "Hey pack, Chica here!"
+    },
+    {
+     "start": 2.2,
+     "end": 4.7,
+     "text": "Out late downtown and\nmissed the last bus?"
+    },
+    {
+     "start": 5.5,
+     "end": 9.0,
+     "text": "VIA Link After Midnight is now\nrunning Monday to Friday,"
+    },
+    {
+     "start": 9.1,
+     "end": 12.0,
+     "text": "12 to 4 a.m. downtown to any bus stop"
+    },
+    {
+     "start": 12.1,
+     "end": 14.7,
+     "text": "inside Loop 410, or back downtown,"
+    },
+    {
+     "start": 14.9,
+     "end": 17.0,
+     "text": "for the same $1.30 fare."
+    },
+    {
+     "start": 17.6,
+     "end": 22.8,
+     "text": "Book in the VIA Link app\nor call 210-655-LINK."
+    },
+    {
+     "start": 22.9,
+     "end": 24.8,
+     "text": "Get home safe, neighbors."
+    },
+    {
+     "start": 26.0,
+     "end": 27.7,
+     "text": "chicasmap.com."
+    }
+   ]
+  }
+ },
+ "silent": [
+  "always-free-to-see",
+  "chicas-comedy-special",
+  "gracias-san-antonio",
+  "saturday-treasure-trail",
+  "new-features",
+  "sundays-sale-map-is-live",
+  "chicas-map-reel-alamo-atlas-demo",
+  "chica-is-spreading-the-word",
+  "caped-pups-night-out",
+  "what-happens-next",
+  "weekend-yard-sale-hopping",
+  "dropping-in-on-the-best-sales",
+  "best-yard-sale-find",
+  "meet-chicas-map",
+  "search-sales-by-item-beta"
+ ]
+}

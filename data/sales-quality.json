@@ -1,0 +1,394 @@
+{
+  "as_of": "2026-12-26",
+  "raw_records": 56,
+  "eligible_before_dedupe": 11,
+  "canonical_sales": 10,
+  "today_sales": 9,
+  "duplicates_merged": 1,
+  "excluded_by_reason": {
+    "past_sale": 23,
+    "auction_not_in_person_sale": 1,
+    "too_far_ahead": 1,
+    "outside_metro_city": 2,
+    "outside_60_mile_radius": 1,
+    "inactive_status": 1,
+    "unconfirmed_permit": 16
+  },
+  "excluded": [
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.52000,-98.36000|Garage Sale",
+      "title": "Garage Sale",
+      "address": "6017 Bayou Bnd, Windcrest, TX 78239",
+      "url": "https://garagesalefinder.com/s/N9MyL/6017-bayou-bnd-windcrest-tx-78239"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Moving Out Sale",
+      "title": "Moving Out Sale",
+      "address": "8538 Marathon Dr, Universal City, TX 78148",
+      "url": "https://garagesalefinder.com/s/N9Qcm/8538-marathon-dr-universal-city-tx-78148"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2474294",
+      "title": "Cross Mtn Ranch Estate Auction",
+      "address": "S PASS RD , San Antonio, TX 78255",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78255/cross-mtn-ranch-estate-auction-2474294"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.79000,-98.73000|Clear out Sale",
+      "title": "Clear out Sale",
+      "address": "17 Old San Antonio Rd, Boerne, TX 78006",
+      "url": "https://garagesalefinder.com/s/N9Mbw/17-old-san-antonio-rd-boerne-tx-78006"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Moving sale",
+      "title": "Moving sale",
+      "address": "2272 Garden Sun Pl, New Braunfels, TX 78130",
+      "url": "https://garagesalefinder.com/s/N9M8z/2272-garden-sun-pl-new-braunfels-tx-78130"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|Garage Sale",
+      "title": "Garage Sale",
+      "address": "18 Mossrock Dr, New Braunfels, TX 78130",
+      "url": "https://garagesalefinder.com/s/N9M4e/18-mossrock-dr-new-braunfels-tx-78130"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-18mossrockdrnewbraunfelstx-2026-12-18",
+      "title": "Garage Sale",
+      "address": "18 Mossrock Dr, New Braunfels, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196483839"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-6017bayoubndwindcresttx-2026-12-18",
+      "title": "Garage Sale",
+      "address": "6017 Bayou Bnd, Windcrest, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196483467"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-8538marathondruniversalcitytx-2026-12-19",
+      "title": "Moving Out Sale",
+      "address": "8538 Marathon Dr, Universal City, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196484733"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-2272gardensunplnewbraunfelstx-2026-12-18",
+      "title": "Moving Sale",
+      "address": "2272 Garden Sun Pl, New Braunfels, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196483927"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-17oldsanantoniordboernetx-2026-12-16",
+      "title": "Clear Out Sale",
+      "address": "17 Old San Antonio Rd, Boerne, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196482415"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-urnitureclothing6sedffspunaywvmgujgywc",
+      "title": "Estate Sale: furniture, clothing, jewelry, and more!",
+      "address": "29605 Elkhorn Ridge, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/boerne-estate-sale-furniture-clothing/6SeDFFspUNaYwVmguJGywc"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-outsaledec1820tidpbwyykidyq8f356wpfu",
+      "title": "HUGE Moving Out Sale Dec 18–20 (Boerne / 15 Min from The Rim) — Le Cre",
+      "address": "26765 Orchid Trail, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/boerne-huge-moving-out-sale-dec-1820/tiDpBWyYkiDYq8F356wPfU"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-lakegaragesale7u68svauyrsoc3cahcq18x",
+      "title": "Canyon Lake Garage Sale",
+      "address": "2339 Westview Dr., San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/canyon-lake-canyon-lake-garage-sale/7U68SVaUyrsoC3CAHCQ18X"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-ilyyardsalesatc5wi2uuxtdw2ponu1nwq8z",
+      "title": "Multi family yard sale sat 12/19 & sun 12/20 830am-3pm",
+      "address": "1927 McCauley Ave near Barlite, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-multi-family-yard-sale-sat/c5Wi2uuXTDw2PonU1Nwq8z"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-gsaledailythruktrxc4oi4uhfvyydfz73ci",
+      "title": "MOVING SALE Daily thru Wed Dec 23, 10am-1pm & 3-6pm - 13420 Whisper Xi",
+      "address": "13420 Whisper Xing, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/jbsa-lackland-moving-sale-daily-thru/kTrxC4oi4uHfvYydfZ73ci"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "exn-ipcsae00237401",
+      "title": "RIDICULOUS PRICES ON GOTTA-HAVE FINDS!!!!!!",
+      "address": "914 Persian Garden, San Antonio, TX 78260",
+      "url": "https://hearst-mp.ipublishmarketplace.com/marketplace/sanantonio/advert/ridiculous-prices-on-gotta-have-finds-general_1126"
+    },
+    {
+      "reason": "too_far_ahead",
+      "input_file": "san-antonio.json",
+      "id": "ae-100001993008949418",
+      "title": "SPRING Community Wide Rummage Sale",
+      "address": "Fairlawn Drive, San Antonio, TX",
+      "url": "https://allevents.in/san-antonio/spring-community-wide-rummage-sale/100001993008949418"
+    },
+    {
+      "reason": "outside_metro_city",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|A New Year Sale 70-80% Off",
+      "title": "A New Year Sale 70-80% Off",
+      "address": "San Antonio, TX",
+      "url": "https://www.estatesales.net/TX/Georgetown/78628/5198421"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.55000,-98.58000|Christmas gifts $5",
+      "title": "Christmas gifts $5",
+      "address": "3211 Sagehill, San Antonio, TX 78230",
+      "url": "https://garagesalefinder.com/s/N9QXG/3211-sagehill-san-antonio-tx-78230"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.57000,-98.62000|Garage sales",
+      "title": "Garage sales",
+      "address": "11918 Gallant Frst, San Antonio, TX 78249",
+      "url": "https://garagesalefinder.com/s/N9Qtj/11918-gallant-frst-san-antonio-tx-78249"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-11918gallantfrstsanantoniotx-2026-12-19",
+      "title": "Garage Sales",
+      "address": "11918 Gallant Frst, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196484899"
+    },
+    {
+      "reason": "outside_metro_city",
+      "input_file": "san-antonio.json",
+      "id": "eb-2006527948107",
+      "title": "Le Garage Sale in Austin Texas",
+      "address": "900 Barton Springs Road, Austin, TX 78704",
+      "url": "https://www.eventbrite.com/e/le-garage-sale-in-austin-texas-tickets-2006527948107"
+    },
+    {
+      "reason": "outside_60_mile_radius",
+      "input_file": "san-antonio.json",
+      "id": "eb-2006862220926",
+      "title": "In-Apt Garage Sale",
+      "address": "3440 Ranch Trails, Cedar Park, TX 78613",
+      "url": "https://www.eventbrite.com/e/in-apt-garage-sale-tickets-2006862220926"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "yss-3211sagehillsanantoniotx-2026-12-20",
+      "title": "Christmas Gifts $5",
+      "address": "3211 Sagehill, San Antonio, TX",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485043"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-verythingoutside6dt9g6jdrrahb2uevhmxip",
+      "title": "50% off everything outside today",
+      "address": "18 Mossrock Dr, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/new-braunfels-50-off-everything-outside/6dt9G6JDRRAhb2uEvhmxip"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-artinhillshondoezmyf89khpdybozs4qedks",
+      "title": "Yard Sale San Martin Hills , Hondo, Tx",
+      "address": "1300 County Road 241, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/hondo-yard-sale-san-martin-hills-hondo/eZMYf89KhPDYbozS4Qedks"
+    },
+    {
+      "reason": "past_sale",
+      "input_file": "san-antonio.json",
+      "id": "cl-esaturdaysundaymzbsr4dfwzjsrxnvm7jnql",
+      "title": "Yard sale Saturday, Sunday House hold items furniture ,clothing !",
+      "address": "234 Patricia, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/san-antonio-yard-sale-saturday-sunday/mZbSR4dfWzjsrXnvM7jnqL"
+    },
+    {
+      "reason": "inactive_status",
+      "input_file": "san-antonio.json",
+      "id": "eso-2479042",
+      "title": "Ammann Ranch Estate: Master Workshop to Antique & Designer Home in Boerne, TX. Bidding Ends 1/3",
+      "address": "Boerne, TX 78015",
+      "url": "https://estatesales.org/estate-sales/tx/boerne/78015/ammann-ranch-estate-master-workshop-2479042"
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.63457,-98.41324|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "4026 AZALEA BREEZE, San Antonio, TX 78259",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.39096,-98.47860|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1042 STEVES AVE, San Antonio, TX 78210",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.46794,-98.36612|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "5977 BURNING SUNRISE DR, San Antonio, TX 78244",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.55773,-98.46110|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "12310 ASHLEY PLACE, San Antonio, TX 78247",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.52364,-98.48718|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "619 CORONET, San Antonio, TX 78216",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.41347,-98.56625|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1906 CASTROVILLE RD, San Antonio, TX 78237",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.53716,-98.50835|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1009 Mt Serolod DR, San Antonio, TX 78213",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.57134,-98.44179|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "14214 CORKTREE COURT, San Antonio, TX 78247",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.45297,-98.57512|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "263 CONTINENTAL AVE, San Antonio, TX 78228",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.36866,-98.51530|515 SOUTHCROSS BLVD",
+      "title": "515 SOUTHCROSS BLVD",
+      "address": "515 W SOUTHCROSS BLVD, San Antonio, TX 78221",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.47857,-98.66184|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "9011 LAGUNA RIO, San Antonio, TX 78251",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.42081,-98.63539|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "1235 STARHAVEN PLACE, San Antonio, TX 78227",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.65360,-98.51293|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "914 PERSIAN GARDEN, San Antonio, TX 78260",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.36970,-98.55168|2483 SOUTHCROSS BLVD",
+      "title": "2483 SOUTHCROSS BLVD",
+      "address": "2483 W SOUTHCROSS BLVD, San Antonio, TX 78211",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.63572,-98.41655|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "20903 LIATRIS LANE, San Antonio, TX 78259",
+      "url": null
+    },
+    {
+      "reason": "unconfirmed_permit",
+      "input_file": "san-antonio.json",
+      "id": "29.55644,-98.36495|City-permitted garage sale",
+      "title": "City-permitted garage sale",
+      "address": "12722 THOMAS SUMTER, San Antonio, TX 78233",
+      "url": null
+    }
+  ],
+  "merged": [
+    {
+      "kept": "yss-17305i35nschertztx-2026-12-21",
+      "address": "17305 I-35 N, Schertz, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9Qmz/17305-i35-n-schertz-tx-78154",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196485237"
+      ],
+      "titles": [
+        "Huge Collectables And Physical Media Sale",
+        "Huge Collectables and Physical Media Sale"
+      ]
+    }
+  ]
+}

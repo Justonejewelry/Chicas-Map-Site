@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chicas Map//Unified Sales Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chica's Map – San Antonio Sales
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:8bec5de9a197a8b85918a2ea3483cb9e3b97ad40@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Garage Sale Sequel — Meredith Hamilton\, Cibolo
+LOCATION:Cibolo\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nGarage sale sequel r
+ unning through Dec 26 — message the seller to arrange a visit. Women's c
+ lothing/shoes/purses/jewelry\, kids/men's clothing\, Christmas items. Stre
+ et address withheld — see source.\nSource: facebook\nView on Chica's Map
+ : https://www.chicasmap.com/map/?sale=fb-meredith-hamilton-cibolo-2026-12-
+ 16
+URL:https://www.chicasmap.com/map/?sale=fb-meredith-hamilton-cibolo-2026-12
+ -16
+TRANSP:TRANSPARENT
+GEO:29.5707831;-98.2330927
+END:VEVENT
+BEGIN:VEVENT
+UID:10e5fa131ab1a8b37fe06d7bbe22f93767e80f23@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Garage Sale — every day
+LOCATION:3125 S. Flores St\, San Antonio\, TX 78204
+DESCRIPTION:Hours not published\; verify with seller.\nBikes\, clothes\, to
+ ys\, jewelry\, and a lot of cool stuff\, some new\, some used. Poster: Jer
+ emy Segovia (for his mother)\nSource: facebook\nView on Chica's Map: https
+ ://www.chicasmap.com/map/?sale=sale-9f17ddde0f6d234d702b
+URL:https://www.chicasmap.com/map/?sale=sale-9f17ddde0f6d234d702b
+TRANSP:TRANSPARENT
+GEO:29.393103304537;-98.504156801046
+END:VEVENT
+BEGIN:VEVENT
+UID:bd2d085ba64474ce1ee7779863bdbf5cec2ffe62@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Garage Sale — every day
+LOCATION:3610 Olympus Mons\, Converse\, TX 78109
+DESCRIPTION:Hours not published\; verify with seller.\nEverything you can t
+ hink of — new things put out regularly. Text before going\, especially C
+ hristmas Eve/Day. Poster: Joshua Schiller\, 210-396-2088\nSource: facebook
+ \nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-d16c81f542
+ ae35866297
+URL:https://www.chicasmap.com/map/?sale=sale-d16c81f542ae35866297
+TRANSP:TRANSPARENT
+GEO:29.462446745684;-98.348350332828
+END:VEVENT
+BEGIN:VEVENT
+UID:39c4ee2356e9a87f18f042a94b6d3b967c629055@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Garage Sale — every weekend
+LOCATION:351 E Southcross Blvd\, San Antonio\, TX 78214
+DESCRIPTION:Hours not published\; verify with seller.\nClothing\, arcade ca
+ binet\, cedar chest\, antiques/collectibles. Poster: Bryan Junior\nSource:
+  facebook\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-4
+ e8f601c091989c5c424
+URL:https://www.chicasmap.com/map/?sale=sale-4e8f601c091989c5c424
+TRANSP:TRANSPARENT
+GEO:29.368777322753;-98.497383278524
+END:VEVENT
+BEGIN:VEVENT
+UID:66ef3e2cab89ddbce9cf73b4f4717879f424a4b0@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Huge Collectables And Physical Media Sale
+LOCATION:17305 I-35 N\, Schertz\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nHuge End of the Year
+  Indoor Sale \n\nMonday\, December 21 thru Sunday December 27…\nSource: 
+ YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=y
+ ss-17305i35nschertztx-2026-12-21
+URL:https://www.chicasmap.com/map/?sale=yss-17305i35nschertztx-2026-12-21
+TRANSP:TRANSPARENT
+GEO:29.597411;-98.282941
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac839deb45b16740e8d123e9d7ebb65a66fcdbf@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Moving-Out Sale — Victoria Lucero\, Boerne (message to schedule)
+LOCATION:26765 Orchid Trail\, Boerne\, TX 78006
+DESCRIPTION:Hours not published\; verify with seller.\nMoving-out sale thro
+ ugh Sunday Dec 27 — message the seller to schedule a time to come look\;
+  no set hours posted. Everything in the seller's video is free\; a few sel
+ ect items are $5–$20. Kids' toys and decor\, furniture\, home decor\, cl
+ othing\, collectibles\, kitchen and cookware\, appliances and more. Cash\,
+  Venmo\, or Zelle for priced items. First come\, first served.\nSource: fa
+ cebook\nView on Chica's Map: https://www.chicasmap.com/map/?sale=fb-orchid
+ -trail-boerne-2026-12-25
+URL:https://www.chicasmap.com/map/?sale=fb-orchid-trail-boerne-2026-12-25
+TRANSP:TRANSPARENT
+GEO:29.6961552843;-98.658273379818
+END:VEVENT
+BEGIN:VEVENT
+UID:4ccb443a097b2ba8e5667464076404bd53315749@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Multi-vendor Garage/Yard Sale
+LOCATION:1410 Castroville Rd\, San Antonio\, TX 78237
+DESCRIPTION:Hours not published\; verify with seller.\nAfter-Christmas mult
+ i-vendor sale. Poster: Micheal Rivas\nSource: facebook\nView on Chica's Ma
+ p: https://www.chicasmap.com/map/?sale=sale-8ba39514f57f0420ffc4
+URL:https://www.chicasmap.com/map/?sale=sale-8ba39514f57f0420ffc4
+TRANSP:TRANSPARENT
+GEO:29.415063614425;-98.56036109114
+END:VEVENT
+BEGIN:VEVENT
+UID:4c687ad9293220c8a6dc14c89200f5869a221484@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Yard Sale / House Sale
+LOCATION:13003 Vulture Way\, Von Ormy\, TX 78073
+DESCRIPTION:Hours not published\; verify with seller.\nEverything must go\,
+  no holds\, come with cash. TVs\, water softeners\, hand tools\, everythin
+ g.\nSource: facebook\nView on Chica's Map: https://www.chicasmap.com/map/?
+ sale=sale-f92b827efb86c39c8bc3
+URL:https://www.chicasmap.com/map/?sale=sale-f92b827efb86c39c8bc3
+TRANSP:TRANSPARENT
+GEO:29.293921344356;-98.596531624132
+END:VEVENT
+BEGIN:VEVENT
+UID:8973956120459d51caff35d3b2f65f9f6ff6ea1c@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Yard Sale — clothing
+LOCATION:5514 Everett Loop\, Converse\, TX 78109
+DESCRIPTION:Hours not published\; verify with seller.\nThrift-space overflo
+ w\, clothing-focused: lots of items start at $1\, $10 fill-a-bag. Poster: 
+ Johana Word\nSource: facebook\nView on Chica's Map: https://www.chicasmap.
+ com/map/?sale=sale-b40d077744676266306e
+URL:https://www.chicasmap.com/map/?sale=sale-b40d077744676266306e
+TRANSP:TRANSPARENT
+GEO:29.479709094322;-98.321105529058
+END:VEVENT
+BEGIN:VEVENT
+UID:877d5d7884c4530dac72518779c458662f5feeed@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Garage Sale — every day
+LOCATION:3125 S. Flores St\, San Antonio\, TX 78204
+DESCRIPTION:Hours not published\; verify with seller.\nBikes\, clothes\, to
+ ys\, jewelry\, and a lot of cool stuff\, some new\, some used. Poster: Jer
+ emy Segovia (for his mother)\nSource: facebook\nView on Chica's Map: https
+ ://www.chicasmap.com/map/?sale=sale-9f17ddde0f6d234d702b
+URL:https://www.chicasmap.com/map/?sale=sale-9f17ddde0f6d234d702b
+TRANSP:TRANSPARENT
+GEO:29.393103304537;-98.504156801046
+END:VEVENT
+BEGIN:VEVENT
+UID:e79743f50383c3154415bad65abc6154eb63b55a@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Garage Sale — every day
+LOCATION:3610 Olympus Mons\, Converse\, TX 78109
+DESCRIPTION:Hours not published\; verify with seller.\nEverything you can t
+ hink of — new things put out regularly. Text before going\, especially C
+ hristmas Eve/Day. Poster: Joshua Schiller\, 210-396-2088\nSource: facebook
+ \nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-d16c81f542
+ ae35866297
+URL:https://www.chicasmap.com/map/?sale=sale-d16c81f542ae35866297
+TRANSP:TRANSPARENT
+GEO:29.462446745684;-98.348350332828
+END:VEVENT
+BEGIN:VEVENT
+UID:d7da7e57eebebc2b191cb16700c4e1f6c1c26f09@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Garage Sale — every weekend
+LOCATION:351 E Southcross Blvd\, San Antonio\, TX 78214
+DESCRIPTION:Hours not published\; verify with seller.\nClothing\, arcade ca
+ binet\, cedar chest\, antiques/collectibles. Poster: Bryan Junior\nSource:
+  facebook\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-4
+ e8f601c091989c5c424
+URL:https://www.chicasmap.com/map/?sale=sale-4e8f601c091989c5c424
+TRANSP:TRANSPARENT
+GEO:29.368777322753;-98.497383278524
+END:VEVENT
+BEGIN:VEVENT
+UID:15d36102ce832455d7d9b7f797a16c6cddd01b58@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Huge Collectables And Physical Media Sale
+LOCATION:17305 I-35 N\, Schertz\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nHuge End of the Year
+  Indoor Sale \n\nMonday\, December 21 thru Sunday December 27…\nSource: 
+ YardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=y
+ ss-17305i35nschertztx-2026-12-21
+URL:https://www.chicasmap.com/map/?sale=yss-17305i35nschertztx-2026-12-21
+TRANSP:TRANSPARENT
+GEO:29.597411;-98.282941
+END:VEVENT
+BEGIN:VEVENT
+UID:70b9d71d3e5921cdc7ae31101b7e0c57a33e2504@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Moving-Out Sale — Victoria Lucero\, Boerne (message to schedule)
+LOCATION:26765 Orchid Trail\, Boerne\, TX 78006
+DESCRIPTION:Hours not published\; verify with seller.\nMoving-out sale thro
+ ugh Sunday Dec 27 — message the seller to schedule a time to come look\;
+  no set hours posted. Everything in the seller's video is free\; a few sel
+ ect items are $5–$20. Kids' toys and decor\, furniture\, home decor\, cl
+ othing\, collectibles\, kitchen and cookware\, appliances and more. Cash\,
+  Venmo\, or Zelle for priced items. First come\, first served.\nSource: fa
+ cebook\nView on Chica's Map: https://www.chicasmap.com/map/?sale=fb-orchid
+ -trail-boerne-2026-12-25
+URL:https://www.chicasmap.com/map/?sale=fb-orchid-trail-boerne-2026-12-25
+TRANSP:TRANSPARENT
+GEO:29.6961552843;-98.658273379818
+END:VEVENT
+BEGIN:VEVENT
+UID:44d888eda1baf7926036f1371de551b11500c7da@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Multi-vendor Garage/Yard Sale
+LOCATION:1410 Castroville Rd\, San Antonio\, TX 78237
+DESCRIPTION:Hours not published\; verify with seller.\nAfter-Christmas mult
+ i-vendor sale. Poster: Micheal Rivas\nSource: facebook\nView on Chica's Ma
+ p: https://www.chicasmap.com/map/?sale=sale-8ba39514f57f0420ffc4
+URL:https://www.chicasmap.com/map/?sale=sale-8ba39514f57f0420ffc4
+TRANSP:TRANSPARENT
+GEO:29.415063614425;-98.56036109114
+END:VEVENT
+BEGIN:VEVENT
+UID:bd9a0df09e1451e7cd59eb87c0f9db61ebcf1091@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Yard Sale / House Sale
+LOCATION:13003 Vulture Way\, Von Ormy\, TX 78073
+DESCRIPTION:Hours not published\; verify with seller.\nEverything must go\,
+  no holds\, come with cash. TVs\, water softeners\, hand tools\, everythin
+ g.\nSource: facebook\nView on Chica's Map: https://www.chicasmap.com/map/?
+ sale=sale-f92b827efb86c39c8bc3
+URL:https://www.chicasmap.com/map/?sale=sale-f92b827efb86c39c8bc3
+TRANSP:TRANSPARENT
+GEO:29.293921344356;-98.596531624132
+END:VEVENT
+BEGIN:VEVENT
+UID:435a2053052274ca15194e2135fd60c9c309f9d7@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Garage Sale — every day
+LOCATION:3125 S. Flores St\, San Antonio\, TX 78204
+DESCRIPTION:Hours not published\; verify with seller.\nBikes\, clothes\, to
+ ys\, jewelry\, and a lot of cool stuff\, some new\, some used. Poster: Jer
+ emy Segovia (for his mother)\nSource: facebook\nView on Chica's Map: https
+ ://www.chicasmap.com/map/?sale=sale-9f17ddde0f6d234d702b
+URL:https://www.chicasmap.com/map/?sale=sale-9f17ddde0f6d234d702b
+TRANSP:TRANSPARENT
+GEO:29.393103304537;-98.504156801046
+END:VEVENT
+BEGIN:VEVENT
+UID:fe98a7379252321d5550332b35a77accd836e4d7@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Garage Sale — every day
+LOCATION:3610 Olympus Mons\, Converse\, TX 78109
+DESCRIPTION:Hours not published\; verify with seller.\nEverything you can t
+ hink of — new things put out regularly. Text before going\, especially C
+ hristmas Eve/Day. Poster: Joshua Schiller\, 210-396-2088\nSource: facebook
+ \nView on Chica's Map: https://www.chicasmap.com/map/?sale=sale-d16c81f542
+ ae35866297
+URL:https://www.chicasmap.com/map/?sale=sale-d16c81f542ae35866297
+TRANSP:TRANSPARENT
+GEO:29.462446745684;-98.348350332828
+END:VEVENT
+BEGIN:VEVENT
+UID:e840a2f75efc51f36f2e82375c8a8fe6cd6d2ec8@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Yard Sale / House Sale
+LOCATION:13003 Vulture Way\, Von Ormy\, TX 78073
+DESCRIPTION:Hours not published\; verify with seller.\nEverything must go\,
+  no holds\, come with cash. TVs\, water softeners\, hand tools\, everythin
+ g.\nSource: facebook\nView on Chica's Map: https://www.chicasmap.com/map/?
+ sale=sale-f92b827efb86c39c8bc3
+URL:https://www.chicasmap.com/map/?sale=sale-f92b827efb86c39c8bc3
+TRANSP:TRANSPARENT
+GEO:29.293921344356;-98.596531624132
+END:VEVENT
+BEGIN:VEVENT
+UID:6b030f9659bfbd1ced100e764fb895a794c3bb36@chicasmap.com
+DTSTAMP:20261226T060000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Azul Yard Sale 🛍️
+LOCATION:6674 Prue Rd\, San Antonio\, TX 78240
+DESCRIPTION:Hours not published\; verify with seller.\nSource: AllEvents\nV
+ iew on Chica's Map: https://www.chicasmap.com/map/?sale=ae-200031358040631
+URL:https://www.chicasmap.com/map/?sale=ae-200031358040631
+TRANSP:TRANSPARENT
+GEO:29.544279;-98.61866
+END:VEVENT
+END:VCALENDAR
