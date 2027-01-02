@@ -1,0 +1,737 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chicas Map//Unified Sales Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chica's Map – San Antonio Sales
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:d07da1a177ce09d9f402637750b05b90ec0faa77@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Antiques & Estate Sale — Shalmarie Madaras\, New Braunfels
+LOCATION:2428 Shady Grove\, New Braunfels\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nFriday Jan 1 through
+  Sunday Jan 3 (hours not posted). Antiques big and small\, antique picture
+ s and figurines\, furniture\, antique rocker\, down-filled chair with otto
+ man\, electric wheelchair\, walker\, shower chair\, portable AC\, air puri
+ fier\, women's clothes and dress shoes\, Christmas decorations\, kitchen g
+ lasses and dishes. Parkside/Avery Park area off Hwy 46 & Pieper.\nSource: 
+ nextdoor\nView on Chica's Map: https://www.chicasmap.com/map/?sale=nd-shal
+ marie-madaras-2428-shady-grove-2027-01-01
+URL:https://www.chicasmap.com/map/?sale=nd-shalmarie-madaras-2428-shady-gro
+ ve-2027-01-01
+TRANSP:TRANSPARENT
+GEO:29.6670026;-98.0369129
+END:VEVENT
+BEGIN:VEVENT
+UID:d3648c3212ea42aa5c03168b7b3df23bd6af9b93@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Big New Year Sale
+LOCATION:5717 FM 3175\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nWe are having a BIG 
+ NEW YEAR SALE Many things to see Friday- Saturday- Sunday Kennels - All si
+ zes Furniture Patio Furniture Metal Art Kitchen items Bikes Clothes 5X10 i
+ nclosed trailer 5th RV trailer - needs work - make offer\nSource: Craigsli
+ st\nView on Chica's Map: https://www.chicasmap.com/map/?sale=cl-bignewyear
+ salevplac2txte8zrmayh1w6fe
+URL:https://www.chicasmap.com/map/?sale=cl-bignewyearsalevplac2txte8zrmayh1
+ w6fe
+TRANSP:TRANSPARENT
+GEO:29.2366;-98.7945
+END:VEVENT
+BEGIN:VEVENT
+UID:48c28d91f378fd0020c7d3de3676e326e24b3586@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Estate Sale — 9538 Lookover Bay\, Converse
+LOCATION:9538 Lookover Bay\, Converse\, TX 78109
+DESCRIPTION:9:00-18:00\nESTATE SALE - Friday Jan 1 and Saturday Jan 2\, 9 A
+ M to 6 PM\n9538 Lookover Bay…\nSource: GarageSaleFinder\nView on Chica's
+  Map: https://www.chicasmap.com/map/?sale=gsf-9538-lookover-bay-converse-2
+ 027-01-01
+URL:https://www.chicasmap.com/map/?sale=gsf-9538-lookover-bay-converse-2027
+ -01-01
+TRANSP:TRANSPARENT
+GEO:29.52218;-98.29857
+END:VEVENT
+BEGIN:VEVENT
+UID:5ee3d1f57522e514c2689311ddf01e5b62b90b0b@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Everyday Garage Sale — 3610 Olympus Mons\, Converse
+LOCATION:3610 Olympus Mons\, Converse\, TX 78109
+DESCRIPTION:Hours not published\; verify with seller.\nOpen every day 9 AM
+ –6 PM (unless he's fishing). Everything you can think of\, new stock reg
+ ularly.\nSource: facebook-marketplace\nView on Chica's Map: https://www.ch
+ icasmap.com/map/?sale=fb-3610-olympus-mons-converse-everyday
+URL:https://www.chicasmap.com/map/?sale=fb-3610-olympus-mons-converse-every
+ day
+TRANSP:TRANSPARENT
+GEO:29.462446745684;-98.348350332828
+END:VEVENT
+BEGIN:VEVENT
+UID:9156d595ce51bd695d2ba2d403d6ea85770e1cc3@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Everyday Yard Sale — 3125 S. Flores
+LOCATION:3125 S Flores St\, San Antonio\, TX 78204
+DESCRIPTION:Hours not published\; verify with seller.\nOpen every day 10 AM
+ –5 PM. Bikes\, clothes\, toys\, jewelry\, new and used items.\nSource: f
+ acebook-marketplace\nView on Chica's Map: https://www.chicasmap.com/map/?s
+ ale=fb-3125-s-flores-everyday
+URL:https://www.chicasmap.com/map/?sale=fb-3125-s-flores-everyday
+TRANSP:TRANSPARENT
+GEO:29.393103304537;-98.504156801046
+END:VEVENT
+BEGIN:VEVENT
+UID:cdc15ce2e3d55f23a93d4671937ec8afb26cc0f0@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Feels Like The Most Beautiful Table Ever @ Babcock — Estates By E
+ milee
+LOCATION:10215 Pemcrest\, San Antonio\, TX 78240
+DESCRIPTION:10:00-15:00\nJan 1-2\, 10 AM-3 PM\; Jan 3\, 10 AM-2 PM. Vintage
+  items\, furnishings\, art\, kitchenware\, books\, ladies clothing\, Spurs
+  memorabilia.\nSource: estatesales.net\nView on Chica's Map: https://www.c
+ hicasmap.com/map/?sale=esn-5125305
+URL:https://www.chicasmap.com/map/?sale=esn-5125305
+TRANSP:TRANSPARENT
+GEO:29.536294593472;-98.616882563234
+END:VEVENT
+BEGIN:VEVENT
+UID:eea5234a2fb238b9fa4ad31bbeed834c50b69978@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Huge Alamo Springs/Fredericksburg TX  Country Estate Sale by ACE Es
+ tate Sales
+LOCATION:601 Deer Road\, Fredericksburg\, TX 78624
+DESCRIPTION:9:00-16:00\nJan 1-3\, 9 AM-4 PM. Huge Alamo Springs/Fredericksb
+ urg country estate sale by ACE Estate Sales. Gate opens 8 AM.\nSource: Est
+ ateSales.net\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sal
+ e-b9f0763ed387326b712c
+URL:https://www.chicasmap.com/map/?sale=sale-b9f0763ed387326b712c
+TRANSP:TRANSPARENT
+GEO:30.10907;-98.77743
+END:VEVENT
+BEGIN:VEVENT
+UID:eb1d1c76c16a314ee2fc1eaa0fa76605dd3b2ecd@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Huge Moving Sale — Rudolph Branham\, New Braunfels
+LOCATION:345 Northshore Trail\, New Braunfels\, TX 78130
+DESCRIPTION:8:00-14:00\nJan 1-2\, 8 AM-2 PM. Huge moving sale in New Braunf
+ els.\nSource: facebook\nView on Chica's Map: https://www.chicasmap.com/map
+ /?sale=fb-rudolph-branham-345-northshore-2027-01-01
+URL:https://www.chicasmap.com/map/?sale=fb-rudolph-branham-345-northshore-2
+ 027-01-01
+TRANSP:TRANSPARENT
+GEO:29.740673740786;-98.075863788573
+END:VEVENT
+BEGIN:VEVENT
+UID:4c9e169e93f5a7abffbb63e29cab0b6ed0e20fe6@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Antiques & Estate Sale — Shalmarie Madaras\, New Braunfels
+LOCATION:2428 Shady Grove\, New Braunfels\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nFriday Jan 1 through
+  Sunday Jan 3 (hours not posted). Antiques big and small\, antique picture
+ s and figurines\, furniture\, antique rocker\, down-filled chair with otto
+ man\, electric wheelchair\, walker\, shower chair\, portable AC\, air puri
+ fier\, women's clothes and dress shoes\, Christmas decorations\, kitchen g
+ lasses and dishes. Parkside/Avery Park area off Hwy 46 & Pieper.\nSource: 
+ nextdoor\nView on Chica's Map: https://www.chicasmap.com/map/?sale=nd-shal
+ marie-madaras-2428-shady-grove-2027-01-01
+URL:https://www.chicasmap.com/map/?sale=nd-shalmarie-madaras-2428-shady-gro
+ ve-2027-01-01
+TRANSP:TRANSPARENT
+GEO:29.6670026;-98.0369129
+END:VEVENT
+BEGIN:VEVENT
+UID:8d564b72abc262a9e7a38f969ebedd354d370b3f@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Big New Year Sale
+LOCATION:5717 FM 3175\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nWe are having a BIG 
+ NEW YEAR SALE Many things to see Friday- Saturday- Sunday Kennels - All si
+ zes Furniture Patio Furniture Metal Art Kitchen items Bikes Clothes 5X10 i
+ nclosed trailer 5th RV trailer - needs work - make offer\nSource: Craigsli
+ st\nView on Chica's Map: https://www.chicasmap.com/map/?sale=cl-bignewyear
+ salevplac2txte8zrmayh1w6fe
+URL:https://www.chicasmap.com/map/?sale=cl-bignewyearsalevplac2txte8zrmayh1
+ w6fe
+TRANSP:TRANSPARENT
+GEO:29.2366;-98.7945
+END:VEVENT
+BEGIN:VEVENT
+UID:9e4caa54ff648daa9fbaf971c331f456fbfbcc0f@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Estate Sale - Need to clear out!
+LOCATION:1206 Sisterdale Rd\, Sisterdale\, TX 78006
+DESCRIPTION:9:00-4:00\nJan 2–3\, 9 AM–4 PM. We have tons of collectible
+ s - whatnots\, cookie jars\, Avon bottles\, kitchenware\, old plates\, cof
+ fee mugs\, vinyl records\, furniture\, linens and so much more!! An entire
+  house and garage FULL!!\nSource: chicasmap-submit\nView on Chica's Map: h
+ ttps://www.chicasmap.com/map/?sale=estate-sale-need-to-clear-out-2027-01-0
+ 2
+URL:https://www.chicasmap.com/map/?sale=estate-sale-need-to-clear-out-2027-
+ 01-02
+TRANSP:TRANSPARENT
+GEO:29.97565;-98.72202
+END:VEVENT
+BEGIN:VEVENT
+UID:0c3a9804dce7fea868a1fdae3baa3f3d78288d22@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Estate Sale — 9538 Lookover Bay\, Converse
+LOCATION:9538 Lookover Bay\, Converse\, TX 78109
+DESCRIPTION:9:00-18:00\nESTATE SALE - Friday Jan 1 and Saturday Jan 2\, 9 A
+ M to 6 PM\n9538 Lookover Bay…\nSource: GarageSaleFinder\nView on Chica's
+  Map: https://www.chicasmap.com/map/?sale=gsf-9538-lookover-bay-converse-2
+ 027-01-01
+URL:https://www.chicasmap.com/map/?sale=gsf-9538-lookover-bay-converse-2027
+ -01-01
+TRANSP:TRANSPARENT
+GEO:29.52218;-98.29857
+END:VEVENT
+BEGIN:VEVENT
+UID:b07f40ad13f5b0d9954c1a68309a41b1ff11a4b5@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Estate Sale — Scott Taylor\, 8419 Greenham
+LOCATION:8419 Greenham\, San Antonio\, TX 78239
+DESCRIPTION:8:00-17:00\nSaturday Jan 2\, 8 AM-5 PM. Household items\, cloth
+ es\, dishes\, bed\, dresser\, kitchen/outdoor/exercise equipment\, gaming 
+ computer accessories. Everything must go.\nSource: facebook-marketplace\nV
+ iew on Chica's Map: https://www.chicasmap.com/map/?sale=fb-scott-taylor-84
+ 19-greenham-2027-01-02
+URL:https://www.chicasmap.com/map/?sale=fb-scott-taylor-8419-greenham-2027-
+ 01-02
+TRANSP:TRANSPARENT
+GEO:29.513610181491;-98.35265601063
+END:VEVENT
+BEGIN:VEVENT
+UID:5c08787cc26665489b777b4abd11fa11f10c048b@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Everyday Garage Sale — 3610 Olympus Mons\, Converse
+LOCATION:3610 Olympus Mons\, Converse\, TX 78109
+DESCRIPTION:Hours not published\; verify with seller.\nOpen every day 9 AM
+ –6 PM (unless he's fishing). Everything you can think of\, new stock reg
+ ularly.\nSource: facebook-marketplace\nView on Chica's Map: https://www.ch
+ icasmap.com/map/?sale=fb-3610-olympus-mons-converse-everyday
+URL:https://www.chicasmap.com/map/?sale=fb-3610-olympus-mons-converse-every
+ day
+TRANSP:TRANSPARENT
+GEO:29.462446745684;-98.348350332828
+END:VEVENT
+BEGIN:VEVENT
+UID:9d60b7dd7e84f98d6c43d596929177a9b4556f33@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Everyday Yard Sale — 3125 S. Flores
+LOCATION:3125 S Flores St\, San Antonio\, TX 78204
+DESCRIPTION:Hours not published\; verify with seller.\nOpen every day 10 AM
+ –5 PM. Bikes\, clothes\, toys\, jewelry\, new and used items.\nSource: f
+ acebook-marketplace\nView on Chica's Map: https://www.chicasmap.com/map/?s
+ ale=fb-3125-s-flores-everyday
+URL:https://www.chicasmap.com/map/?sale=fb-3125-s-flores-everyday
+TRANSP:TRANSPARENT
+GEO:29.393103304537;-98.504156801046
+END:VEVENT
+BEGIN:VEVENT
+UID:29bf770d506365a5b4015a566c32c6747df83d28@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Feels Like The Most Beautiful Table Ever @ Babcock — Estates By E
+ milee
+LOCATION:10215 Pemcrest\, San Antonio\, TX 78240
+DESCRIPTION:10:00-15:00\nJan 1-2\, 10 AM-3 PM\; Jan 3\, 10 AM-2 PM. Vintage
+  items\, furnishings\, art\, kitchenware\, books\, ladies clothing\, Spurs
+  memorabilia.\nSource: estatesales.net\nView on Chica's Map: https://www.c
+ hicasmap.com/map/?sale=esn-5125305
+URL:https://www.chicasmap.com/map/?sale=esn-5125305
+TRANSP:TRANSPARENT
+GEO:29.536294593472;-98.616882563234
+END:VEVENT
+BEGIN:VEVENT
+UID:cc7f0b371f939f06379ea2a33cda2b8b35f0ee17@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Huge Alamo Springs/Fredericksburg TX  Country Estate Sale by ACE Es
+ tate Sales
+LOCATION:601 Deer Road\, Fredericksburg\, TX 78624
+DESCRIPTION:9:00-16:00\nJan 1-3\, 9 AM-4 PM. Huge Alamo Springs/Fredericksb
+ urg country estate sale by ACE Estate Sales. Gate opens 8 AM.\nSource: Est
+ ateSales.net\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sal
+ e-b9f0763ed387326b712c
+URL:https://www.chicasmap.com/map/?sale=sale-b9f0763ed387326b712c
+TRANSP:TRANSPARENT
+GEO:30.10907;-98.77743
+END:VEVENT
+BEGIN:VEVENT
+UID:aa47c0ddeb4972c2548aafa0f7c6b5790b3b2baf@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Huge Moving Sale — Rudolph Branham\, New Braunfels
+LOCATION:345 Northshore Trail\, New Braunfels\, TX 78130
+DESCRIPTION:8:00-14:00\nJan 1-2\, 8 AM-2 PM. Huge moving sale in New Braunf
+ els.\nSource: facebook\nView on Chica's Map: https://www.chicasmap.com/map
+ /?sale=fb-rudolph-branham-345-northshore-2027-01-01
+URL:https://www.chicasmap.com/map/?sale=fb-rudolph-branham-345-northshore-2
+ 027-01-01
+TRANSP:TRANSPARENT
+GEO:29.740673740786;-98.075863788573
+END:VEVENT
+BEGIN:VEVENT
+UID:9fd29b0f809d056c1e12dfed85505242e20d7056@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Huge Multi-Family Yard Sale — The Oaks of Castle Hills
+LOCATION:106 Palm Cir\, Castle Hills\, TX 78213
+DESCRIPTION:Hours not published\; verify with seller.\nSaturday Jan 2\, 9 A
+ M–4 PM. Huge multi-family yard sale in The Oaks of Castle Hills: furnitu
+ re\, jewelry\, toys\, an entire Squishmallows collection\, clothes\, Airbn
+ b items\, Christmas decorations. Everything must go.\nSource: facebook\nVi
+ ew on Chica's Map: https://www.chicasmap.com/map/?sale=fb-cordelia-guevara
+ -106-palm-cir-2027-01-02
+URL:https://www.chicasmap.com/map/?sale=fb-cordelia-guevara-106-palm-cir-20
+ 27-01-02
+TRANSP:TRANSPARENT
+GEO:29.505019503419;-98.51062864627
+END:VEVENT
+BEGIN:VEVENT
+UID:4bd1a14959c96691bdd2a0392ca63ffde0a38daf@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Moving and Downsizing Sale\; Short Timeline\, Saturday 9am to 2pm
+LOCATION:636 Padova\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nMoving Clean out Sal
+ e — Cash Only • Pickup at Home • As-Is Updated photos from our home 
+ clean out in Cibolo! The address is 636 Padova. Happy to bundle for deals.
+  Cash only\, pickup at our home\, sold as-is (no returns). Saturday\, Janu
+ ary 2\, 9:00 AM – 2:00 PM. First come\, first served. Furniture & Big-Ti
+ cket Items: Whitney Upright Piano & Bench: Solid wood console piano with m
+ atching bench (best off\nSource: Craigslist\nView on Chica's Map: https://
+ www.chicasmap.com/map/?sale=cl-sizingsaleshortqdz7dagktnzndtdrnarpoy
+URL:https://www.chicasmap.com/map/?sale=cl-sizingsaleshortqdz7dagktnzndtdrn
+ arpoy
+TRANSP:TRANSPARENT
+GEO:29.575;-98.228
+END:VEVENT
+BEGIN:VEVENT
+UID:82b6661714620d4c1562478db37270f32d098ae9@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Multi Family Sale
+LOCATION:7522 Prairie Lace\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nToys\nclothes \nelec
+ tronics and morw…\nSource: YardSaleSearch\nView on Chica's Map: https://
+ www.chicasmap.com/map/?sale=yss-7522prairielacesanantoniotx-2027-01-02
+URL:https://www.chicasmap.com/map/?sale=yss-7522prairielacesanantoniotx-202
+ 7-01-02
+TRANSP:TRANSPARENT
+GEO:29.580996;-98.638641
+END:VEVENT
+BEGIN:VEVENT
+UID:05a03792aaa146bcb16b203c5195acc9892cd187@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Yard Sale - Lots Of Items!!
+LOCATION:135 Weizmann St\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nWe will have a varie
+ ty of items\, such as:\n\nFurniture: marble coffee table set…\nSource: Y
+ ardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=ys
+ s-135weizmannstsanantoniotx-2027-01-02
+URL:https://www.chicasmap.com/map/?sale=yss-135weizmannstsanantoniotx-2027-
+ 01-02
+TRANSP:TRANSPARENT
+GEO:29.49254856;-98.50589818
+END:VEVENT
+BEGIN:VEVENT
+UID:90eb5b16a6a51d31e1840631c15861b320275ac3@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Yard Sale — Angie Gusman Salinas\, Von Ormy
+LOCATION:5311 Savannah Woods\, Von Ormy\, TX 78073
+DESCRIPTION:Hours not published\; verify with seller.\nSaturday Jan 2. Yard
+  sale in Von Ormy (hours not posted).\nSource: nextdoor\nView on Chica's M
+ ap: https://www.chicasmap.com/map/?sale=nd-angie-gusman-salinas-5311-savan
+ nah-woods-2027-01-02
+URL:https://www.chicasmap.com/map/?sale=nd-angie-gusman-salinas-5311-savann
+ ah-woods-2027-01-02
+TRANSP:TRANSPARENT
+GEO:29.188832455025;-98.608877247173
+END:VEVENT
+BEGIN:VEVENT
+UID:ce1260385d38c0457b160868986a67158a3ae88c@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Antiques & Estate Sale — Shalmarie Madaras\, New Braunfels
+LOCATION:2428 Shady Grove\, New Braunfels\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nFriday Jan 1 through
+  Sunday Jan 3 (hours not posted). Antiques big and small\, antique picture
+ s and figurines\, furniture\, antique rocker\, down-filled chair with otto
+ man\, electric wheelchair\, walker\, shower chair\, portable AC\, air puri
+ fier\, women's clothes and dress shoes\, Christmas decorations\, kitchen g
+ lasses and dishes. Parkside/Avery Park area off Hwy 46 & Pieper.\nSource: 
+ nextdoor\nView on Chica's Map: https://www.chicasmap.com/map/?sale=nd-shal
+ marie-madaras-2428-shady-grove-2027-01-01
+URL:https://www.chicasmap.com/map/?sale=nd-shalmarie-madaras-2428-shady-gro
+ ve-2027-01-01
+TRANSP:TRANSPARENT
+GEO:29.6670026;-98.0369129
+END:VEVENT
+BEGIN:VEVENT
+UID:bf0ce67f652b80ad25823cf2ab0d8a66139c6dde@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Big New Year Sale
+LOCATION:5717 FM 3175\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nWe are having a BIG 
+ NEW YEAR SALE Many things to see Friday- Saturday- Sunday Kennels - All si
+ zes Furniture Patio Furniture Metal Art Kitchen items Bikes Clothes 5X10 i
+ nclosed trailer 5th RV trailer - needs work - make offer\nSource: Craigsli
+ st\nView on Chica's Map: https://www.chicasmap.com/map/?sale=cl-bignewyear
+ salevplac2txte8zrmayh1w6fe
+URL:https://www.chicasmap.com/map/?sale=cl-bignewyearsalevplac2txte8zrmayh1
+ w6fe
+TRANSP:TRANSPARENT
+GEO:29.2366;-98.7945
+END:VEVENT
+BEGIN:VEVENT
+UID:b8c8a34fff3ee021d4d25a3d09d176db990cc510@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Estate Sale - Need to clear out!
+LOCATION:1206 Sisterdale Rd\, Sisterdale\, TX 78006
+DESCRIPTION:9:00-4:00\nJan 2–3\, 9 AM–4 PM. We have tons of collectible
+ s - whatnots\, cookie jars\, Avon bottles\, kitchenware\, old plates\, cof
+ fee mugs\, vinyl records\, furniture\, linens and so much more!! An entire
+  house and garage FULL!!\nSource: chicasmap-submit\nView on Chica's Map: h
+ ttps://www.chicasmap.com/map/?sale=estate-sale-need-to-clear-out-2027-01-0
+ 2
+URL:https://www.chicasmap.com/map/?sale=estate-sale-need-to-clear-out-2027-
+ 01-02
+TRANSP:TRANSPARENT
+GEO:29.97565;-98.72202
+END:VEVENT
+BEGIN:VEVENT
+UID:6374e1ccb9ec804342888c6cdc466996c6d7feae@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Everyday Garage Sale — 3610 Olympus Mons\, Converse
+LOCATION:3610 Olympus Mons\, Converse\, TX 78109
+DESCRIPTION:Hours not published\; verify with seller.\nOpen every day 9 AM
+ –6 PM (unless he's fishing). Everything you can think of\, new stock reg
+ ularly.\nSource: facebook-marketplace\nView on Chica's Map: https://www.ch
+ icasmap.com/map/?sale=fb-3610-olympus-mons-converse-everyday
+URL:https://www.chicasmap.com/map/?sale=fb-3610-olympus-mons-converse-every
+ day
+TRANSP:TRANSPARENT
+GEO:29.462446745684;-98.348350332828
+END:VEVENT
+BEGIN:VEVENT
+UID:823ec6a1e36411e38ac16c5a0fc5ea7ec43e2c13@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Everyday Yard Sale — 3125 S. Flores
+LOCATION:3125 S Flores St\, San Antonio\, TX 78204
+DESCRIPTION:Hours not published\; verify with seller.\nOpen every day 10 AM
+ –5 PM. Bikes\, clothes\, toys\, jewelry\, new and used items.\nSource: f
+ acebook-marketplace\nView on Chica's Map: https://www.chicasmap.com/map/?s
+ ale=fb-3125-s-flores-everyday
+URL:https://www.chicasmap.com/map/?sale=fb-3125-s-flores-everyday
+TRANSP:TRANSPARENT
+GEO:29.393103304537;-98.504156801046
+END:VEVENT
+BEGIN:VEVENT
+UID:894df852d5a9ca3a41872e879ca4b68077041a6e@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Feels Like The Most Beautiful Table Ever @ Babcock — Estates By E
+ milee
+LOCATION:10215 Pemcrest\, San Antonio\, TX 78240
+DESCRIPTION:10:00-15:00\nJan 1-2\, 10 AM-3 PM\; Jan 3\, 10 AM-2 PM. Vintage
+  items\, furnishings\, art\, kitchenware\, books\, ladies clothing\, Spurs
+  memorabilia.\nSource: estatesales.net\nView on Chica's Map: https://www.c
+ hicasmap.com/map/?sale=esn-5125305
+URL:https://www.chicasmap.com/map/?sale=esn-5125305
+TRANSP:TRANSPARENT
+GEO:29.536294593472;-98.616882563234
+END:VEVENT
+BEGIN:VEVENT
+UID:649a22f85f49565429850a2bc738f0ee3f3b4c5b@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Huge Alamo Springs/Fredericksburg TX  Country Estate Sale by ACE Es
+ tate Sales
+LOCATION:601 Deer Road\, Fredericksburg\, TX 78624
+DESCRIPTION:9:00-16:00\nJan 1-3\, 9 AM-4 PM. Huge Alamo Springs/Fredericksb
+ urg country estate sale by ACE Estate Sales. Gate opens 8 AM.\nSource: Est
+ ateSales.net\nView on Chica's Map: https://www.chicasmap.com/map/?sale=sal
+ e-b9f0763ed387326b712c
+URL:https://www.chicasmap.com/map/?sale=sale-b9f0763ed387326b712c
+TRANSP:TRANSPARENT
+GEO:30.10907;-98.77743
+END:VEVENT
+BEGIN:VEVENT
+UID:0ddc16162107c7f44c6afa4b180c9acf6d78bdf9@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Yard Sale - Lots Of Items!!
+LOCATION:135 Weizmann St\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nWe will have a varie
+ ty of items\, such as:\n\nFurniture: marble coffee table set…\nSource: Y
+ ardSaleSearch\nView on Chica's Map: https://www.chicasmap.com/map/?sale=ys
+ s-135weizmannstsanantoniotx-2027-01-02
+URL:https://www.chicasmap.com/map/?sale=yss-135weizmannstsanantoniotx-2027-
+ 01-02
+TRANSP:TRANSPARENT
+GEO:29.49254856;-98.50589818
+END:VEVENT
+BEGIN:VEVENT
+UID:3c76c2d5d97ede636f8e446ba9fb893626dc16be@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:The Barn Estate Sale — Marion
+LOCATION:1115 Valeria Dr\, Marion\, TX 78124
+DESCRIPTION:Hours not published\; verify with seller.\nJan 7–10\, 10 AM
+ –4 PM daily.\nSource: estatesales.net\nView on Chica's Map: https://www.
+ chicasmap.com/map/?sale=es-the-barn-marion-2027-01-07
+URL:https://www.chicasmap.com/map/?sale=es-the-barn-marion-2027-01-07
+TRANSP:TRANSPARENT
+GEO:29.578886206265;-98.19622361768
+END:VEVENT
+BEGIN:VEVENT
+UID:fcd71a81804dae837b1c40c62f1116815fac2799@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART:20270107T160000Z
+DTEND:20270107T220000Z
+SUMMARY:Wilson County PACKED FULL COUNTRY ESTATE SALE NEAR FLORESVILLE
+LOCATION:4812 CR 117\, Wilson County\, TX
+DESCRIPTION:10am-4pm\nPACKED FULL COUNTRY ESTATE SALE NEAR FLORESVILLE\, 48
+ 12 CR 117\, Floresville\, Thurs.-Fri.\, Jan 7-8\, from 10-4\, Sat.\, Jan. 
+ 9\, from Read more...\nSource: Wilson County News\nView on Chica's Map: ht
+ tps://www.chicasmap.com/map/?sale=wcn-398557
+URL:https://www.chicasmap.com/map/?sale=wcn-398557
+TRANSP:TRANSPARENT
+GEO:29.1442323;-98.244695
+END:VEVENT
+BEGIN:VEVENT
+UID:2ad0d13746cb35c866d9e7cbb72f09a07aa4a0bf@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Balcony Heights Estate Sale — Bargains & Treasure
+LOCATION:2015 W Wildwood Dr\, San Antonio\, TX 78201
+DESCRIPTION:Hours not published\; verify with seller.\nJan 8–9\, 9 AM–6
+  PM\; Jan 10\, 9 AM–4:30 PM. Like-new furniture\, decor\, linen\, curtai
+ ns\, patio items and appliances (former Airbnb).\nSource: estatesales.net\
+ nView on Chica's Map: https://www.chicasmap.com/map/?sale=esn-5199117
+URL:https://www.chicasmap.com/map/?sale=esn-5199117
+TRANSP:TRANSPARENT
+GEO:29.479370992409;-98.527678128707
+END:VEVENT
+BEGIN:VEVENT
+UID:8172f6e3b57cc467d05f149218890734914b84b0@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:The Barn Estate Sale — Marion
+LOCATION:1115 Valeria Dr\, Marion\, TX 78124
+DESCRIPTION:Hours not published\; verify with seller.\nJan 7–10\, 10 AM
+ –4 PM daily.\nSource: estatesales.net\nView on Chica's Map: https://www.
+ chicasmap.com/map/?sale=es-the-barn-marion-2027-01-07
+URL:https://www.chicasmap.com/map/?sale=es-the-barn-marion-2027-01-07
+TRANSP:TRANSPARENT
+GEO:29.578886206265;-98.19622361768
+END:VEVENT
+BEGIN:VEVENT
+UID:c65b85e18afaf6608c343e6fad56164961eb506f@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART:20270108T160000Z
+DTEND:20270108T220000Z
+SUMMARY:Wilson County PACKED FULL COUNTRY ESTATE SALE NEAR FLORESVILLE
+LOCATION:4812 CR 117\, Wilson County\, TX
+DESCRIPTION:10am-4pm\nPACKED FULL COUNTRY ESTATE SALE NEAR FLORESVILLE\, 48
+ 12 CR 117\, Floresville\, Thurs.-Fri.\, Jan 7-8\, from 10-4\, Sat.\, Jan. 
+ 9\, from Read more...\nSource: Wilson County News\nView on Chica's Map: ht
+ tps://www.chicasmap.com/map/?sale=wcn-398557
+URL:https://www.chicasmap.com/map/?sale=wcn-398557
+TRANSP:TRANSPARENT
+GEO:29.1442323;-98.244695
+END:VEVENT
+BEGIN:VEVENT
+UID:3c0f4df600b483923fdd860d664a10cd670ebea2@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Balcony Heights Estate Sale — Bargains & Treasure
+LOCATION:2015 W Wildwood Dr\, San Antonio\, TX 78201
+DESCRIPTION:Hours not published\; verify with seller.\nJan 8–9\, 9 AM–6
+  PM\; Jan 10\, 9 AM–4:30 PM. Like-new furniture\, decor\, linen\, curtai
+ ns\, patio items and appliances (former Airbnb).\nSource: estatesales.net\
+ nView on Chica's Map: https://www.chicasmap.com/map/?sale=esn-5199117
+URL:https://www.chicasmap.com/map/?sale=esn-5199117
+TRANSP:TRANSPARENT
+GEO:29.479370992409;-98.527678128707
+END:VEVENT
+BEGIN:VEVENT
+UID:cb43b608d904e4b8b5ab234624c64ba1c1d163e8@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Garage Sale — 7319 Sawgrass (near Firestone)
+LOCATION:7319 Sawgrass\, San Antonio\, TX 78244
+DESCRIPTION:Hours not published\; verify with seller.\nSaturday Jan 9\, 9 A
+ M. Clothes\, dishes\, miscellaneous items\, outside chairs.\nSource: craig
+ slist\nView on Chica's Map: https://www.chicasmap.com/map/?sale=cl-7319-sa
+ wgrass-2027-01-09
+URL:https://www.chicasmap.com/map/?sale=cl-7319-sawgrass-2027-01-09
+TRANSP:TRANSPARENT
+GEO:29.483680318533;-98.340204805686
+END:VEVENT
+BEGIN:VEVENT
+UID:362ed3c11c1a1a920037666b9a5b8b9502c5afba@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:The Barn Estate Sale — Marion
+LOCATION:1115 Valeria Dr\, Marion\, TX 78124
+DESCRIPTION:Hours not published\; verify with seller.\nJan 7–10\, 10 AM
+ –4 PM daily.\nSource: estatesales.net\nView on Chica's Map: https://www.
+ chicasmap.com/map/?sale=es-the-barn-marion-2027-01-07
+URL:https://www.chicasmap.com/map/?sale=es-the-barn-marion-2027-01-07
+TRANSP:TRANSPARENT
+GEO:29.578886206265;-98.19622361768
+END:VEVENT
+BEGIN:VEVENT
+UID:ffdb0f852162c9985c268de6a9fcebeb8619750c@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T220000Z
+SUMMARY:Wilson County PACKED FULL COUNTRY ESTATE SALE NEAR FLORESVILLE
+LOCATION:4812 CR 117\, Wilson County\, TX
+DESCRIPTION:10am-4pm\nPACKED FULL COUNTRY ESTATE SALE NEAR FLORESVILLE\, 48
+ 12 CR 117\, Floresville\, Thurs.-Fri.\, Jan 7-8\, from 10-4\, Sat.\, Jan. 
+ 9\, from Read more...\nSource: Wilson County News\nView on Chica's Map: ht
+ tps://www.chicasmap.com/map/?sale=wcn-398557
+URL:https://www.chicasmap.com/map/?sale=wcn-398557
+TRANSP:TRANSPARENT
+GEO:29.1442323;-98.244695
+END:VEVENT
+BEGIN:VEVENT
+UID:4a34795e5eae4c0a780482d646e56f52f3436bac@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Balcony Heights Estate Sale — Bargains & Treasure
+LOCATION:2015 W Wildwood Dr\, San Antonio\, TX 78201
+DESCRIPTION:Hours not published\; verify with seller.\nJan 8–9\, 9 AM–6
+  PM\; Jan 10\, 9 AM–4:30 PM. Like-new furniture\, decor\, linen\, curtai
+ ns\, patio items and appliances (former Airbnb).\nSource: estatesales.net\
+ nView on Chica's Map: https://www.chicasmap.com/map/?sale=esn-5199117
+URL:https://www.chicasmap.com/map/?sale=esn-5199117
+TRANSP:TRANSPARENT
+GEO:29.479370992409;-98.527678128707
+END:VEVENT
+BEGIN:VEVENT
+UID:fec5a8f851283da0fde83c4aca6536822a49ff48@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:NEW BRAUNFELS ESTATE SALE – FINAL CLEARANCE – EVERYTHING MUST G
+ O!
+LOCATION:Chinaberry\, San Antonio\, TX
+DESCRIPTION:Hours not published\; verify with seller.\nWe’re back for ano
+ ther round in New Braunfels\, and this time we’re looking to clear every
+ thing out! Prices have been reduced on the remaining merchandise. This is 
+ a great opportunity to find bargains and pick up some great items at clear
+ ance prices. If you missed the first sale\, now is your chance to come out
+  and see what’s still available. We’re ready to make deals and move ev
+ erything! DATE: Sund\nSource: Craigslist\nView on Chica's Map: https://www
+ .chicasmap.com/map/?sale=cl-nfelsestatesalenffobj2hwemvwyv7qzjkvp
+URL:https://www.chicasmap.com/map/?sale=cl-nfelsestatesalenffobj2hwemvwyv7q
+ zjkvp
+TRANSP:TRANSPARENT
+GEO:29.6807;-98.0931
+END:VEVENT
+BEGIN:VEVENT
+UID:654bbe3aa1c327e462552e39c77591b2187d85ff@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:The Barn Estate Sale — Marion
+LOCATION:1115 Valeria Dr\, Marion\, TX 78124
+DESCRIPTION:Hours not published\; verify with seller.\nJan 7–10\, 10 AM
+ –4 PM daily.\nSource: estatesales.net\nView on Chica's Map: https://www.
+ chicasmap.com/map/?sale=es-the-barn-marion-2027-01-07
+URL:https://www.chicasmap.com/map/?sale=es-the-barn-marion-2027-01-07
+TRANSP:TRANSPARENT
+GEO:29.578886206265;-98.19622361768
+END:VEVENT
+BEGIN:VEVENT
+UID:6b030f9659bfbd1ced100e764fb895a794c3bb36@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Azul Yard Sale 🛍️
+LOCATION:6674 Prue Rd\, San Antonio\, TX 78240
+DESCRIPTION:Hours not published\; verify with seller.\nSource: AllEvents\nV
+ iew on Chica's Map: https://www.chicasmap.com/map/?sale=ae-200031358040631
+URL:https://www.chicasmap.com/map/?sale=ae-200031358040631
+TRANSP:TRANSPARENT
+GEO:29.544279;-98.61866
+END:VEVENT
+BEGIN:VEVENT
+UID:ff2191f052cacc36436a5df8327b09097280352e@chicasmap.com
+DTSTAMP:20270101T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:January Community Yard Sale
+LOCATION:702 Donaldson Ave\, San Antonio\, TX 78201
+DESCRIPTION:Hours not published\; verify with seller.\nSource: AllEvents\nV
+ iew on Chica's Map: https://www.chicasmap.com/map/?sale=ae-200031395562321
+URL:https://www.chicasmap.com/map/?sale=ae-200031395562321
+TRANSP:TRANSPARENT
+GEO:29.463381;-98.536972
+END:VEVENT
+END:VCALENDAR

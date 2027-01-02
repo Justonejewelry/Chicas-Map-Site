@@ -1,0 +1,71 @@
+{
+  "city": "san-antonio",
+  "note": "Homepage region grouping for the neighborhood/town index. Edit this file (not core code) to regroup areas. Area slugs must match pages built by scripts/build_seo_pages.mjs. Weekend counts are never stored here; the homepage computes them in the browser from data/sales-clean.json.",
+  "basePath": "/garage-sales/",
+  "regions": [
+    {
+      "id": "north",
+      "name": { "en": "North & Central", "es": "Norte y Centro Norte" },
+      "areas": [
+        { "slug": "stone-oak", "name": { "en": "Stone Oak", "es": "Stone Oak" } },
+        { "slug": "north-central", "name": { "en": "North Central & Shavano Park", "es": "Centro Norte y Shavano Park" } },
+        { "slug": "alamo-heights-midtown", "name": { "en": "Alamo Heights & Midtown", "es": "Alamo Heights y Midtown" } },
+        { "slug": "medical-center", "name": { "en": "Medical Center", "es": "Centro Médico" } }
+      ],
+      "towns": [
+        { "slug": "leon-valley", "name": { "en": "Leon Valley", "es": "Leon Valley" } }
+      ]
+    },
+    {
+      "id": "west",
+      "name": { "en": "West & Alamo Ranch", "es": "Oeste y Alamo Ranch" },
+      "areas": [
+        { "slug": "alamo-ranch-westover-hills", "name": { "en": "Alamo Ranch & Westover Hills", "es": "Alamo Ranch y Westover Hills" } },
+        { "slug": "helotes", "name": { "en": "Helotes", "es": "Helotes" } },
+        { "slug": "west-side", "name": { "en": "West Side", "es": "Lado Oeste" } },
+        { "slug": "southwest-lackland", "name": { "en": "Southwest San Antonio & Lackland", "es": "Suroeste de San Antonio y Lackland" } }
+      ],
+      "towns": [
+        { "slug": "alamo-ranch", "name": { "en": "Alamo Ranch", "es": "Alamo Ranch" } },
+        { "slug": "castroville-medina-valley", "name": { "en": "Castroville", "es": "Castroville" } }
+      ]
+    },
+    {
+      "id": "south-east",
+      "name": { "en": "Downtown, South & East", "es": "Centro, Sur y Este" },
+      "areas": [
+        { "slug": "downtown-southtown", "name": { "en": "Downtown & Southtown", "es": "Centro y Southtown" } },
+        { "slug": "south-side", "name": { "en": "South Side", "es": "Lado Sur" } },
+        { "slug": "east-side", "name": { "en": "East Side", "es": "Lado Este" } }
+      ],
+      "towns": []
+    },
+    {
+      "id": "northeast",
+      "name": { "en": "Northeast & I-35 suburbs", "es": "Noreste y pueblos de la I-35" },
+      "areas": [
+        { "slug": "northeast-live-oak-converse", "name": { "en": "Live Oak, Converse & Universal City", "es": "Live Oak, Converse y Universal City" } },
+        { "slug": "schertz-new-braunfels", "name": { "en": "Schertz, Cibolo & New Braunfels", "es": "Schertz, Cibolo y New Braunfels" } }
+      ],
+      "towns": [
+        { "slug": "live-oak", "name": { "en": "Live Oak", "es": "Live Oak" } },
+        { "slug": "converse", "name": { "en": "Converse", "es": "Converse" } },
+        { "slug": "universal-city", "name": { "en": "Universal City", "es": "Universal City" } },
+        { "slug": "schertz", "name": { "en": "Schertz", "es": "Schertz" } },
+        { "slug": "cibolo", "name": { "en": "Cibolo", "es": "Cibolo" } },
+        { "slug": "garden-ridge", "name": { "en": "Garden Ridge", "es": "Garden Ridge" } },
+        { "slug": "new-braunfels", "name": { "en": "New Braunfels", "es": "New Braunfels" } }
+      ]
+    },
+    {
+      "id": "hill-country",
+      "name": { "en": "Hill Country", "es": "Hill Country" },
+      "areas": [
+        { "slug": "boerne-hill-country", "name": { "en": "Boerne & the Hill Country", "es": "Boerne y el Hill Country" } }
+      ],
+      "towns": [
+        { "slug": "boerne", "name": { "en": "Boerne", "es": "Boerne" } }
+      ]
+    }
+  ]
+}

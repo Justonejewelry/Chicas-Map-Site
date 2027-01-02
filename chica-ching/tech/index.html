@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta data-chica-seo="1" name="robots" content="index,follow,max-image-preview:large"/><link rel="canonical" href="https://www.chicasmap.com/chica-ching/tech/"/><meta property="og:type" content="website"/><meta property="og:site_name" content="Chicas Map"/><meta property="og:locale" content="en_US"/><meta property="og:title" content="Chica Ching technical page · In Development · Chicas Map"/><meta property="og:description" content="Technical rundown for Chica Ching: local-first PWA architecture, evidence and fee-guard model, accessibility targets, test status, and known limitations."/><meta property="og:url" content="https://www.chicasmap.com/chica-ching/tech/"/><meta property="og:image" content="https://www.chicasmap.com/og.jpg"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Chica Ching technical page · In Development · Chicas Map"/><meta name="twitter:description" content="Technical rundown for Chica Ching: local-first PWA architecture, evidence and fee-guard model, accessibility targets, test status, and known limitations."/><meta name="twitter:image" content="https://www.chicasmap.com/og.jpg"/><meta name="description" content="Technical rundown for Chica Ching: local-first PWA architecture, evidence and fee-guard model, accessibility targets, test status, and known limitations."/><title>Chica Ching technical page · In Development · Chicas Map</title><link rel="author" href="/humans.txt"/><link rel="icon" href="/favicon.ico" sizes="any"/><link rel="apple-touch-icon" href="/apple-touch-icon.png"/><link rel="alternate" hreflang="en" href="https://www.chicasmap.com/chica-ching/tech/"/><link rel="alternate" hreflang="es" href="https://www.chicasmap.com/es/chica-ching/tech/"/><link rel="alternate" hreflang="x-default" href="https://www.chicasmap.com/chica-ching/tech/"/>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; background: #121212; color: #f3eee4; }
+    main { max-width: 720px; margin: 0 auto; padding: 28px 18px 88px; }
+    h1 { font-family: Syne, Inter, sans-serif; font-size: 2.2rem; line-height: 1.15; margin: 8px 0 12px; }
+    h2 { font-family: Syne, Inter, sans-serif; font-size: 1.35rem; margin: 34px 0 10px; }
+    h3 { font-size: 1.05rem; margin: 20px 0 6px; }
+    p, li { line-height: 1.55; }
+    .kicker { letter-spacing: .14em; text-transform: uppercase; font-size: 12px; font-weight: 800; color: #ed65dc; }
+    a { color: #f3c6ec; }
+    a:focus-visible { outline: 3px solid #ed65dc; outline-offset: 4px; }
+    .cta { display: inline-flex; align-items: center; min-height: 48px; margin-top: 14px; padding: 0 18px; border-radius: 999px; background: #c513af; color: #fff; text-decoration: none; font-weight: 800; }
+    .card { border: 1px solid rgba(255,255,255,.14); border-radius: 14px; padding: 16px 18px; margin-top: 18px; background: rgba(255,255,255,.03); }
+    .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+    figure { margin: 0; }
+    figure img { width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(255,255,255,.14); display: block; }
+    figcaption { font-size: .88rem; color: #cfc8b8; margin-top: 8px; line-height: 1.45; }
+    .wide { grid-column: 1 / -1; }
+    .timeline { list-style: none; padding: 0; margin: 14px 0 0; }
+    .timeline li { border-left: 3px solid #c513af; padding: 2px 0 14px 16px; position: relative; }
+    .timeline .when { display: block; font-weight: 800; color: #ed65dc; font-size: .9rem; letter-spacing: .04em; text-transform: uppercase; }
+    .team { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+    .team .card { margin-top: 0; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; background: rgba(255,255,255,.08); padding: 1px 5px; border-radius: 5px; }
+    .bars { margin-top: 12px; }
+    @media (max-width: 560px) { .shots, .team { grid-template-columns: 1fr; } }
+  </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.chicasmap.com/#website","name":"Chicas Map","url":"https://www.chicasmap.com/","inLanguage":["en","es"],"description":"Technical rundown for Chica Ching: local-first PWA architecture, evidence and fee-guard model, accessibility targets, test status, and known limitations.","publisher":{"@id":"https://www.chicasmap.com/#org"}},{"@type":"Organization","@id":"https://www.chicasmap.com/#org","name":"Chicas Map","url":"https://www.chicasmap.com/","logo":"https://www.chicasmap.com/images/chica-logo.png"}]}</script><link rel="stylesheet" href="/css/site-menu.css?v=3"/></head>
+<body><div class="chica-site-menu"><div class="site-nav-wrap" data-site-menu="1"><details id="home-menu" data-site-menu="1"><summary class="brand" aria-label="Chicas Map menu"><picture><source srcset="/images/chica-logo-72.webp" type="image/webp"/><img src="/images/chica-logo-72.png" width="36" height="36" alt="" aria-hidden="true"/></picture><span>Chicas Map</span></summary><nav class="menu-panel" aria-label="More from Chica"><a href="/" data-home-i18n="navHome">Home</a><details class="menu-group"><summary data-home-i18n="navFind">Find sales</summary><a href="/map/" data-home-i18n="mapShort">Map</a><a href="/map/" data-home-i18n="navPet">Pet events</a><a href="/vendors/" data-home-i18n="navVendors">Vendors ⛺</a><a href="/list/" data-home-i18n="list">Sale list</a><a href="/calendar/" data-home-i18n="calendar">Sales calendar</a><a href="/#chica-hoods" data-home-i18n="hoods">Sales by neighborhood</a></details><details class="menu-group"><summary data-home-i18n="navList">List a sale</summary><a href="/submit/" data-home-i18n="add">Add my sale</a><a href="/claim/" data-home-i18n="boost">Boost My Sale</a><a href="/vendors/submit/" data-home-i18n="navBooth">List Your Booth — Free</a></details><details class="menu-group"><summary data-home-i18n="navCommunity">Community</summary><a href="/bulletin/" data-home-i18n="navBoard">Community board</a><a href="/resources/" data-home-i18n="navGuides">Guides</a><a href="/deals/" data-home-i18n="deals">Deal Finder 💸</a><a href="/food/">Find Food</a><a href="/stats/" data-home-i18n="stats">Map stats</a></details><details class="menu-group"><summary data-home-i18n="navAbout">About</summary><a href="/backstory/" data-home-i18n="story">Our story</a><a href="/principle/" data-home-i18n="principle">Pack principle</a><a href="/press/" data-home-i18n="press">Press kit</a><a href="/business/" data-home-i18n="business">For businesses</a><a href="/bulletin/" data-home-i18n="contact">Contact</a><a href="/legal/" data-home-i18n="legal">Legal</a><p class="menu-subhead" data-home-i18n="navInDev">In Development</p><a href="/atlas/">Alamo Atlas</a><a href="/chica-ching/">Chica Ching</a></details></nav></details><nav class="primary-nav" aria-label="Main"><a href="/map/" data-home-i18n="navFindSales">Find Sales</a><a href="/this-weekend/" data-home-i18n="navWeekend">This Weekend</a><a href="/map/?near=1" data-home-i18n="navNear">Near Me</a><a class="primary-cta" href="/submit/" data-home-i18n="navListSale">List a Sale</a></nav></div></div><noscript><main id="chica-crawl"><p class="chica-crawl-title">Chica Ching technical page · In Development · Chicas Map</p><p>Technical rundown for Chica Ching: local-first PWA architecture, evidence and fee-guard model, accessibility targets, test status, and known limitations.</p></main></noscript>
+  <main id="main">
+    <p class="kicker">In Development · Technical</p>
+    <h1>Chica Ching, for the geeks</h1>
+    <p>The technical rundown behind the <a href="/chica-ching/">Chica Ching beta</a>: how it is built, how it decides what counts as free, what is tested, and what is honestly not tested yet.</p>
+    <h2>Architecture</h2>
+    <ul>
+    <li>Static, local-first web app. No account, no server-side profile: your records live on your device.</li>
+    <li>Installable PWA with a service worker; an automated upgrade test proves records survive a version bump and an offline reopen.</li>
+    <li>State in <code>localStorage</code> under the <code>fve-v1</code> key, with backup export and import so your ledger is portable.</li>
+    <li>Two experiences over one core: Standard, and ClearView large-text/high-contrast with read-aloud and guided walkthrough.</li>
+    <li>Discovery feed is generated from public sources and shipped as data; the app never submits forms, buys, or signs up on your behalf. An entry counts only when you confirm it.</li>
+    </ul>
+    <h2>Evidence and the fee guard</h2>
+    <p>Every discovery record carries evidence: where it came from, what the source says about cost and dates, and what is still unknown. The December 30, 2026 audit corrected the baseline to 621 source records — 389 official listings, 119 reference directories, 102 third-party, 11 previously located — with 492 records at unknown cost. None were verified opportunities, and the app says so.</p>
+    <p>The fee guard blocks guided review for any record with a positive recorded fee — numeric, string, or formatted, across the cost fields — and fails closed on malformed or ambiguous values. Unknown or zero cost stays researchable, never auto-approved.</p>
+    <p>The import gate (December 31, 2026) holds expired, known-fee, and directory records back from auto-import, keeps unknown-cost records labeled unknown, and imports nothing from a stale scan. Records you already saved are kept and labeled to check before acting.</p>
+    <h2>Accessibility: targets and honest status</h2>
+    <p>Targets: 320/390/1440 px layouts, keyboard-only use, VoiceOver and TalkBack, 400% zoom, microphone-denial handling, and 4 of 5 low-vision pilot users completing core tasks unaided.</p>
+    <p>Not tested yet: keyboard-only walkthrough, VoiceOver, TalkBack, 400% zoom, physical phone and installed-PWA behavior, and the low-vision pilot. Automated browser checks pass; manual assistive-technology testing is still owed, and ClearView is not claimed as fully QA-complete.</p>
+    <h2>Testing and review</h2>
+    <ul>
+    <li>CI runs unit tests, browser smoke tests, and the service-worker offline upgrade test on every change.</li>
+    <li>Every proposed change gets an independent ACCEPT or BLOCK review tied to the exact commit, separating what was actually tested from what was not.</li>
+    <li>An Android 1.1-qa debug build has passed; physical-device and assistive-technology testing on Android is still outstanding.</li>
+    </ul>
+    <h2>Known limitations and open work</h2>
+    <ul>
+    <li>Most records still have unknown cost or eligibility; verification is the bottleneck, by design.</li>
+    <li>Two draft changes are held: distinguishing cached discovery data from fresh network results, and rejecting malformed contest-card links without aborting a scan. Both need a refresh onto current main and re-review; one also has a failing offline-reopen check under diagnosis.</li>
+    <li>A copy and announcement audit was delivered December 31, 2026 and accepted as a bounded follow-up; implementation is pending.</li>
+    <li>The repository and URL still carry the old Winner-bot name on purpose, so bookmarks and installed PWAs keep working; renaming them is the owner’s call.</li>
+    </ul>
+    <h2>Links</h2>
+    <ul>
+    <li><a href="https://justonejewelry.github.io/Winner-bot/">Chica Ching beta (live app)</a></li>
+    <li><a href="https://github.com/Justonejewelry/Winner-bot">Winner-bot repository on GitHub</a> — the public source.</li>
+    <li><a href="/chica-ching/">Back to the Chica Ching page</a></li>
+    </ul>
+    <p><a href="/">Home</a> · <a href="/map/">Map</a></p>
+  </main>
+  
+<script src="/js/chica-socials.js?v=2" defer></script><script>(function(){window.goatcounter=window.goatcounter||{};window.goatcounter.path=function(p){var path=(p||location.pathname||"/").replace(/^\/Chicas-Map(?=\/|$)/, "")||"/";if(path.indexOf("/admin")===0||path.indexOf("/__grok")===0||path.indexOf("/google")===0)return;return path;};})();</script><script data-goatcounter="https://chicasmapcom.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script src="/js/a11y.js?v=1" defer></script><script src="/js/chica-menu.js?v=19" defer></script><script src="/js/chica-tracking.js?v=1" defer></script></body>
+</html>

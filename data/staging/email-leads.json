@@ -1,0 +1,34 @@
+{
+  "target_date": "2026-12-13",
+  "source": "Email:EstateSales.org + GarageSaleFinder",
+  "net_new_staged": 0,
+  "incomplete_held": 0,
+  "rejected": 6,
+  "leads": [
+    {
+      "title": "San Antonio Home for the Holidays Estate Sale- Christmas, Clothes, Collectibles & More!",
+      "street_address": "12914 Cedar Fly, San Antonio, TX 78253",
+      "dates": ["2026-12-11", "2026-12-12", "2026-12-13"],
+      "hours": "Sale ends Sun. Dec 13, 2026 at 3:00 PM CST",
+      "source": "Email:EstateSales.org",
+      "notes": "Odell Estate Sales. Confirmed in today's ESO. Already staged from 12-12. Greater SA. Lat/lon pending.",
+      "lat": null,
+      "lon": null,
+      "accuracy": "confirmed_address",
+      "confidence": 0.75
+    },
+    {
+      "title": "HUGE MULTI-FAMILY GARAGE SALE!",
+      "street_address": "211 Herweck Dr, San Antonio, TX 78213",
+      "dates": ["2026-12-12", "2026-12-13"],
+      "hours": "Today only (Dec 13). Green Christmas extravaganza.",
+      "source": "Email:GarageSaleFinder",
+      "notes": "From GSF daily. Previously noted in feed. Greater SA 78213.",
+      "lat": null,
+      "lon": null,
+      "accuracy": "confirmed_address",
+      "confidence": 0.75
+    }
+  ],
+  "notes": "Weekend master 2026-12-13. Emails scanned: 4 (2 GSF, 2 ESO). No Formspree. Rejected: online CTBids auctions (Hard Rock, Friends Family, Lifetime of Love), New Braunfels, La Vernia, Baytown. 0 new beyond prior staging. City file left to in-progress master populate (run 49102625506) to prevent race."
+}

@@ -1,0 +1,132 @@
+{
+  "as_of": "2027-01-01",
+  "raw_records": 35,
+  "eligible_before_dedupe": 26,
+  "canonical_sales": 22,
+  "today_sales": 8,
+  "duplicates_merged": 4,
+  "excluded_by_reason": {
+    "auction_not_in_person_sale": 4,
+    "too_far_ahead": 2,
+    "outside_metro_city": 1,
+    "invalid_date_range": 1,
+    "implausible_sale_window": 1
+  },
+  "excluded": [
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2474294",
+      "title": "Cross Mtn Ranch Estate Auction",
+      "address": "S PASS RD , San Antonio, TX 78255",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78255/cross-mtn-ranch-estate-auction-2474294"
+    },
+    {
+      "reason": "too_far_ahead",
+      "input_file": "san-antonio.json",
+      "id": "ae-100001993008949418",
+      "title": "SPRING Community Wide Rummage Sale",
+      "address": "Fairlawn Drive, San Antonio, TX",
+      "url": "https://allevents.in/san-antonio/spring-community-wide-rummage-sale/100001993008949418"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "29.42410,-98.49360|New Year's Day Auction",
+      "title": "New Year's Day Auction",
+      "address": "San Antonio, TX",
+      "url": "https://www.estatesales.net/TX/San Antonio/78216/5195496"
+    },
+    {
+      "reason": "outside_metro_city",
+      "input_file": "san-antonio.json",
+      "id": "eb-2006527948107",
+      "title": "Le Garage Sale in Austin Texas",
+      "address": "900 Barton Springs Road, Austin, TX 78704",
+      "url": "https://www.eventbrite.com/e/le-garage-sale-in-austin-texas-tickets-2006527948107"
+    },
+    {
+      "reason": "invalid_date_range",
+      "input_file": "san-antonio.json",
+      "id": "29.47000,-98.78000|Estate Clearance - Everything Must Go - Alamo Pkwy",
+      "title": "Estate Clearance - Everything Must Go - Alamo Pkwy",
+      "address": "San Antonio, TX 78253",
+      "url": "https://garagesalefinder.com/s/N9QC9/san-antonio-tx-78253"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio.json",
+      "id": "eso-2479568",
+      "title": "Estate Clearance - Everything Must Go - Alamo Pkwy",
+      "address": "hidden, San Antonio, TX 78253",
+      "url": "https://estatesales.org/estate-sales/tx/san-antonio/78253/estate-clearance-everything-must-go-2479568"
+    },
+    {
+      "reason": "implausible_sale_window",
+      "input_file": "san-antonio.json",
+      "id": "cl-saleoff1863new1ewwbdtp1wednhsdezehj9",
+      "title": "Estate Sale off 1863 New Braunfels – January 7–9",
+      "address": "Cedar Grove, San Antonio, TX",
+      "url": "https://www.craigslist.org/view/d/new-braunfels-estate-sale-off-1863-new/1EwwbDtp1wednHsdEZEHJ9"
+    },
+    {
+      "reason": "too_far_ahead",
+      "input_file": "san-antonio.json",
+      "id": "abes-636",
+      "title": "#636: Rust, Dust & Musts for the Holidays",
+      "address": "#636: Rust, Dust & Musts for the Holidays (address posts 9 a.m. CT the day before), San Antonio, TX 78230",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78230/5138055"
+    },
+    {
+      "reason": "auction_not_in_person_sale",
+      "input_file": "san-antonio-user.json",
+      "id": "es-blanco-newyear-2027-01-01",
+      "title": "New Year's Day Auction — Blanco Road",
+      "address": "7233 Blanco Rd, San Antonio, TX 78216",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78216/5195496"
+    }
+  ],
+  "merged": [
+    {
+      "kept": "yss-135weizmannstsanantoniotx-2027-01-02",
+      "address": "135 Weizmann St, San Antonio, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9QY9/135-weizmann-st-san-antonio-tx-78212",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486737"
+      ],
+      "titles": [
+        "Yard Sale - Lots Of Items!!",
+        "Yard Sale - Lots of Items!!"
+      ]
+    },
+    {
+      "kept": "yss-7522prairielacesanantoniotx-2027-01-02",
+      "address": "7522 Prairie Lace, San Antonio, TX",
+      "merged_records": 2,
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9QaL/7522-prairie-lace-san-antonio-tx-78249",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487269"
+      ],
+      "titles": [
+        "Multi Family Sale",
+        "Multi Family Sale"
+      ]
+    },
+    {
+      "kept": "gsf-9538-lookover-bay-converse-2027-01-01",
+      "address": "9538 Lookover Bay, Converse, TX 78109",
+      "merged_records": 3,
+      "source_urls": [
+        "https://garagesalefinder.com/",
+        "https://garagesalefinder.com/s/N9Qnc/9538-lookover-bay-converse-tx-78109",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487095"
+      ],
+      "titles": [
+        "Estate Sale — 9538 Lookover Bay, Converse",
+        "Estate Sale Fri-Sat Jan 1-2 - 9538 Lookover Bay, Converse",
+        "Estate Sale Fri-Sat Jan 1-2 - 9538 Lookover Bay, Converse"
+      ]
+    }
+  ]
+}

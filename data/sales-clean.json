@@ -1,0 +1,930 @@
+{
+  "version": 47,
+  "city": "san-antonio",
+  "generated": "2027-01-01",
+  "timezone": "America/Chicago",
+  "status": "live",
+  "policy": "Explicit sale dates only; uncertain dates excluded. Sales starting more than 60 days out are held back. 60-mile SA metro. Raw overlays preserved.",
+  "total_locations": 22,
+  "today_count": 8,
+  "public": [
+    {
+      "address": "3125 S Flores St, San Antonio, TX 78204",
+      "dates": "2026-12-30 – 2027-01-03",
+      "date_from": "2026-12-30",
+      "date_to": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_start": "2026-12-30",
+      "date_end": "2027-01-03",
+      "date_bucket": "live",
+      "title": "Everyday Yard Sale — 3125 S. Flores",
+      "details": "Open every day 10 AM–5 PM. Bikes, clothes, toys, jewelry, new and used items.",
+      "source": "facebook-marketplace",
+      "url": "https://www.facebook.com/marketplace/item/3189569081248930",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.393103304537,
+      "lon": -98.504156801046,
+      "geocode": "census",
+      "external_id": "fb-3125-s-flores-everyday",
+      "categories": [
+        "yard-sale"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "push-everything-live-2026-12-30",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/3189569081248930"
+      ],
+      "sources": [
+        "facebook-marketplace"
+      ],
+      "aliases": [
+        "fb-3125-s-flores-everyday"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "3610 Olympus Mons, Converse, TX 78109",
+      "dates": "2026-12-30 – 2027-01-03",
+      "date_from": "2026-12-30",
+      "date_to": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_start": "2026-12-30",
+      "date_end": "2027-01-03",
+      "date_bucket": "live",
+      "title": "Everyday Garage Sale — 3610 Olympus Mons, Converse",
+      "details": "Open every day 9 AM–6 PM (unless he's fishing). Everything you can think of, new stock regularly.",
+      "source": "facebook-marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1118323964528778",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.462446745684,
+      "lon": -98.348350332828,
+      "geocode": "census",
+      "external_id": "fb-3610-olympus-mons-converse-everyday",
+      "categories": [
+        "garage-sale"
+      ],
+      "city": "Converse",
+      "in_person": true,
+      "origin": "push-everything-live-2026-12-30",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/1118323964528778"
+      ],
+      "sources": [
+        "facebook-marketplace"
+      ],
+      "aliases": [
+        "fb-3610-olympus-mons-converse-everyday"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "10215 Pemcrest, San Antonio, TX 78240",
+      "dates": "2027-01-01 – 2027-01-03",
+      "date_from": "2027-01-01",
+      "date_to": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-03",
+      "date_bucket": "live",
+      "title": "Feels Like The Most Beautiful Table Ever @ Babcock — Estates By Emilee",
+      "details": "Jan 1-2, 10 AM-3 PM; Jan 3, 10 AM-2 PM. Vintage items, furnishings, art, kitchenware, books, ladies clothing, Spurs memorabilia.",
+      "hours": "10:00-15:00",
+      "source": "estatesales.net",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78240/5125305",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.536294593472,
+      "lon": -98.616882563234,
+      "geocode": "census",
+      "external_id": "esn-5125305",
+      "categories": [
+        "estate-sale"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "push-all-sales-2026-12-31",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.estatesales.net/TX/San-Antonio/78240/5125305"
+      ],
+      "sources": [
+        "estatesales.net"
+      ],
+      "aliases": [
+        "esn-5125305"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "2428 Shady Grove, New Braunfels, TX",
+      "dates": "2027-01-01 – 2027-01-03",
+      "date_from": "2027-01-01",
+      "date_to": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-03",
+      "date_bucket": "live",
+      "title": "Antiques & Estate Sale — Shalmarie Madaras, New Braunfels",
+      "details": "Friday Jan 1 through Sunday Jan 3 (hours not posted). Antiques big and small, antique pictures and figurines, furniture, antique rocker, down-filled chair with ottoman, electric wheelchair, walker, shower chair, portable AC, air purifier, women's clothes and dress shoes, Christmas decorations, kitchen glasses and dishes. Parkside/Avery Park area off Hwy 46 & Pieper.",
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/jNkg6gNC-xfS",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.6670026,
+      "lon": -98.0369129,
+      "geocode": "nominatim-street",
+      "external_id": "nd-shalmarie-madaras-2428-shady-grove-2027-01-01",
+      "categories": [
+        "estate-sale"
+      ],
+      "city": "New Braunfels",
+      "in_person": true,
+      "origin": "push-everything-live-2026-12-30",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://nextdoor.com/p/jNkg6gNC-xfS"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-shalmarie-madaras-2428-shady-grove-2027-01-01"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "345 Northshore Trail, New Braunfels, TX 78130",
+      "dates": "2027-01-01 – 2027-01-02",
+      "date_from": "2027-01-01",
+      "date_to": "2027-01-02",
+      "end_date": "2027-01-02",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-02",
+      "date_bucket": "live",
+      "title": "Huge Moving Sale — Rudolph Branham, New Braunfels",
+      "details": "Jan 1-2, 8 AM-2 PM. Huge moving sale in New Braunfels.",
+      "hours": "8:00-14:00",
+      "source": "facebook",
+      "url": "https://www.facebook.com/groups/267058940582413/permalink/2248765652411722/",
+      "photos": 0,
+      "type": "moving",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.740673740786,
+      "lon": -98.075863788573,
+      "geocode": "census",
+      "external_id": "fb-rudolph-branham-345-northshore-2027-01-01",
+      "categories": [
+        "moving-sale"
+      ],
+      "city": "New Braunfels",
+      "in_person": true,
+      "origin": "push-all-sales-2026-12-31",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/groups/267058940582413/permalink/2248765652411722/"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-rudolph-branham-345-northshore-2027-01-01"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "5717 FM 3175, San Antonio, TX",
+      "dates": "2027-01-01 – 2027-01-03",
+      "date_from": "2027-01-01",
+      "posted_at": "2026-12-31T11:46:46-0600",
+      "date_certainty": "explicit",
+      "date_to": "2027-01-03",
+      "end_date": "2027-01-03",
+      "hours": null,
+      "title": "Big New Year Sale",
+      "details": "We are having a BIG NEW YEAR SALE Many things to see Friday- Saturday- Sunday Kennels - All sizes Furniture Patio Furniture Metal Art Kitchen items Bikes Clothes 5X10 inclosed trailer 5th RV trailer - needs work - make offer",
+      "date_evidence": "2027-01-01 – 2027-01-03",
+      "source": "Craigslist",
+      "url": "https://www.craigslist.org/view/d/lytle-big-new-year-sale/vpLac2txtE8ZrmAyH1W6fE",
+      "photos": 0,
+      "type": "garage",
+      "categories": [
+        "garage-sale"
+      ],
+      "confidence": 0.82,
+      "status": "verified",
+      "lat": 29.2366,
+      "lon": -98.7945,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "cl-bignewyearsalevplac2txte8zrmayh1w6fe",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-03",
+      "date_bucket": "live",
+      "source_urls": [
+        "https://www.craigslist.org/view/d/lytle-big-new-year-sale/vpLac2txtE8ZrmAyH1W6fE"
+      ],
+      "sources": [
+        "Craigslist"
+      ],
+      "aliases": [
+        "cl-bignewyearsalevplac2txte8zrmayh1w6fe"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "601 Deer Road, Fredericksburg, TX 78624",
+      "dates": "2027-01-01 – 2027-01-03",
+      "date_from": "2027-01-01",
+      "date_to": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-03",
+      "date_bucket": "live",
+      "title": "Huge Alamo Springs/Fredericksburg TX  Country Estate Sale by ACE Estate Sales",
+      "details": "Jan 1-3, 9 AM-4 PM. Huge Alamo Springs/Fredericksburg country estate sale by ACE Estate Sales. Gate opens 8 AM.",
+      "hours": "9:00-16:00",
+      "source": "EstateSales.net",
+      "url": "https://www.estatesales.net/TX/Fredericksburg/78624/5187729",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 30.10907,
+      "lon": -98.77743,
+      "geocode": "full-address",
+      "external_id": "sale-b9f0763ed387326b712c",
+      "categories": [
+        "estate-sale"
+      ],
+      "city": "Fredericksburg",
+      "in_person": true,
+      "origin": "ace-fredericksburg-fix-2027-01-01",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.estatesales.net/TX/Fredericksburg/78624/5187729"
+      ],
+      "sources": [
+        "EstateSales.net"
+      ],
+      "aliases": [
+        "sale-b9f0763ed387326b712c"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "9538 Lookover Bay, Converse, TX 78109",
+      "dates": "2027-01-01 – 2027-01-02",
+      "date_from": "2027-01-01",
+      "date_to": "2027-01-02",
+      "end_date": "2027-01-02",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-02",
+      "date_bucket": "live",
+      "title": "Estate Sale — 9538 Lookover Bay, Converse",
+      "details": "ESTATE SALE - Friday Jan 1 and Saturday Jan 2, 9 AM to 6 PM\n9538 Lookover Bay…",
+      "hours": "9:00-18:00",
+      "source": "GarageSaleFinder",
+      "url": "https://garagesalefinder.com/",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.52218,
+      "lon": -98.29857,
+      "geocode": "full-address",
+      "external_id": "gsf-9538-lookover-bay-converse-2027-01-01",
+      "categories": [
+        "estate-sale"
+      ],
+      "city": "Converse",
+      "in_person": true,
+      "origin": "push-all-sales-2027-01-01-5am",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://garagesalefinder.com/",
+        "https://garagesalefinder.com/s/N9Qnc/9538-lookover-bay-converse-tx-78109",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487095"
+      ],
+      "sources": [
+        "GarageSaleFinder",
+        "YardSaleSearch"
+      ],
+      "aliases": [
+        "29.42410,-98.49360|Estate Sale Fri-Sat Jan 1-2 - 9538 Lookover Bay, Converse",
+        "gsf-9538-lookover-bay-converse-2027-01-01",
+        "yss-9538lookoverbayconversetx-2027-01-01"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "106 Palm Cir, Castle Hills, TX 78213",
+      "dates": "2027-01-02",
+      "date_from": "2027-01-02",
+      "date_to": "2027-01-02",
+      "end_date": "2027-01-02",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "date_bucket": "upcoming",
+      "title": "Huge Multi-Family Yard Sale — The Oaks of Castle Hills",
+      "details": "Saturday Jan 2, 9 AM–4 PM. Huge multi-family yard sale in The Oaks of Castle Hills: furniture, jewelry, toys, an entire Squishmallows collection, clothes, Airbnb items, Christmas decorations. Everything must go.",
+      "source": "facebook",
+      "url": "https://www.facebook.com/cordelia.guevara/posts/pfbid02ioNnmMKf3vzFPkTc8UmtSGR37R63x8wgttSvMaxuGPMqmz7rhoymBZiZZCDh5Atql",
+      "photos": 0,
+      "type": "multi-family",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.505019503419,
+      "lon": -98.51062864627,
+      "geocode": "census",
+      "external_id": "fb-cordelia-guevara-106-palm-cir-2027-01-02",
+      "categories": [
+        "yard-sale",
+        "multi-family"
+      ],
+      "city": "Castle Hills",
+      "in_person": true,
+      "origin": "push-everything-live-2026-12-30",
+      "date_certainty": "published",
+      "boost": true,
+      "boost_until": "2027-01-03",
+      "neighborhood": "The Oaks of Castle Hills",
+      "source_urls": [
+        "https://www.facebook.com/cordelia.guevara/posts/pfbid02ioNnmMKf3vzFPkTc8UmtSGR37R63x8wgttSvMaxuGPMqmz7rhoymBZiZZCDh5Atql"
+      ],
+      "sources": [
+        "facebook"
+      ],
+      "aliases": [
+        "fb-cordelia-guevara-106-palm-cir-2027-01-02"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1206 Sisterdale Rd, Sisterdale, TX 78006",
+      "dates": "2027-01-02 – 2027-01-03",
+      "date_from": "2027-01-02",
+      "date_to": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-03",
+      "date_bucket": "upcoming",
+      "title": "Estate Sale - Need to clear out!",
+      "details": "Jan 2–3, 9 AM–4 PM. We have tons of collectibles - whatnots, cookie jars, Avon bottles, kitchenware, old plates, coffee mugs, vinyl records, furniture, linens and so much more!! An entire house and garage FULL!!",
+      "hours": "9:00-4:00",
+      "source": "chicasmap-submit",
+      "url": "https://www.chicasmap.com/submit/",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.9,
+      "status": "verified",
+      "lat": 29.97565,
+      "lon": -98.72202,
+      "geocode": "full-address",
+      "external_id": "estate-sale-need-to-clear-out-2027-01-02",
+      "qr_slug": "estate-sale-need-to-clear-out-2027-01-02",
+      "categories": [
+        "estate-sale"
+      ],
+      "city": "Sisterdale",
+      "in_person": true,
+      "origin": "submit-auto-pin-2026-12-30",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.chicasmap.com/submit/"
+      ],
+      "sources": [
+        "chicasmap-submit"
+      ],
+      "aliases": [
+        "estate-sale-need-to-clear-out-2027-01-02"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "135 Weizmann St, San Antonio, TX",
+      "dates": "2027-01-02 – 2027-01-03",
+      "date_from": "2027-01-02",
+      "date_to": "2027-01-03",
+      "end_date": "2027-01-03",
+      "hours": null,
+      "title": "Yard Sale - Lots Of Items!!",
+      "details": "We will have a variety of items, such as:\n\nFurniture: marble coffee table set…",
+      "source": "YardSaleSearch",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486737",
+      "photos": 0,
+      "type": "garage",
+      "categories": [
+        "garage-sale"
+      ],
+      "confidence": 0.88,
+      "status": "verified",
+      "lat": 29.49254856,
+      "lon": -98.50589818,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "yss-135weizmannstsanantoniotx-2027-01-02",
+      "aliases": [
+        "29.46000,-98.50000|Yard Sale - Lots of Items!!",
+        "Shearer Hills Ridgeview",
+        "yss-135weizmannstsanantoniotx-2027-01-02"
+      ],
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-03",
+      "date_bucket": "upcoming",
+      "neighborhood": "Shearer Hills Ridgeview",
+      "neighborhood_aliases": [
+        "Shearer Hills Ridgeview"
+      ],
+      "neighborhood_source": "city-of-san-antonio-neighborhood-associations",
+      "neighborhood_dataset_updated_at": "2026-12-28T05:00:21+00:00",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9QY9/135-weizmann-st-san-antonio-tx-78212",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196486737"
+      ],
+      "sources": [
+        "GarageSaleFinder",
+        "YardSaleSearch"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "5311 Savannah Woods, Von Ormy, TX 78073",
+      "dates": "2027-01-02",
+      "date_from": "2027-01-02",
+      "date_to": "2027-01-02",
+      "end_date": "2027-01-02",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "date_bucket": "upcoming",
+      "title": "Yard Sale — Angie Gusman Salinas, Von Ormy",
+      "details": "Saturday Jan 2. Yard sale in Von Ormy (hours not posted).",
+      "hours": null,
+      "source": "nextdoor",
+      "url": "https://nextdoor.com/p/dQp_mdq3jrRD",
+      "photos": 0,
+      "type": "yard",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.188832455025,
+      "lon": -98.608877247173,
+      "geocode": "census",
+      "external_id": "nd-angie-gusman-salinas-5311-savannah-woods-2027-01-02",
+      "categories": [
+        "yard-sale"
+      ],
+      "city": "Von Ormy",
+      "in_person": true,
+      "origin": "push-all-sales-2026-12-31",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://nextdoor.com/p/dQp_mdq3jrRD"
+      ],
+      "sources": [
+        "nextdoor"
+      ],
+      "aliases": [
+        "nd-angie-gusman-salinas-5311-savannah-woods-2027-01-02"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "636 Padova, San Antonio, TX",
+      "dates": "2027-01-02",
+      "date_from": "2027-01-02",
+      "posted_at": "2027-01-01T08:10:14-0600",
+      "date_certainty": "explicit",
+      "date_to": "2027-01-02",
+      "end_date": "2027-01-02",
+      "hours": null,
+      "title": "Moving and Downsizing Sale; Short Timeline, Saturday 9am to 2pm",
+      "details": "Moving Clean out Sale — Cash Only • Pickup at Home • As-Is Updated photos from our home clean out in Cibolo! The address is 636 Padova. Happy to bundle for deals. Cash only, pickup at our home, sold as-is (no returns). Saturday, January 2, 9:00 AM – 2:00 PM. First come, first served. Furniture & Big-Ticket Items: Whitney Upright Piano & Bench: Solid wood console piano with matching bench (best off",
+      "date_evidence": "2027-01-02 – 2027-01-02",
+      "source": "Craigslist",
+      "url": "https://www.craigslist.org/view/d/cibolo-moving-and-downsizing-sale-short/qDZ7DaGkTnznDTdrNArPoY",
+      "photos": 0,
+      "type": "garage",
+      "categories": [
+        "garage-sale",
+        "moving-sale"
+      ],
+      "confidence": 0.82,
+      "status": "verified",
+      "lat": 29.575,
+      "lon": -98.228,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "cl-sizingsaleshortqdz7dagktnzndtdrnarpoy",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "date_bucket": "upcoming",
+      "source_urls": [
+        "https://www.craigslist.org/view/d/cibolo-moving-and-downsizing-sale-short/qDZ7DaGkTnznDTdrNArPoY"
+      ],
+      "sources": [
+        "Craigslist"
+      ],
+      "aliases": [
+        "cl-sizingsaleshortqdz7dagktnzndtdrnarpoy"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "7522 Prairie Lace, San Antonio, TX",
+      "dates": "2027-01-02",
+      "date_from": "2027-01-02",
+      "date_to": "2027-01-02",
+      "end_date": "2027-01-02",
+      "hours": null,
+      "title": "Multi Family Sale",
+      "details": "Toys\nclothes \nelectronics and morw…",
+      "source": "YardSaleSearch",
+      "url": "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487269",
+      "photos": 0,
+      "type": "garage",
+      "categories": [
+        "garage-sale"
+      ],
+      "confidence": 0.88,
+      "status": "verified",
+      "lat": 29.580996,
+      "lon": -98.638641,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "yss-7522prairielacesanantoniotx-2027-01-02",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "date_bucket": "upcoming",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://garagesalefinder.com/s/N9QaL/7522-prairie-lace-san-antonio-tx-78249",
+        "https://www.yardsalesearch.com/yss-garage-sale.jsp?id=196487269"
+      ],
+      "sources": [
+        "GarageSaleFinder",
+        "YardSaleSearch"
+      ],
+      "aliases": [
+        "29.57000,-98.62000|Multi Family Sale",
+        "yss-7522prairielacesanantoniotx-2027-01-02"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "8419 Greenham, San Antonio, TX 78239",
+      "dates": "2027-01-02",
+      "date_from": "2027-01-02",
+      "date_to": "2027-01-02",
+      "end_date": "2027-01-02",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "date_bucket": "upcoming",
+      "title": "Estate Sale — Scott Taylor, 8419 Greenham",
+      "details": "Saturday Jan 2, 8 AM-5 PM. Household items, clothes, dishes, bed, dresser, kitchen/outdoor/exercise equipment, gaming computer accessories. Everything must go.",
+      "hours": "8:00-17:00",
+      "source": "facebook-marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1200704812318270",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.513610181491,
+      "lon": -98.35265601063,
+      "geocode": "census",
+      "external_id": "fb-scott-taylor-8419-greenham-2027-01-02",
+      "categories": [
+        "estate-sale"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "push-all-sales-2026-12-31",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.facebook.com/marketplace/item/1200704812318270"
+      ],
+      "sources": [
+        "facebook-marketplace"
+      ],
+      "aliases": [
+        "fb-scott-taylor-8419-greenham-2027-01-02"
+      ],
+      "confidence_label": "community_submitted",
+      "confidence_note": "Shared by a community member or community platform. Details have not been independently confirmed at the address."
+    },
+    {
+      "address": "1115 Valeria Dr, Marion, TX 78124",
+      "dates": "2027-01-07 – 2027-01-10",
+      "date_from": "2027-01-07",
+      "date_to": "2027-01-10",
+      "end_date": "2027-01-10",
+      "date_start": "2027-01-07",
+      "date_end": "2027-01-10",
+      "date_bucket": "upcoming",
+      "title": "The Barn Estate Sale — Marion",
+      "details": "Jan 7–10, 10 AM–4 PM daily.",
+      "source": "estatesales.net",
+      "url": "https://www.estatesales.net/TX/Schertz/78154",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.578886206265,
+      "lon": -98.19622361768,
+      "geocode": "census",
+      "external_id": "es-the-barn-marion-2027-01-07",
+      "categories": [
+        "estate-sale"
+      ],
+      "city": "Marion",
+      "in_person": true,
+      "origin": "push-everything-live-2026-12-30",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.estatesales.net/TX/Schertz/78154"
+      ],
+      "sources": [
+        "estatesales.net"
+      ],
+      "aliases": [
+        "es-the-barn-marion-2027-01-07"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "4812 CR 117, Wilson County, TX",
+      "dates": "2027-01-07 – 2027-01-09",
+      "date_from": "2027-01-07",
+      "date_to": "2027-01-09",
+      "date_start": "2027-01-07",
+      "date_end": "2027-01-09",
+      "end_date": "2027-01-09",
+      "hours": "10am-4pm",
+      "title": "Wilson County PACKED FULL COUNTRY ESTATE SALE NEAR FLORESVILLE",
+      "details": "PACKED FULL COUNTRY ESTATE SALE NEAR FLORESVILLE, 4812 CR 117, Floresville, Thurs.-Fri., Jan 7-8, from 10-4, Sat., Jan. 9, from Read more...",
+      "source": "Wilson County News",
+      "url": "https://www.wilsoncountynews.com/classifieds/garage-sale/398557/",
+      "photos": 0,
+      "type": "estate",
+      "categories": [
+        "estate-sale"
+      ],
+      "confidence": 0.72,
+      "status": "verified",
+      "lat": 29.1442323,
+      "lon": -98.244695,
+      "geocode": "nominatim-place",
+      "in_person": true,
+      "external_id": "wcn-398557",
+      "date_bucket": "upcoming",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.wilsoncountynews.com/classifieds/garage-sale/398557/"
+      ],
+      "sources": [
+        "Wilson County News"
+      ],
+      "aliases": [
+        "wcn-398557"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "2015 W Wildwood Dr, San Antonio, TX 78201",
+      "dates": "2027-01-08 – 2027-01-10",
+      "date_from": "2027-01-08",
+      "date_to": "2027-01-10",
+      "end_date": "2027-01-10",
+      "date_start": "2027-01-08",
+      "date_end": "2027-01-10",
+      "date_bucket": "upcoming",
+      "title": "Balcony Heights Estate Sale — Bargains & Treasure",
+      "details": "Jan 8–9, 9 AM–6 PM; Jan 10, 9 AM–4:30 PM. Like-new furniture, decor, linen, curtains, patio items and appliances (former Airbnb).",
+      "source": "estatesales.net",
+      "url": "https://www.estatesales.net/TX/San-Antonio/78201/5199117",
+      "photos": 0,
+      "type": "estate",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.479370992409,
+      "lon": -98.527678128707,
+      "geocode": "census",
+      "external_id": "esn-5199117",
+      "categories": [
+        "estate-sale"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "push-everything-live-2026-12-30",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.estatesales.net/TX/San-Antonio/78201/5199117"
+      ],
+      "sources": [
+        "estatesales.net"
+      ],
+      "aliases": [
+        "esn-5199117"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "7319 Sawgrass, San Antonio, TX 78244",
+      "dates": "2027-01-09",
+      "date_from": "2027-01-09",
+      "date_to": "2027-01-09",
+      "end_date": "2027-01-09",
+      "date_start": "2027-01-09",
+      "date_end": "2027-01-09",
+      "date_bucket": "upcoming",
+      "title": "Garage Sale — 7319 Sawgrass (near Firestone)",
+      "details": "Saturday Jan 9, 9 AM. Clothes, dishes, miscellaneous items, outside chairs.",
+      "source": "craigslist",
+      "url": "https://www.craigslist.org/view/d/san-antonio-sale-sale-sale/xcX5T14Xi7XJVZXYiTWJA4",
+      "photos": 0,
+      "type": "garage",
+      "confidence": 0.85,
+      "status": "verified",
+      "lat": 29.483680318533,
+      "lon": -98.340204805686,
+      "geocode": "census",
+      "external_id": "cl-7319-sawgrass-2027-01-09",
+      "categories": [
+        "garage-sale"
+      ],
+      "city": "San Antonio",
+      "in_person": true,
+      "origin": "push-everything-live-2026-12-30",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://www.craigslist.org/view/d/san-antonio-sale-sale-sale/xcX5T14Xi7XJVZXYiTWJA4"
+      ],
+      "sources": [
+        "craigslist"
+      ],
+      "aliases": [
+        "cl-7319-sawgrass-2027-01-09"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "Chinaberry, San Antonio, TX",
+      "dates": "2027-01-10",
+      "date_from": "2027-01-10",
+      "posted_at": "2026-12-31T12:14:40-0600",
+      "date_certainty": "explicit",
+      "date_to": "2027-01-10",
+      "end_date": "2027-01-10",
+      "hours": null,
+      "title": "NEW BRAUNFELS ESTATE SALE – FINAL CLEARANCE – EVERYTHING MUST GO!",
+      "details": "We’re back for another round in New Braunfels, and this time we’re looking to clear everything out! Prices have been reduced on the remaining merchandise. This is a great opportunity to find bargains and pick up some great items at clearance prices. If you missed the first sale, now is your chance to come out and see what’s still available. We’re ready to make deals and move everything! DATE: Sund",
+      "date_evidence": "2027-01-10 – 2027-01-10",
+      "source": "Craigslist",
+      "url": "https://www.craigslist.org/view/d/new-braunfels-new-braunfels-estate-sale/nFFoBJ2HWEMVwyv7QZJkVp",
+      "photos": 0,
+      "type": "estate",
+      "categories": [
+        "estate-sale"
+      ],
+      "confidence": 0.82,
+      "status": "verified",
+      "lat": 29.6807,
+      "lon": -98.0931,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "cl-nfelsestatesalenffobj2hwemvwyv7qzjkvp",
+      "date_start": "2027-01-10",
+      "date_end": "2027-01-10",
+      "date_bucket": "upcoming",
+      "source_urls": [
+        "https://www.craigslist.org/view/d/new-braunfels-new-braunfels-estate-sale/nFFoBJ2HWEMVwyv7QZJkVp"
+      ],
+      "sources": [
+        "Craigslist"
+      ],
+      "aliases": [
+        "cl-nfelsestatesalenffobj2hwemvwyv7qzjkvp"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "6674 Prue Rd, San Antonio, TX 78240",
+      "dates": "2027-01-16",
+      "date_from": "2027-01-16",
+      "date_to": "2027-01-16",
+      "date_start": "2027-01-16",
+      "date_end": "2027-01-16",
+      "end_date": "2027-01-16",
+      "hours": null,
+      "title": "Azul Yard Sale 🛍️",
+      "details": "",
+      "source": "AllEvents",
+      "url": "https://allevents.in/san-antonio/azul-yard-sale/200031358040631",
+      "photos": 0,
+      "type": "garage",
+      "categories": [
+        "garage-sale"
+      ],
+      "confidence": 0.8,
+      "status": "verified",
+      "lat": 29.544279,
+      "lon": -98.61866,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "ae-200031358040631",
+      "aliases": [
+        "Alamo Farmsteads Babcock Road",
+        "ae-200031358040631"
+      ],
+      "date_bucket": "upcoming",
+      "neighborhood": "Alamo Farmsteads Babcock Road",
+      "neighborhood_aliases": [
+        "Alamo Farmsteads Babcock Road"
+      ],
+      "neighborhood_source": "city-of-san-antonio-neighborhood-associations",
+      "neighborhood_dataset_updated_at": "2026-12-28T05:00:21+00:00",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://allevents.in/san-antonio/azul-yard-sale/200031358040631"
+      ],
+      "sources": [
+        "AllEvents"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    },
+    {
+      "address": "702 Donaldson Ave, San Antonio, TX 78201",
+      "dates": "2027-01-23",
+      "date_from": "2027-01-23",
+      "date_to": "2027-01-23",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "end_date": "2027-01-23",
+      "hours": null,
+      "title": "January Community Yard Sale",
+      "details": "",
+      "source": "AllEvents",
+      "url": "https://allevents.in/san-antonio/january-community-yard-sale/200031395562321",
+      "photos": 0,
+      "type": "community",
+      "categories": [
+        "community-sale"
+      ],
+      "confidence": 0.8,
+      "status": "verified",
+      "lat": 29.463381,
+      "lon": -98.536972,
+      "geocode": "source",
+      "in_person": true,
+      "external_id": "ae-200031395562321",
+      "date_bucket": "upcoming",
+      "date_certainty": "published",
+      "source_urls": [
+        "https://allevents.in/san-antonio/january-community-yard-sale/200031395562321"
+      ],
+      "sources": [
+        "AllEvents"
+      ],
+      "aliases": [
+        "ae-200031395562321"
+      ],
+      "confidence_label": "source_confirmed",
+      "confidence_note": "A public listing link is available from this source. This does not mean Chica’s Map independently confirmed the sale."
+    }
+  ],
+  "permits": [],
+  "unconfirmed": []
+}
